@@ -302,6 +302,32 @@ Studio'nun üreticisiyle aynı: 14K bant = gram × $100 işçilik dahil, ek kale
   Galeri migration'ı `0196_eon_lab_grown_sde6_gallery.sql` (üreteç `scripts/eon/gen_lab_grown_sde_gallery_migration.mjs`):
   **PR merge + prod deploy + 11 URL 200 olmadan uygulanmaz.**
 
+## 10 Greek Key Wedding Band Set, eşleşen iki yüzük (EON-GKS7), 2026-12-05
+- Girdi: sahibin linki TDN Stores "Amphion 7mm Wide, Diamond Wedding Ring Set 0.15 Ctw" (HH286267) + "new listing with this
+  couple ring create images with higgsfield eon visual language". Sayfa doğrudan okundu (Magento; seçenek fiyatları
+  `Product.Options` JSON'unda), yedi 700 px render indi; repoya alınmadı. Aynı tasarım LoveWeddingBands'de (11_9913500).
+- Tasarım: iki 7 mm bant, fırçalı saten yüz, iki kenarda cilalı dar pah ve hemen içinde ince oluk, yüze kesilmiş Yunan anahtarı;
+  taşlı yüzükte anahtar önde durur, cilalı dar panelde bant boyunca beş ~2 mm round lab-grown taş (her biri kare yuvada);
+  anahtarlı yüzük taşsız. Kalınlık önerisi 1,8 mm (referans 2,0).
+- Yapı: tek listing, iki yüzük aynı ayar ve renk; Karat × Metal Color = 9 varyant (`EON-GKS7-{10K,14K,18K}-{YG,WG,RG}`), bedenler
+  iki zorunlu açılır listede (`listing_metadata.personalizationQuestions`, 25 seçenek US 4-16). 625 beden çifti varyasyon olamaz
+  (Etsy ≤ 400). `ring_band`, Bands 1232. Kişiselleştirme fiyatı değiştiremez: ayar başına tek fiyat 16 + 16 çiftini de karşılar.
+- Fiyat önerisi (1,8 mm, %25 vitrin): **10K $3.550 → $2.662,50, 14K $4.800 → $3.600, 18K $6.400 → $4.800**; her çift ≥ $50
+  tabanları 3.445 / 4.640 / 6.145. Alternatifler 2,0 mm 3.900 / 5.300 / 7.050 ve 1,5 mm 3.050 / 4.100 / 5.400. Kanıt:
+  `2026-12-05-greek-key-set-pricing.md` + `price_model.py gks`.
+- Paket `10-greek-key-set/listing.json`; üreteç `scripts/eon/gen_lab_grown_gks_migration.mjs` → `0197_eon_lab_grown_gks7.sql`
+  (onay yazılmadan kuru koşu; mühür `a7efca75773d0a9b886d3efce4615a58`, sorgu `sku|Karat|Metal Color|price|gram`). Panel kapıları
+  (`specProblems`, `publicTextProblem`) temiz; altı negatif kontrol (niteliksiz diamond, metinde karat, bayat kâr tablosu, konfor
+  kesim, eksik beden seçeneği, taban altı fiyat) yakalandı.
+- Galeri planı `10-greek-key-set/images/` (prompts.py → prompts.json, PROMPTS-REVIEW.md): 9 kare + ölçü kartı. Referans TDN
+  render'larından yüzük başına sıkı kırpım (`refHer`, `refHis`; büyük filigran dışarıda, soluk tekrar eden logo izleri prompt'ta
+  adıyla yok sayılır). Taş sırasının yönü poza göre (dik: yukarıdan aşağı; yatık ön duvar: soldan sağa; parmakta: bir yandan
+  öbürüne); "diamond ring" yerine "five-stone ring", panel "frame" değil (kadrajla karışıyordu).
+- Eski taslak: `EON-AMPHION-7MM-SET` (2026-11-08, başka bir araçtan; varyantsız, fiyatsız, doğal taş ve AI beyanı taşıyan metin,
+  10 görsel Supabase depolamasında). Dokunulmadı.
+- **Engel (2026-12-05):** Supabase projesi kısıtlı (`exceed_storage_size_quota`; org `free` planda, depolama 4,99 GB, DB 821 MB);
+  REST, auth ve storage 402 döndürüyor, yani panel ve her Etsy itiş rotası kapalı. Son başarılı cron 2026-11-30 08:44.
+
 ## Üreticiye açık sorular (cevap gelmeden Etsy'ye çıkmaz)
 0. **(2026-11-07, DSP canlı)** $550 (Model 1) ve $1.150 (Model 2) fiyatlarına taş ve taş takma dahil mi? Model 2'de
    11,5 g × $100 = $1.150 tam tuttuğu için konvansiyon "gram × $100 + taş + takma ayrı" görünüyor; DSP'de taş ve takma
