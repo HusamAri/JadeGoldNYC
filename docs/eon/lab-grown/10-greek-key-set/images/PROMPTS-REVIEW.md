@@ -2,7 +2,7 @@
 
 Kaynak `prompts.py` → `prompts.json` (bu sayfa ondan üretildi; elle düzenlemeyin). Model `nano_banana_2`, 2k, 4:3, `count` 1, kare başı 2 kredi. Plan: önce yalnız **01 hero** (2 kredi), referans kırpımlarıyla yan yana kontrol; tutarsa kalan 8 kare (16 kredi). Yeniden çekim payıyla tahmin **~26 kredi**, tavan 40. 10. kare ölçü kartı yerelde dizilir (kredisiz).
 
-Referanslar (sahibin linkindeki TDN render'larından yüzük başına sıkı kırpım, repoya alınmadı): `refHer` taşlı yüzüğün önü, `refHis` anahtarlı yüzüğün yüzü; beyaz, rose ve üç-renk karelerinde siyah-beyaz kopyaları. Büyük filigran kırpımların dışında; soluk tekrar eden logo izlerini prompt yok saydırır.
+Referanslar (sahibin linkindeki TDN render'larından yüzük başına sıkı kırpım, repoya alınmadı): `refHer` taşlı yüzüğün önü, `refHis` anahtarlı yüzüğün yüzü; beyaz, rose ve üç-renk karelerinde siyah-beyaz kopyaları. 03 (anahtarlı yüzük tek başına) yalnız `refHis` alır: taşlı kırpım taşı sızdırabilir. Büyük filigran kırpımların dışında; soluk tekrar eden logo izlerini prompt yok saydırır.
 
 Her prompt = **kareye özgü metin** + oran cümlesi + YÜZÜK bloğu + LIGHT + PHOTO + referans cümlesi.
 
@@ -32,7 +32,7 @@ md5 `2b848fbc55df112977a9a8800c203509`, 853 kelime, yüzük `stone`, metal Y, re
 
 ## 03-key: the Greek key face at eye level: 7 mm width
 
-md5 `191091d3593c79ea5dab6736eee52ccd`, 619 kelime, yüzük `key`, metal Y, referans refHis, refHer.
+md5 `70b42fd391b77f3fe5cdcb5f8dd214b3`, 596 kelime, yüzük `key`, metal Y, referans refHis.
 
 **Kare:** The Greek key ring lies flat on matte charcoal slate and the camera is low and close, level with the ring, looking straight at the front of the band: the band fills the middle of the frame like a low curved wall about 7 mm tall, with a polished bevel and a thin groove along its top edge and the same along its bottom edge. Between them the Greek key pattern runs from left to right across the brushed face, one square spiral linked to the next, and continues around the curve until it softens toward the left and the right. Above the front of the band the polished inside of the back of the ring is just visible. Daylight from the left draws thin lines of light along the groove walls and one long soft sheen along the brushed face. Colour: the charcoal slate is a cool dark grey, so the gold reads warm and bright against it. The ring is the only object in the image.
 

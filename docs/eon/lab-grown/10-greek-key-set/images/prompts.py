@@ -119,9 +119,9 @@ _STONE = ("Reference images: product renders of this exact set, cropped to one r
           "the matching Greek key ring only as a guide to the pattern's scale: that ring is not in this image. ")
 REF_STONE = _STONE + _TAKE
 REF_STONE_BW = _STONE + _TAKE + _BW
-REF_KEY = ("Reference images: product renders of this exact set, cropped to one ring each: the first shows the face of the "
-           "Greek key ring with its continuous pattern; the second shows the matching ring only as a guide to the pattern's "
-           "scale: that second ring is not in this image. " + _TAKE_KEY)
+# Anahtar karesi yalnız kendi kırpımını alır: taşlı yüzüğün kırpımı, metin "o yüzük bu karede yok" dese de taşı sızdırabilir.
+REF_KEY = ("Reference image: a product render of this exact set, cropped to the Greek key ring: it shows the face of the ring "
+           "with its continuous pattern. " + _TAKE_KEY)
 
 # Taş sırasının yönü poza göre, kadrajın terimleriyle.
 UPRIGHT = "runs from top to bottom down the middle of the visible front of its band"
@@ -214,7 +214,7 @@ FRAMES = [
 WANT_REF = {"01-hero": REF_PAIR, "02-stones": REF_STONE, "03-key": REF_KEY, "04-hands": REF_PAIR, "05-white": REF_PAIR_BW,
             "06-rose": REF_PAIR_BW, "07-three": REF_STONE_BW, "08-scale": REF_PAIR, "09-dark": REF_PAIR}
 REF_FILES = {REF_PAIR: ["refHer", "refHis"], REF_PAIR_BW: ["refHer_bw", "refHis_bw"], REF_STONE: ["refHer", "refHis"],
-             REF_STONE_BW: ["refHer_bw", "refHis_bw"], REF_KEY: ["refHis", "refHer"]}
+             REF_STONE_BW: ["refHer_bw", "refHis_bw"], REF_KEY: ["refHis"]}
 WHERE = {  # her karede taş sırasının bu pozdaki yeri ya da yokluğu
     "01-hero": UPRIGHT, "06-rose": UPRIGHT, "02-stones": "runs from left to right across the middle of the wall",
     "05-white": FLAT, "07-three": FLAT, "08-scale": FLAT, "09-dark": FLAT,
@@ -275,7 +275,8 @@ for fid, feature, kind, metal, ref, frame in FRAMES:
         assert "a man's open hand" in low and "about a quarter of the width of the palm" in low, fid
     if not hands:
         assert "only object" in low or "only objects" in low, (fid, "tek nesne cümlesi")
-    assert "product renders of this exact set" in low and "rhombus-shaped logo marks" in low, (fid, "referans + filigran")
+    assert re.search(r"product renders? of this exact set", low) and "rhombus-shaped logo marks" in low, (fid, "referans + filigran")
+    assert kind != "key" or REF_FILES[ref] == ["refHis"], (fid, "anahtar karesine taşlı yüzüğün kırpımı gitmez")
     prompts.append({"id": fid, "feature": feature, "kind": kind, "metal": metal, "refs": REF_FILES[ref], "prompt": p,
                     "words": len(p.split()), "md5": hashlib.md5(p.encode()).hexdigest()})
 
@@ -288,8 +289,9 @@ md = ["# EON-GKS7 galeri prompt'ları: inceleme sayfası (2026-12-05)", "",
       "kalan 8 kare (16 kredi). Yeniden çekim payıyla tahmin **~26 kredi**, tavan 40. 10. kare ölçü kartı yerelde dizilir "
       "(kredisiz).", "",
       "Referanslar (sahibin linkindeki TDN render'larından yüzük başına sıkı kırpım, repoya alınmadı): `refHer` taşlı yüzüğün "
-      "önü, `refHis` anahtarlı yüzüğün yüzü; beyaz, rose ve üç-renk karelerinde siyah-beyaz kopyaları. Büyük filigran "
-      "kırpımların dışında; soluk tekrar eden logo izlerini prompt yok saydırır.", "",
+      "önü, `refHis` anahtarlı yüzüğün yüzü; beyaz, rose ve üç-renk karelerinde siyah-beyaz kopyaları. 03 (anahtarlı yüzük "
+      "tek başına) yalnız `refHis` alır: taşlı kırpım taşı sızdırabilir. Büyük filigran kırpımların dışında; soluk tekrar "
+      "eden logo izlerini prompt yok saydırır.", "",
       "Her prompt = **kareye özgü metin** + oran cümlesi + YÜZÜK bloğu + LIGHT + PHOTO + referans cümlesi.", "",
       "## YÜZÜK bloğu: set (sarı; diğer renklerde yalnız renk cümlesi değişir, tek yüzüklü karelerde yalnız o yüzük anlatılır)",
       "", ring("pair", "Y"), "", "## LIGHT (taşlı karelerde + taş cümlesi)", "", LIGHT + LIGHT_STONES, "", "## PHOTO", "", PHOTO, ""]
