@@ -63,8 +63,10 @@ assert(!/comfort[- ]fit/i.test(all), "konfor kesim üretici teyidi olmadan yazı
 assert(!/resiz/i.test(all), "resize iddiası yok (desenli bantta beden değişimi deseni böler; üretici teyidi yok)");
 assert(!/\bby hand\b|\bhand[- ]?(set|made|finished|engraved|cut)\b|no two (rings|bands)|rhodium|plated|natural diamond|G-H|VS1/i.test(all),
   "el işi / kaplama / doğal taş iddiası yok (referansın doğal G-H VS taşları kopyalanmaz)");
-assert(!/\b(eternity|pav[eé]|channel|milgrain|two tone|pear|toi et moi|baguette|princess|flush set|hammer(ed)?|star|beveled edges)\b/i.test(L.title + L.tags.join(" ")),
+assert(!/\b(eternity|pav[eé]|channel|milgrain|two tone|pear|toi et moi|baguette|princess|flush[- ]set|set flush|hammer(ed)?|star|beveled edges)\b/i.test(L.title + L.tags.join(" ")),
   "kardeş listing sözcüğü başlıkta/tag'de");
+// Taşlar kare yuvada küçük boncuklarla tutulur (band.stonePanel, prompt "tiny beads"): açıklamada flush iddiası olamaz.
+assert(!/\bflush\b/i.test(L.description), "açıklama: taş boncukla tutulur, flush iddiası yok");
 assert(!/anniversary|promise|gift/i.test(L.title + L.tags.join(" ")), "vesile sözcüğü başlıkta/tag'de yok (03-seo)");
 assert(/\bGreek Key\b/.test(L.title) && /\bWedding Band Set\b/.test(L.title) && /\b7mm\b/.test(L.title), "başlıkta ürün adı ve ölçü");
 assert.equal(L.listingProtocol, "ring_band", "prod'da canlı protokol (zorunlu eksen yok)");
@@ -129,7 +131,7 @@ for (const k of KARATS) {
   const B = P.byKarat[k];
   const list = L.karats.find((x) => x.karat === k).priceCents / 100;
   assert.equal(B.listUsd, list, `${k} liste`);
-  assert.equal(B.buyerUsd, Math.round(list * sale), `${k} alıcı`);
+  assert.equal(B.buyerUsd, list * sale, `${k} alıcı (tam sent, yuvarlanmaz)`);
   assert.equal(B.ratePerGramUsd, rateUsd(k), `${k} $/g`);
   assert.equal(B.gramsAtAnchorPair, L.gram.anchorPairGrams[k]);
   assert.equal(r2(pairG(HER, HIS, k) * rateUsd(k)), B.goldUsdAtAnchorPair, `${k} altın`);
@@ -150,7 +152,7 @@ for (const k of KARATS) {
   assert.equal(floor, B.everyPairFloorListUsd, `${k} her çift ≥ $50 taban listesi bayat`);
   assert.equal(floorFor(k, 0.65), B.everyPairFloorListUsdAt35, `${k} %35 tabanı bayat`);
   assert(list >= floor, `${k}: tek fiyat bir beden çiftinde en kötü Offsite'ta $50'ın altında`);
-  console.log(`EON-GKS7 ${k}: list ${list} buyer ${Math.round(list * sale)}; landed ${pairKey(HER, HIS)} ${landed(HER, HIS, k).toFixed(2)}; `
+  console.log(`EON-GKS7 ${k}: list ${list} buyer ${(list * sale).toFixed(2)}; landed ${pairKey(HER, HIS)} ${landed(HER, HIS, k).toFixed(2)}; `
     + `worst-Offsite profit 16+16 ${profitAt(list, 16, 16, k).toFixed(0)}; every-pair floor ${floor}; engine list ${B.engineListUsdAtAnchorPair}`);
 }
 assert(L.karats[0].priceCents < L.karats[1].priceCents && L.karats[1].priceCents < L.karats[2].priceCents, "10K < 14K < 18K");
@@ -213,7 +215,7 @@ const meta = {
   variantSeal: seal,
 };
 const minPrice = Math.min(...L.karats.map((k) => k.priceCents));
-const usd = (n) => `$${n.toLocaleString("de-DE")}`;
+const usd = (n) => `$${n.toLocaleString("de-DE", { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 })}`;
 const B = P.byKarat;
 const values = rows.map((r) => `('${r.karat}','${r.code}','${r.color}',${r.price},${r.grams.toFixed(2)})`).join(",\n    ");
 const sql = `-- ${fileName}

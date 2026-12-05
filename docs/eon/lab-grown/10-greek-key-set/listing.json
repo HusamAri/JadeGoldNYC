@@ -6,7 +6,7 @@
   "referenceUrl": "https://www.tdnstores.com/rings/wedding-band-sets/amphion-7mm-wide-diamond-wedding-ring-set-0-15-ctw",
   "referenceNote": "Owner 2026-12-05: 'new listing with this couple ring create images with higgsfield eon visual language' + the TDN Stores page 'Amphion 7mm Wide, Diamond Wedding Ring Set 0.15 Ctw' (SKU HH286267; read directly 2026-12-05, seven 700 px renders downloaded, not committed). The page's own table: both rings 7 mm x 2.00 mm, comfort fit, 'Satin & Shiny'; her ring 5 round natural diamonds 0.03 ct (0.15 ct t.w., G-H, VS1-VS2, 'pave'); his ring plain. The same design is sold by LoveWeddingBands (11_9913500, 5 x 0.05 ct, 1.7 or 2.0 mm). EON makes it with lab grown stones, measured from the renders by ratio.",
   "title": "Matching Greek Key Wedding Band Set, 10K 14K 18K Gold, Lab Grown Diamonds, 7mm",
-  "description": "A matching his and hers wedding band set in solid gold: two 7 mm bands with a brushed satin face between polished beveled edges and a Greek key pattern cut around it. On one band the pattern runs all the way around; on the other it pauses at the front for a row of five round lab grown diamonds.\n\nYOUR SET\nTwo solid gold rings in 10K, 14K or 18K, in yellow, white or rose gold, both in the karat and color you select. Each ring is about 7 mm wide and about 1.8 mm thick, flat on top with a narrow polished bevel along each edge and a thin groove just inside it. Between the grooves the face has a fine brushed satin finish, and a Greek key (meander) pattern of linked square spirals is cut into it in crisp grooves.\n- The Greek key ring: the pattern runs all the way around the band. It has no stones.\n- The five-stone ring: the same pattern runs around the band and stops at the front, where exactly five round lab grown diamonds, about 2 mm each, sit in one straight line along the band, each in its own square seat inside a narrow polished panel, with brushed satin on either side.\nThe price is for both rings in your selected karat and color; the five lab grown diamonds are included.\n\nCHOOSE YOUR OPTIONS\n1. Karat: 10K, 14K or 18K gold.\n2. Metal Color: yellow, white or rose gold.\n3. Ring sizes: choose a size for each ring in the two size boxes, US 4 to US 16, including half sizes. One price for every size pair in each karat.\n\nSIZING\nWide bands fit more snugly than thin ones, so we suggest having both fingers measured with a band about 7 mm wide. If you are between sizes, message us before ordering.\n\nABOUT THE LAB GROWN DIAMONDS\nLaboratory-grown diamonds are grown above ground and have the same crystal structure, hardness and brilliance as mined diamonds; they are not simulants. Each of the five stones is a round brilliant cut, set flush in its own square seat so the line reads as one row of light across the brushed face.\n\nMADE FOR YOU\nMade to order from raw precious-metal materials. The preparation time before dispatch is shown in the shipping details of this listing; transit time is separate.\n\nCARE\nClean gently with mild soap, lukewarm water and a soft brush, then pat dry. Avoid harsh chemicals and abrasive cleaners. Remove the rings before heavy work or sport.",
+  "description": "A matching his and hers wedding band set in solid gold: two 7 mm bands with a brushed satin face between polished beveled edges and a Greek key pattern cut around it. On one band the pattern runs all the way around; on the other it pauses at the front for a row of five round lab grown diamonds.\n\nYOUR SET\nTwo solid gold rings in 10K, 14K or 18K, in yellow, white or rose gold, both in the karat and color you select. Each ring is about 7 mm wide and about 1.8 mm thick, flat on top with a narrow polished bevel along each edge and a thin groove just inside it. Between the grooves the face has a fine brushed satin finish, and a Greek key (meander) pattern of linked square spirals is cut into it in crisp grooves.\n- The Greek key ring: the pattern runs all the way around the band. It has no stones.\n- The five-stone ring: the same pattern runs around the band and stops at the front, where exactly five round lab grown diamonds, about 2 mm each, sit in one straight line along the band, each in its own square seat inside a narrow polished panel, with brushed satin on either side.\nThe price is for both rings in your selected karat and color; the five lab grown diamonds are included.\n\nCHOOSE YOUR OPTIONS\n1. Karat: 10K, 14K or 18K gold.\n2. Metal Color: yellow, white or rose gold.\n3. Ring sizes: choose a size for each ring in the two size boxes, US 4 to US 16, including half sizes. One price for every size pair in each karat.\n\nSIZING\nWide bands fit more snugly than thin ones, so we suggest having both fingers measured with a band about 7 mm wide. If you are between sizes, message us before ordering.\n\nABOUT THE LAB GROWN DIAMONDS\nLaboratory-grown diamonds are grown above ground and have the same crystal structure, hardness and brilliance as mined diamonds; they are not simulants. Each of the five stones is a round brilliant cut, held by tiny beads in its own square seat, so the five read as one line of light along the band.\n\nMADE FOR YOU\nMade to order from raw precious-metal materials. The preparation time before dispatch is shown in the shipping details of this listing; transit time is separate.\n\nCARE\nClean gently with mild soap, lukewarm water and a soft brush, then pat dry. Avoid harsh chemicals and abrasive cleaners. Remove the rings before heavy work or sport.",
   "tags": [
     "wedding band set",
     "matching ring set",
@@ -303,7 +303,7 @@
     "byKarat": {
       "10K": {
         "listUsd": 3550,
-        "buyerUsd": 2663,
+        "buyerUsd": 2662.5,
         "ratePerGramUsd": 79.38,
         "gramsAtAnchorPair": 18.89,
         "goldUsdAtAnchorPair": 1499.88,
@@ -395,7 +395,7 @@
         },
         "18K": {
           "listUsd": 7050,
-          "buyerUsd": 5288,
+          "buyerUsd": 5287.5,
           "everyPairFloorListUsd": 6770,
           "profitAt16plus16": 242,
           "profitAt6_5plus10": 1260
@@ -404,7 +404,7 @@
       "1.5mm": {
         "10K": {
           "listUsd": 3050,
-          "buyerUsd": 2288,
+          "buyerUsd": 2287.5,
           "everyPairFloorListUsd": 2960,
           "profitAt16plus16": 114,
           "profitAt6_5plus10": 510
@@ -433,13 +433,13 @@
     "methodology": "docs/eon/lab-grown/price_model.py gks; formula lib/pricing-engine/eon-cost.ts 457-472; karat rule lib/gold-cost.ts derivePurchaseCentsPerGram"
   },
   "approval": {
-    "authority": null,
-    "panelDraftAuthorized": false,
-    "etsyDraftCreationAuthorized": false,
+    "authority": "Owner card 2026-12-05 (one card, four answers) on the request 'new listing with this couple ring create images with higgsfield eon visual language'. Thickness and price = 1.8 mm: 10K 3,550 / 14K 4,800 / 18K 6,400 -> 25% sale 2,662.50 / 3,600 / 4,800, one price for every size pair in each karat. Engraving = none (only the two required size dropdowns). Gallery = generate the 9 Higgsfield frames from images/PROMPTS-REVIEW.md (03 sends only the key ring's crop) + the locally typeset spec card, hero first, about 26 credits, cap 40. Panel down = plan a storage cleanup, nothing deleted without the owner's OK.",
+    "panelDraftAuthorized": true,
+    "etsyDraftCreationAuthorized": true,
     "livePublicationAuthorized": false,
     "blockers": [
-      "Owner card pending: thickness and price, engraving, gallery prompts and credits",
-      "Supabase project restricted since about 2026-11-30 (storage 4.9 GB over the free plan's 1 GB, HTTP 402 on REST, auth and storage): the panel and every Etsy push route are down until the owner upgrades or storage is cleaned",
+      "Gallery not attached yet (9 frames + spec card; until the gallery migration is applied the draft has no photos)",
+      "Supabase project restricted (exceed_storage_size_quota; storage 4.87 GB against the free plan's 1 GB, database 0.80 GB against 0.5 GB; HTTP 402 on REST, auth and storage, re-checked 2026-12-05): the panel and every Etsy push route are down. Owner chose a storage cleanup plan (nothing deleted without their OK); the Etsy draft waits for the panel",
       "No maker quote for this design: cost is grams x 100 USD in 14K (10K/18K by the karat rule) + five stones, 8.40 USD and setting 10 USD each, + Greek key cutting 40 USD a ring, all estimates",
       "Maker to confirm: thickness (design 1.8 mm; reference 2.0), pattern cutting fee, stone size (design 2.0 mm round, 0.03 ct) and setting fee, lab grown, 10K and 18K rates, white gold rhodium plating, comfort fit or flat inside, resizing, preparation time",
       "Etsy needs at least one unedited real photo of a made piece before the listing can be published (playbook 04)",
