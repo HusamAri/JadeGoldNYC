@@ -1331,6 +1331,18 @@ repodaki hedefidir.
   bırakmıştı. Yani sıkıştırma gecikmeli de olabilir; aynı turdaki geri okuma yetmez, bağımsız okuma
   bir süre SONRA da koşulmalı. Keten bir kez daha (onaylı kapsamda) 11'e alındı, bir dakika sonraki
   okumada ikisi de birebir 01..10 + keten.
+  **Güçlendirme (2026-12-06, EON-GKS7) — üçüncü taraf aracın "başarılı" raporu sırayı kanıtlamaz; panel
+  yolu kapalıyken onun sözleşmesini KODDAN kopyala, sırayı İÇERİKTEN doğrula:** Supabase 402 yüzünden
+  `ops/drafts-push` koşamadı, taslak Alura `create_my_listing` ile açıldı. Yük panelin kendi
+  fonksiyonlarıyla kuruldu (açıklama `stripPublicDescription`'dan geçti, slot 513/514, profiller
+  `resolveShopProfiles` kuralıyla), aynı `draftTransfer` CAS kilidi alındı, metin birebir geri okundu
+  (Alura'nın `*_version` alanı sha256'nın ilk 32 hanesi: bedava bayt eşitliği). Ama araç on görseli
+  eşzamanlı yükledi: her rank 1, sıra 02,03,05,08,01,... ve rapor "images[new:0..9] uygulandı, failed
+  boş" dedi. Yakalatan şey Etsy kopyalarını indirip kaynak dosyalarla küçültülmüş görüntü farkıyla
+  eşlemekti (≤0,22 karşı ≥31). Kural: (1) galeri sırası yükleyenin raporundan değil, yüklenen içeriğin
+  kaynakla eşlenmesinden okunur; (2) sıralı yükleme garantisi olmayan araçla galeri kurulacaksa sırayı
+  ayrı bir adımda kur ve o adımı da içerikten doğrula; (3) aracın kendi onay istemi reddedilirse yeniden
+  deneme yok: kusur kayda (`needs_review`) ve sahibe gider.
 
 - **Sette tek bir detay değişince kareleri yeniden üretme, her kareyi KENDİSİNDEN düzenle; ve
   "exact copy, same metal" cümlesi renk karesinde yanlış rengi kopyalatır (2026-10-13):** Moth kolyenin
