@@ -1342,7 +1342,8 @@ repodaki hedefidir.
   eşlemekti (≤0,22 karşı ≥31). Kural: (1) galeri sırası yükleyenin raporundan değil, yüklenen içeriğin
   kaynakla eşlenmesinden okunur; (2) sıralı yükleme garantisi olmayan araçla galeri kurulacaksa sırayı
   ayrı bir adımda kur ve o adımı da içerikten doğrula; (3) aracın kendi onay istemi reddedilirse yeniden
-  deneme yok: kusur kayda (`needs_review`) ve sahibe gider.
+  deneme yok: kusur kayda (`needs_review`) ve sahibe gider. Sahip "yanlışlıkla reddettim, yeniden iste"
+  deyince tek `image_changes.order` çağrısı sırayı kurdu (ranklar 1..10) ve içerik eşlemesi doğruladı.
 
 - **Sette tek bir detay değişince kareleri yeniden üretme, her kareyi KENDİSİNDEN düzenle; ve
   "exact copy, same metal" cümlesi renk karesinde yanlış rengi kopyalatır (2026-10-13):** Moth kolyenin

@@ -361,11 +361,12 @@ Studio'nun üreticisiyle aynı: 14K bant = gram × $100 işçilik dahil, ek kale
   sonra `etsy_listing_id` + url + `draftTransfer` (route `alura/create_my_listing`, change `chn_01M965M0GAPSE83B5XMBJNN98W`, `sent` =
   gönderilen tag ve açıklama) ve `etsy.listing_create` audit satırı. Geri okuma (Alura, Etsy anlık görüntüsü): başlık, açıklama
   (sha256[:32] `a06aecb4…` = gönderilen metin), 13 tag, 10 malzeme, 9 varyant/SKU/fiyat, 2 × 25 beden, profiller, koli birebir.
-- **Kusur, açık:** Etsy'deki görsel sırası bozuk. Alura on dosyayı eşzamanlı yükledi (her rank 1 okunuyor); Etsy kopyaları
-  küçültülmüş görüntü karşılaştırmasıyla eşlendi (en iyi fark ≤ 0,22, sonraki ≥ 31): sıra 02, 03, 05, 08, 01, 04, 06, 07, 09, 10,
-  yani ilk kare hero değil 02. Alura ile `image_changes.order` (01..10) denendi, onay isteminde reddedildi, hiçbir şey yazılmadı;
-  `draftTransfer.status = needs_review`. Düzeltme: Etsy editöründe 01'i (mavi-gri karodaki set) başa taşı ya da yeniden sıralamayı
-  iste. Yayın yine sahip kararı: Etsy en az bir düzenlenmemiş gerçek fotoğraf ister (playbook 04).
+- **Kusur, giderildi:** Alura on dosyayı eşzamanlı yükledi (her rank 1 okunuyordu); Etsy kopyaları küçültülmüş görüntü
+  karşılaştırmasıyla eşlendi (en iyi fark ≤ 0,22, sonraki ≥ 31): sıra 02, 03, 05, 08, 01, 04, 06, 07, 09, 10, yani ilk kare hero
+  değil 02'ydi. İlk `image_changes.order` (01..10) onay isteminde reddedildi, hiçbir şey yazılmadı; sahip "ops, yanlışlık, yeniden
+  iste" deyince ikinci çağrı 17:23:02Z'de uygulandı (change `chn_01M9662TAZK1PG6M4DT3TV5KWP`). Taze senkron: ranklar 1..10, birincil
+  görsel `9040406059` = 01; Etsy kopyaları sırayla yeniden indirilip eşlendi, 01..10 birebir. `draftTransfer.status = created`.
+  Yayın yine sahip kararı: Etsy en az bir düzenlenmemiş gerçek fotoğraf ister (playbook 04).
 - **Depolama temizlik planı:** `docs/supabase-depolama-temizlik-plani-2026-12.md` (hiçbir şey silinmedi; temizlik tek başına kısıtı
   hızlı kaldıramaz: Storage API 402, kullanım fatura dönemi bitene kadar sayılır; öneri Pro + güvenli adımlar).
 
