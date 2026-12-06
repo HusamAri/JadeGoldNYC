@@ -1,0 +1,252 @@
+{
+ "product": "EON-GKS7",
+ "model": "nano_banana_2",
+ "aspect_ratio": "4:3",
+ "resolution": "2k",
+ "count": 1,
+ "use_unlim": false,
+ "why": "nano_banana_2 resolution varsayılanı 1k (second-brain 2026-09-13, 2026-10-13): 2k AÇIKÇA geçilir. count DAİMA 1 (CLAUDE.md). Tüm kareler 4:3 (2400x1792); 10. kare (ölçü kartı) yerelde aynı boyutta dizilir. Referansların SIRASI prompttaki 'first/second' cümlesiyle aynıdır (second-brain 2026-11-14): byFrame listesi o sırayı taşır.",
+ "costCreditsPerImage": 2,
+ "costSource": "EON-SDE6 2026-11-21 (nano_banana_2, 2k, 4:3: kare başı 2 kredi); bakiye 2026-12-05 21:14 UTC 5.985 kredi",
+ "artDirection": "EON görsel dili: tek pencere gün ışığı, nötr renk; metal sahnedeki tek doygun öğe. Sarı → mavi-gri karo/arduvaz, kömür grisi yün ve arduvaz; beyaz → kumtaşı; rose → adaçayı keten; üç renk → kireçtaşı; 09 siyah bazalt. El kareleri: 04 erkek + kadın sol eli (yüzük parmağı), 08 erkek avucu. Ayrıntı prompts.py ve PROMPTS-REVIEW.md.",
+ "plan": "Sahip kartı 2026-12-05: 'Generate, hero first'. Önce yalnız 01 hero; referans kırpımlarıyla yan yana kontrol (iki yüzük, taşlı yüzükte önde cilalı panelde bant boyunca tek sıra TAM BEŞ taş, kare yuvalar; anahtar deseni bağlı kare spiraller, iki kenarda cilalı pah + ince oluk, fırçalı yüz; anahtarlı yüzükte taş yok; filigran izi yok), tutarsa kalan 8 kare (en çok 7'lik gruplar). Kusurlu kareye yalnız o kare için yeniden çekim, tek kusur adlandırılarak. Tahmin ~26 kredi, tavan 40.",
+ "references": {
+  "source": "Sahibin linkindeki TDN Stores render'ları (Amphion HH286267, 700 px, 2026-12-05 indirildi; repoya ALINMADI). Yüzük başına sıkı kırpım, 3x büyütülmüş; büyük filigran dışarıda, soluk tekrar eden eşkenar dörtgen logo izlerini prompt yok saydırır. Beyaz, rose ve üç-renk karelerinde siyah-beyaz kopya (renk yalnız metinden).",
+  "refHer": "taşlı yüzüğün önü, dik: cilalı dar panelde yukarıdan aşağı beş taş, üstte ve altta anahtar deseni (kırpım kutusu 28,104-204,696 → 528x1776)",
+  "refHis": "anahtarlı yüzüğün yüzü: kesintisiz desen, iki kenarda pah + oluk (kırpım kutusu 448,22-662,664 → 642x1926)",
+  "fileMd5Prefix": {
+   "refHer": "7529b17a73df",
+   "refHis": "c41eaa5a9bdb",
+   "refHer_bw": "36ff49dce31b",
+   "refHis_bw": "c0862561bfd6"
+  },
+  "byFrame": {
+   "01-hero": [
+    "refHer",
+    "refHis"
+   ],
+   "02-stones": [
+    "refHer",
+    "refHis"
+   ],
+   "03-key": [
+    "refHis"
+   ],
+   "04-hands": [
+    "refHer",
+    "refHis"
+   ],
+   "05-white": [
+    "refHer_bw",
+    "refHis_bw"
+   ],
+   "06-rose": [
+    "refHer_bw",
+    "refHis_bw"
+   ],
+   "07-three": [
+    "refHer_bw",
+    "refHis_bw"
+   ],
+   "08-scale": [
+    "refHer",
+    "refHis"
+   ],
+   "09-dark": [
+    "refHer",
+    "refHis"
+   ]
+  },
+  "mediaIds": {
+   "refHer": "022cf8f6-e2dc-4632-95f7-488256d97b43",
+   "refHis": "01726646-cf70-40b1-b85a-87c49ab9e56d",
+   "refHer_bw": "e3b041f1-041e-4520-926c-b8897b69b686",
+   "refHis_bw": "8494d667-fce4-4a53-9c78-539badf7dfd2"
+  }
+ },
+ "qa": "her kare: taşlı yüzükte önde cilalı dar panelde bant boyunca tek sıra TAM BEŞ round taş, her biri kare yuvada küçük boncuklarla (taş sayısı 4/6 = ret, panel dışında taş = ret); anahtarlı yüzükte HİÇ taş yok; anahtar deseni bağlı kare spiraller (dalga/zikzak/yuvarlak spiral = ret), desen fırçalı zonda iki kenardaki cilalı pah + ince oluk arasında; iki yüzük aynı genişlikte (~7 mm) ve aynı renkte (renk karesi hariç); iç yüzey cilalı ve yazısız; filigran izi (soluk eşkenar dörtgen) yok; 04'te erkek ve kadın SOL eli, yüzük parmağı (komşusu en kısa, en dış parmak), her elde tek yüzük, taşlı yüzük kadında; 08'de halka avucun ~çeyreği; 07'de soldan sarı, beyaz, rose; set kontak baskısında yan yana (kadraj kopyası, ölçek)",
+ "runs": [
+  {
+   "frame": "01-hero",
+   "take": "v1",
+   "jobId": "e64be628-cc4c-4815-a5f9-1e52ef88332c",
+   "promptMd5": "68b0accbc60df1ba09c0715a0f2b3bf6",
+   "promptEchoMd5": "68b0accbc60df1ba09c0715a0f2b3bf6",
+   "credits": 2,
+   "status": "redo",
+   "why": "taşlar ve panel büyük: tam çözünürlükte koordinatla ölçüldü, taş/bant ≈ 0,45 (120/265 px), panel/bant ≈ 0,62; tasarım ve referans taş ≈ 0,30, panel ≈ 0,40 (2 mm taş, 7 mm bant). Diğer her şey tuttu: iki yüzük, beş taş kare yuvada boncuklu, bağlı kare spiralli anahtar, pah + oluk, mavi-gri karo, pencere ışığı, filigran yok. Düzeltme: kendi karesinden yalnız taş ve panel küçültme düzenlemesi (refHer oran referansı)."
+  },
+  {
+   "frame": "01-hero",
+   "take": "v2",
+   "jobId": "c51a340a-4472-417f-ab98-70a84da5dafd",
+   "promptMd5": "630e0845a32bf64ada380c6d2e4a2a7f",
+   "credits": 2,
+   "status": "check",
+   "why": "taş boyu tuttu: taş/bant ≈ 0,28 (75/265 px), yuva sütunu ≈ 0,38; ama düzenleme paneli böldü: beş kare yuva ayrı ayrı çerçeveli ve aralarında fırçalı boşluk var, referansta yuvalar ince cilalı çubuklarla birbirine dayalı tek panel. Kompozisyon, anahtarlı yüzük ve sahne v1 ile aynı kaldı."
+  },
+  {
+   "frame": "01-hero",
+   "take": "v3",
+   "jobId": "e8a85c96-be36-434c-ad25-9e15f4efd46e",
+   "promptMd5": "2f1f9022ca79fb1821ab0328339573a6",
+   "credits": 2,
+   "status": "superseded",
+   "why": "kabul: tek çerçeveli panel, beş kare yuva birbirine ince cilalı çubukla dayalı, köşelerde boncuk; taş/bant ≈ 0,30 (80/265 px; referans 0,32); anahtar deseni panelin üstünde ve altında, pah + oluk, mavi-gri karo, pencere ışığı, filigran yok. Panel çerçevesi referanstan geniş (≈0,6; içinde ince fırçalı pay): taş sayısı ve boyu doğru, iddia değil üslup farkı. v4 ile değiştirildi (anahtar deseni varyantı)."
+  },
+  {
+   "frame": "02-stones",
+   "take": "v1",
+   "jobId": "47daefc4-59db-4dff-bf47-5b9597aace1f",
+   "promptMd5": "2b848fbc55df112977a9a8800c203509",
+   "credits": 2,
+   "status": "ok",
+   "file": "public/eon/lab-grown-gks7/02.jpg",
+   "why": "beş taş tek çerçeveli panelde, kare yuvalar dört boncuklu, ince çubuklar; taş/bant duvarı ≈ 0,25 (150/600 px); panelin iki yanında kısa düz boşluk sonra anahtar deseni; mavi-gri arduvaz."
+  },
+  {
+   "frame": "03-key",
+   "take": "v1",
+   "jobId": "91ced106-0071-4507-aeff-decefe9ebe6e",
+   "promptMd5": "70b42fd391b77f3fe5cdcb5f8dd214b3",
+   "credits": 2,
+   "status": "ok",
+   "file": "public/eon/lab-grown-gks7/03.jpg",
+   "why": "anahtar deseni referansla birebir aynı varyant (tek dönüşlü, birbirine kenetli kare kancalar), birim ≈ desen zonu genişliği; pah + oluk iki kenarda; taş yok; kömür arduvaz."
+  },
+  {
+   "frame": "05-white",
+   "take": "v1",
+   "jobId": "f32d3446-55a5-4042-84c3-083032cad8fc",
+   "promptMd5": "cb359c654dbc5221f7b4113848554e08",
+   "credits": 2,
+   "status": "redo",
+   "why": "taşlı yüzükte anahtar deseni YOK: görünen ön yüz panelin iki yanında baştan sona düz fırçalı (başka ürün). Beyaz altın, kumtaşı, anahtarlı yüzük ve panel doğru; taş/bant ≈ 0,35."
+  },
+  {
+   "frame": "04-hands",
+   "take": "v1",
+   "jobId": "364a5ee3-207a-4d6c-a423-7db8fc9392b7",
+   "promptMd5": "3879f9ca09b27c4972c6b184cac0ccf1",
+   "credits": 2,
+   "status": "ok",
+   "why": "erkek ve kadın SOL eli; anahtarlı yüzük erkeğin, taşlı yüzük kadının yüzük parmağında (başparmak tarafından üçüncü; serçe komşu); her elde tek yüzük; panel parmağın üstünde, taşlar parmak boyunca enine; desen panelin yanında görünür; kömür yün.",
+   "file": "public/eon/lab-grown-gks7/04.jpg"
+  },
+  {
+   "frame": "06-rose",
+   "take": "v1",
+   "jobId": "5f0f6420-ae81-4264-8039-22e7d52bd7fe",
+   "promptMd5": "1991b7945f7493f50975452f6fdbe87c",
+   "credits": 2,
+   "status": "ok",
+   "why": "anahtarlı yüzük yatık, taşlı yüzük dik yaslanmış; beş taş yukarıdan aşağı, desen panelin üstünde ve altında; taş/bant ≈ 0,33; rose altın, adaçayı keten.",
+   "file": "public/eon/lab-grown-gks7/06.jpg"
+  },
+  {
+   "frame": "07-three",
+   "take": "v1",
+   "jobId": "3b56c296-df35-45e0-ad6a-08cb6a2cfe65",
+   "promptMd5": "765df756f5dd1a50f85a23fd549da922",
+   "credits": 2,
+   "status": "ok",
+   "why": "soldan sarı, beyaz, rose; üçünde de tam beş taş, kare yuvalar, panelin iki yanında desen; taş/bant ≈ 0,25; kireçtaşı.",
+   "file": "public/eon/lab-grown-gks7/07.jpg"
+  },
+  {
+   "frame": "08-scale",
+   "take": "v1",
+   "jobId": "7c4a9e0c-1565-41b3-b3bb-495a19544a77",
+   "promptMd5": "5704f16481d3bde234b02c6fa2e489a7",
+   "credits": 2,
+   "status": "ok",
+   "why": "erkek avucu; halka avuç genişliğinin ≈ 0,26'sı (gerçek ölçek); taşlı yüzükte beş taş ve iki yanda desen; anahtarlı yüzük deseni; mavi-gri keten, pencere solda.",
+   "file": "public/eon/lab-grown-gks7/08.jpg"
+  },
+  {
+   "frame": "09-dark",
+   "take": "v1",
+   "jobId": "689719e5-7d9a-4f8f-b16e-3171f3fc1689",
+   "promptMd5": "e5a67cb977f80e995c37c1baf72910bc",
+   "credits": 2,
+   "status": "ok",
+   "why": "anahtarlı yüzük dik önde, taşlı yüzük yatık arkada; beş taş, iki yanda desen; taş/bant ≈ 0,35, panel ≈ 0,43 (referans 0,32 / 0,39: kabul); siyah bazalt.",
+   "file": "public/eon/lab-grown-gks7/09.jpg"
+  },
+  {
+   "frame": "05-white",
+   "take": "v2",
+   "jobId": "8d23d592-e9b3-41ae-ac10-882d43012ec6",
+   "promptMd5": "267d6a8130705fb54235c1b186c80f66",
+   "credits": 2,
+   "status": "ok",
+   "why": "düzenleme tuttu: taşlı yüzükte panelin iki yanında desen; panel ve beş taş aynen; arka yüzük görsel olarak aynı (bölge ortalama piksel farkı 7,8/255, yeniden çizim gürültüsü).",
+   "file": "public/eon/lab-grown-gks7/05.jpg"
+  },
+  {
+   "frame": "01-hero",
+   "take": "v4",
+   "jobId": "8ebb15a1-18f0-432a-b59f-403024536acb",
+   "promptMd5": "07fa983147e635451d919f1fe2ce0aa3",
+   "credits": 2,
+   "status": "ok",
+   "why": "düzenleme tuttu: anahtar deseni referansın büyük kenetli kancalarına döndü (02, 03, 05-09 ile tutarlı); panel, beş taş ve boyu aynen; sahne aynı.",
+   "file": "public/eon/lab-grown-gks7/01.jpg"
+  }
+ ],
+ "retakes": {
+  "01-hero v2": {
+   "kind": "edit of v1 (job e64be628)",
+   "medias": [
+    "job:e64be628-cc4c-4815-a5f9-1e52ef88332c",
+    "refHer"
+   ],
+   "prompt": "Edit the first image, a photograph of two gold rings, and change only one thing: on the left ring the five stones and the polished panel that holds them are too large. Make the five stones smaller, so that each stone is about 2 mm across, a little less than a third of the band's 7 mm width, and make the panel correspondingly narrower, about two fifths of the band's width, so that a clearly visible strip of plain brushed satin gold, a little narrower than one stone, shows on each side of the panel, between the panel and the thin groove along each edge of the band. With smaller stones the line of five becomes shorter: the panel shortens to fit them, and the Greek key pattern continues above and below it on the band. Still exactly five round stones in one straight line from top to bottom, each in its own small square seat with tiny beads at its corners. The second image shows the correct size of this ring's stones and panel compared with its band; take only those proportions from it, not its white background, its light or its angle, and ignore its faint pale rhombus-shaped watermark marks. Keep everything else exactly as it is: the same two rings in the same positions and sizes, the same Greek key pattern on the right ring, the same bevels and grooves, the same blue-grey tile and wall, the same window light from the left, the same colours and the same camera angle. No text, no logo, no watermark.",
+   "promptMd5": "630e0845a32bf64ada380c6d2e4a2a7f",
+   "defect": "taş ve panel oranı (0,45 / 0,62 → 0,30 / 0,40)"
+  },
+  "01-hero v3": {
+   "kind": "edit of v2 (job c51a340a)",
+   "medias": [
+    "job:c51a340a-4472-417f-ab98-70a84da5dafd",
+    "refHer"
+   ],
+   "prompt": "Edit the first image, a photograph of two gold rings, and change only one thing on the left ring: its five square stone seats are spaced apart with brushed gold between them, and they must instead sit directly against each other in one continuous narrow panel. Close the gaps so that the five square seats touch, separated only by thin polished bars, with one thin polished rim running around the whole panel, as in the second image. The panel becomes shorter, and the Greek key pattern fills the band above and below it. Keep the stones exactly the size they are now, still exactly five round stones in one straight line from top to bottom, each held by tiny beads at its seat's corners, with plain brushed satin on both sides of the panel. The second image shows how the seats sit together in this ring's panel; take only that from it, not its white background, its light, its angle or the size of its stones, and ignore its faint pale rhombus-shaped watermark marks. Keep everything else exactly as it is: the same two rings in the same positions and sizes, the same Greek key pattern on the right ring, the same bevels and grooves, the same blue-grey tile and wall, the same window light from the left, the same colours and the same camera angle. No text, no logo, no watermark.",
+   "promptMd5": "2f1f9022ca79fb1821ab0328339573a6",
+   "defect": "yuvalar ayrık; tek panelde birbirine dayalı olmalı (taş boyu korunur)"
+  },
+  "05-white v2": {
+   "kind": "edit of v1 (job f32d3446)",
+   "medias": [
+    "job:f32d3446-55a5-4042-84c3-083032cad8fc",
+    "refHer_bw"
+   ],
+   "prompt": "Edit the first image, a photograph of two white gold rings, and change only one thing on the front ring with the five stones: its band is plain brushed metal on both sides of the stone panel, and it must carry the same Greek key pattern as the ring behind it. After a short plain gap on each side of the panel, cut the Greek key pattern into the brushed face of this front ring, running around the rest of the band between the two thin grooves, exactly like the pattern on the back ring and as in the second image, where the pattern sits above and below the panel of an upright ring. Keep the panel, the five stones and their size exactly as they are. Keep everything else exactly as it is: the back ring, the positions and sizes of both rings, the bevels and grooves, the white gold colour, the sandstone, the window light, the colours and the camera angle. The second image is black and white on purpose; take only the pattern's position from it, not its colour, background, light or angle, and ignore its faint pale rhombus-shaped watermark marks. No text, no logo, no watermark.",
+   "promptMd5": "267d6a8130705fb54235c1b186c80f66",
+   "defect": "taşlı yüzükte anahtar deseni yok"
+  },
+  "01-hero v4": {
+   "kind": "edit of v3 (job e8a85c96)",
+   "medias": [
+    "job:e8a85c96-be36-434c-ad25-9e15f4efd46e",
+    "refHis"
+   ],
+   "prompt": "Edit the first image, a photograph of two gold rings, and change only one thing: the Greek key pattern on both rings is a tight pattern of small double spirals, and it must be the simpler, larger running key shown in the second image: a chain of interlocking squared hooks, each hook turning inward only once and locking into the next, each unit about as long as the patterned band between the two thin grooves is wide. Replace the small spirals with this larger pattern, cut in the same way into the brushed face, on the right ring all the way around and on the left ring above and below the stone panel. Keep everything else exactly as it is: the left ring's panel, its five stones and their size, the bevels and grooves, the positions and sizes of both rings, the blue-grey tile and wall, the window light from the left, the colours and the camera angle. The second image shows only the pattern; do not take its white background, its light or its angle, and ignore its faint pale rhombus-shaped watermark marks. No text, no logo, no watermark.",
+   "promptMd5": "07fa983147e635451d919f1fe2ce0aa3",
+   "defect": "anahtar deseni varyantı: hero'da küçük çift spiral; referans, 02, 03 ve 05'te tek dönüşlü büyük kenetli kanca (set tutarlılığı)"
+  }
+ },
+ "promptChange_2026-12-05": "05 v1 taşlı yüzükte deseni kaybedince henüz üretilmemiş 04, 06, 07, 08, 09 prompt'larına tek cümle eklendi (prompts.py KEY_BESIDE: desen panelin iki yanında açıkça görünür, panel ön yüzün yalnız ortasını kaplar). 01, 02, 03, 05 metni ve md5'leri değişmedi.",
+ "creditsUsed": 26,
+ "finalTakes": {
+  "02-stones": "v1 47daefc4-59db-4dff-bf47-5b9597aace1f",
+  "03-key": "v1 91ced106-0071-4507-aeff-decefe9ebe6e",
+  "04-hands": "v1 364a5ee3-207a-4d6c-a423-7db8fc9392b7",
+  "06-rose": "v1 5f0f6420-ae81-4264-8039-22e7d52bd7fe",
+  "07-three": "v1 3b56c296-df35-45e0-ad6a-08cb6a2cfe65",
+  "08-scale": "v1 7c4a9e0c-1565-41b3-b3bb-495a19544a77",
+  "09-dark": "v1 689719e5-7d9a-4f8f-b16e-3171f3fc1689",
+  "05-white": "v2 8d23d592-e9b3-41ae-ac10-882d43012ec6",
+  "01-hero": "v4 8ebb15a1-18f0-432a-b59f-403024536acb"
+ }
+}

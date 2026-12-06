@@ -38,7 +38,7 @@ md5 `70b42fd391b77f3fe5cdcb5f8dd214b3`, 596 kelime, yüzük `key`, metal Y, refe
 
 ## 04-hands: the set worn: a man's and a woman's hand
 
-md5 `1d1e8ccccd2feab5cece044aabe5bf81`, 895 kelime, yüzük `pair`, metal Y, referans refHer, refHis.
+md5 `3879f9ca09b27c4972c6b184cac0ccf1`, 936 kelime, yüzük `pair`, metal Y, referans refHer, refHis.
 
 **Kare:** A man's left hand and a woman's left hand rest side by side, palm-down, on soft charcoal-grey wool, almost touching, seen from slightly above and from the side of the fingertips; the woman's hand is a little in front. The man wears the Greek key ring on his ring finger, the fourth finger, between the middle finger and the little finger, near the base of the finger. The woman wears the five-stone ring on her ring finger, the fourth finger, near the base, with its panel of five stones on top of her finger facing the camera: the line of stones runs across the top of her finger from one side to the other. Each hand wears exactly one ring; all other fingers and both wrists are bare, no watch and no bracelet. Each band is 7 mm wide: about a third of the width of the man's finger and almost half of the width of the woman's finger. Natural skin texture, short clean natural nails. Colour: the wool is a muted cool charcoal grey and the skin natural, so the gold is the warmest accent in the image.
 
@@ -50,25 +50,25 @@ md5 `cb359c654dbc5221f7b4113848554e08`, 931 kelime, yüzük `pair`, metal W, ref
 
 ## 06-rose: the set in rose gold
 
-md5 `e4859955f03694a0d1e2aaaa8e4c4133`, 904 kelime, yüzük `pair`, metal R, referans refHer_bw, refHis_bw.
+md5 `1991b7945f7493f50975452f6fdbe87c`, 945 kelime, yüzük `pair`, metal R, referans refHer_bw, refHis_bw.
 
 **Kare:** The two rose gold rings rest on soft, muted sage-green linen: the Greek key ring lies flat, and the five-stone ring stands upright on its edge leaning against the side of it, turned so that the front of its band faces the camera: the panel with the line of five stones runs from top to bottom down the middle of the visible front of its band. The key pattern shows along the front wall of the lying ring. Seen from the front and slightly above, at about 25 degrees. Daylight from the left, the linen weave softly visible. Colour: the sage green is the muted complement of the warm pink gold, so the rose gold is the only warm colour in the image. The two rings are the only objects in the image.
 
 ## 07-three: the five-stone ring in yellow, white and rose gold
 
-md5 `9aa98f4a7acb62bdbc6b29b3c5cfcd9b`, 855 kelime, yüzük `three`, metal 3, referans refHer_bw, refHis_bw.
+md5 `765df756f5dd1a50f85a23fd549da922`, 898 kelime, yüzük `three`, metal 3, referans refHer_bw, refHis_bw.
 
 **Kare:** Three of the five-stone rings lie flat side by side in a row on a slab of pale, matte, neutral limestone, a little apart, seen from the front and above at about 40 degrees: from left to right yellow gold, white gold and rose gold. On each ring the brushed face forms the front wall of the band, facing the camera: the panel with its line of five stones runs from left to right across the middle of this front wall, with the Greek key pattern curving away on either side; through each opening the polished inside is visible. All three are the same size and completely in view, evenly lit by daylight from the left. Colour: the limestone is a neutral pale grey-beige, so each gold keeps its own true colour. These three rings are the only objects in the image.
 
 ## 08-scale: real size in a man's palm
 
-md5 `7e12e2cda06e53af7e02081850abdd01`, 893 kelime, yüzük `pair`, metal Y, referans refHer, refHis.
+md5 `5704f16481d3bde234b02c6fa2e489a7`, 934 kelime, yüzük `pair`, metal Y, referans refHer, refHis.
 
 **Kare:** Real-size view. A man's open hand, palm up, is seen from slightly above, the fingers relaxed and slightly curled; the two rings lie flat side by side in the middle of the palm. On each ring the brushed face forms the front wall of the band, facing the camera: on the five-stone ring, a little in front, the panel with the line of five stones runs from left to right across the middle of this front wall, and on the Greek key ring beside it the key pattern runs along its front wall. The rings sit on the palm at their real size: each ring's whole width, about 22 mm, is about a quarter of the width of the palm, a little more than the width of one finger at its base. Natural skin texture, short clean nails. Behind the hand, soft blue-grey linen is out of focus.
 
 ## 09-dark: the Greek key ring in front, on black stone
 
-md5 `ddc2e4f05370d409c093974782ebc059`, 919 kelime, yüzük `pair`, metal Y, referans refHer, refHis.
+md5 `e5a67cb977f80e995c37c1baf72910bc`, 960 kelime, yüzük `pair`, metal Y, referans refHer, refHis.
 
 **Kare:** On a slab of matte black basalt, the Greek key ring stands upright on its edge in front, turned three-quarters so that its continuous key pattern faces the camera on the curving front of its band, its polished inside showing through its opening; just behind it and to the right the five-stone ring lies flat, its brushed face forming the front wall of its band, facing the camera, where the panel with the line of five stones runs from left to right across the middle of this front wall. The camera is low, a little above the stone, looking slightly down. A single soft window light comes from the right; the black stone stays matte and dark and the gold and the stones stand out quietly against it. The two rings sit in the centre of the frame and together fill about half of the frame's width. Colour: the basalt is a neutral matte black, so the yellow gold keeps its own true colour. The two rings are the only objects in the image.
 

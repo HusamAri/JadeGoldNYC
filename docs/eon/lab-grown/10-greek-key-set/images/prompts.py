@@ -225,12 +225,23 @@ PALETTE = {"01-hero": "blue-grey ceramic tile", "02-stones": "blue-grey slate", 
            "04-hands": "charcoal-grey wool", "05-white": "sandstone", "06-rose": "sage-green linen",
            "07-three": "neutral limestone", "08-scale": "blue-grey linen", "09-dark": "black basalt"}
 
+# 05 v1 (2026-12-05): yatık taşlı yüzük deseni kaybetti, düz fırçalı bant + panel çizildi. Henüz üretilmemiş taşlı
+# karelere (04, 06-09) desenin panelin İKİ yanında göründüğünü söyleyen tek cümle eklenir; 01-03 ve 05 değişmez.
+KEY_BESIDE = {
+    "one": ("On the five-stone ring the Greek key pattern is clearly visible on the band on both sides of the panel, beyond "
+            "a short plain gap; the panel takes up only the middle of the ring's front, never the whole of it."),
+    "three": ("On each of the three rings the Greek key pattern is clearly visible on the band on both sides of the panel, "
+              "beyond a short plain gap; the panel takes up only the middle of each ring's front, never the whole of it."),
+}
+KEY_BESIDE_FRAMES = {"04-hands": "one", "06-rose": "one", "07-three": "three", "08-scale": "one", "09-dark": "one"}
+
 prompts = []
 for fid, feature, kind, metal, ref, frame in FRAMES:
     R = ring(kind, metal)
     LIGHT_F = LIGHT + (LIGHT_PLAIN if kind == "key" else LIGHT_STONES)
     prop = PROPORTION["pair" if kind == "pair" else "single"] if fid not in ("02-stones", "03-key", "04-hands") else ""
-    parts = [frame] + ([prop] if prop else []) + [R, LIGHT_F, PHOTO, ref]
+    kb = KEY_BESIDE[KEY_BESIDE_FRAMES[fid]] if fid in KEY_BESIDE_FRAMES else ""
+    parts = [frame] + ([kb] if kb else []) + ([prop] if prop else []) + [R, LIGHT_F, PHOTO, ref]
     p = " ".join(parts)
     low = p.lower()
     for blk in (R, LIGHT_F, PHOTO, ref):
@@ -259,6 +270,7 @@ for fid, feature, kind, metal, ref, frame in FRAMES:
     if kind == "pair":
         assert "both rings are the same gold colour" in low and "runs all the way around the band without a break" in low, fid
     assert WHERE[fid] in low, (fid, "taş sırasının yeri")
+    assert ("clearly visible on the band on both sides of the panel" in low) == (fid in KEY_BESIDE_FRAMES), (fid, "desen panelin iki yanında (yalnız 04, 06-09)")
     assert PALETTE[fid] in low, (fid, "renk kuramı zemini yok")
     assert "natural daylight only" in low and "no coloured light patches" in low, fid
     assert (metal in ("W", "R", "3")) == ("black and white on purpose" in low), (fid, "renk karesi siyah-beyaz referans")
