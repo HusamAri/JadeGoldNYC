@@ -1,6 +1,7 @@
 """EON lab-grown fiyat modeli: 01 Double Shared Prong (2026-11-04), 02 Vertical Baguette (2026-11-07),
 03 Flush Round (2026-11-08), 04 Hammered Star (2026-11-10), 05 Half Eternity Pavé (2026-11-11),
-06 Princess Channel (2026-11-13).
+06 Princess Channel (2026-11-13), 07 Two-Tone Milgrain Channel, 08 Double Pear (2026-11-14), 09 Satin Diamond Edge
+(2026-11-21), 10 Greek Key Wedding Band Set (2026-12-05, `gks`).
 
 Run: python3 -I docs/eon/lab-grown/price_model.py        (01 DSP, çıktısı 2026-11-04 ile birebir)
      python3 -I docs/eon/lab-grown/price_model.py vb     (02 Vertical Baguette)
@@ -692,6 +693,105 @@ def sde():
                 print(f"  {k} liste {lst} @ {1 - sale:.0%} (alıcı {buyer:.2f}): {row}")
 
 
+# ---- 10 Greek Key Wedding Band Set, his + hers (2026-12-05) -------------------------------------------------
+# Girdi: sahibin linki tdnstores.com "Amphion 7mm Wide, Diamond Wedding Ring Set 0.15 Ctw" (SKU HH286267; sayfa doğrudan
+# okundu 2026-12-05, 7 render indi, repoya alınmadı): "new listing with this couple ring".
+# Referans (sayfanın kendi tablosu): iki yüzük de 7 mm × 2,00 mm, konfor kesim, "Satin & Shiny"; kadın yüzüğünde 5 round
+# doğal pırlanta 0,03 ct (toplam 0,15 ct, G-H / VS1-VS2, "pave"); erkek yüzüğü taşsız. Render'dan: düz bant, ortası fırçalı
+# saten, iki kenarda cilalı pah; saten alana oyulmuş Yunan anahtarı (meander) çizgisi. Erkek yüzüğünde desen tam tur; kadın
+# yüzüğünde desen yanlarda ve arkada, önde düz saten bir panel ve panelin ortasında bant boyunca tek sıra beş taş, her
+# taş kendi kare yuvasında, köşelerde boncuk. Taş / bant genişliği 0,26-0,29 → ~1,8-2,0 mm (0,03 ct = 2,0 mm ile tutarlı).
+# Referans fiyat (10K, iki beden de US 4): $2.274; 14K +$208, 18K +$538; beden başı (yüzük başına, tam beden) 10K +$10,
+# 14K +$16,36, 18K +$25,45. 10K→14K farkı ($208) setin ~20 g'ında saf altını ~$62/g'dan sayıyor (≈ $1.920/ons): liste
+# eski altın fiyatıyla duruyor, bugünkü piyasa çapası olarak ihtiyatla okunur.
+# Üretici teklifi YOK (README "Diğer teklifler" tarandı: çift/set/Yunan anahtarı kalemi yok). Konvansiyon (VB6/TMC9/SDE6):
+# 14K gram × $100 (altın + işçilik), 10K/18K $/g lib/gold-cost.ts derivePurchaseCentsPerGram; taş, takma ve desen ayrı.
+# Gram tam dikdörtgen kesit (pah, konfor iç yüzey, desen olukları ve taş yuvaları metal alır; tampon olarak maliyette kalır).
+SPOT_GKS = 3795.15         # gold-api.com 2026-12-05 20:19 UTC
+GKS_W = 7.0
+GKS_T = (2.0, 1.8, 1.5)    # 2,0 mm referans; 1,8 mm PC9/SDE6 emsali (2 mm taş için et); 1,5 mm EON'un standart bant kalınlığı
+GKS_STONES, GKS_STONE_CT = 5, 0.03
+GKS_STONE_USD = GKS_STONE_CT * 280   # üreticinin bilinen tek lab oranı $280/ct → $8,40 (kalibre değil)
+GKS_SETTING_EACH = 10      # Model 2'nin kanal (baget) takma ücreti; kare yuva + boncuk için kalibre değil
+GKS_KEY_EACH = 40          # yüzük başına Yunan anahtarı oyma payı (kalibre değil; Tamsan'da süslü − düz işçilik = $36)
+GKS_PACK_SHIP = 2 * PACK + SHIP      # iki kutu, tek gönderi
+GKS_KARATS = ("10K", "14K", "18K")
+GKS_SIZES = [4 + 0.5 * i for i in range(25)]   # US 4-16, yarım bedenler (25); iki yüzük için de
+GKS_ANCHOR = (6.5, 10.0)   # tipik çift (kadın 6½, erkek 10); toplam gram 2 × US 8¼
+GKS_REF = {                # referans, tipik çiftte (taban + beden farkları), doğal pırlanta
+    "10K": 2274 + 2.5 * 10 + 6.0 * 10,
+    "14K": 2274 + 208 + 2.5 * 16.36 + 6.0 * 16.36,
+    "18K": 2274 + 538 + 2.5 * 25.45 + 6.0 * 25.45,
+}
+GKS_LISTS = {              # aday tek fiyatlar (ayar başına, her beden çifti ve renk); kalınlığa göre
+    2.0: {"10K": [3900], "14K": [5300], "18K": [7050]},
+    1.8: {"10K": [3550], "14K": [4800], "18K": [6400]},
+    1.5: {"10K": [3050], "14K": [4100], "18K": [5400]},
+}
+
+
+def gks_g(us, karat, t):
+    """Üreticinin 14K bant listesi × kalınlık / 1,5 (tam kesit) × alaşım yoğunluk oranı; tek yüzük."""
+    return GKS_W * (0.836 + 0.0515 * us) * t / 1.5 * DENS[karat]
+
+
+def gks_extras():
+    return GKS_STONES * (GKS_STONE_USD + GKS_SETTING_EACH) + 2 * GKS_KEY_EACH
+
+
+def gks_cost(her, his, karat, t):
+    return (gks_g(her, karat, t) + gks_g(his, karat, t)) * tmc_rate_cents(karat, SPOT_GKS) / 100 + gks_extras()
+
+
+def gks_cost_piece(her, his, karat, t):
+    """Çapraz okuma: EON'un fatura kalibreli parça başı modeli (melt × 1,07 + $74 süslü işçilik, V4 saflıkları)."""
+    melt_g = SPOT_GKS / TROY * TMC_V4_PURITY[karat] * (1 + TMC_V4_FIRE)
+    return (gks_g(her, karat, t) + gks_g(his, karat, t)) * melt_g + 2 * 74 + GKS_STONES * (GKS_STONE_USD + GKS_SETTING_EACH)
+
+
+def gks_profit(buyer, her, his, karat, t, offsite=True):
+    fee = min(0.15 * buyer, 100) if offsite else 0.0
+    return 0.905 * buyer - fee - FIX - (gks_cost(her, his, karat, t) + GKS_PACK_SHIP)
+
+
+def gks_floor(karat, t, her_max=16.0, his_max=16.0, sale=0.75):
+    """En büyük çiftte en kötü Offsite kârı ≥ MIN_PROFIT olan en düşük liste (5'in katı)."""
+    lst = 5
+    while gks_profit(lst * sale, her_max, his_max, karat, t) < MIN_PROFIT:
+        lst += 5
+    return lst
+
+
+def gks():
+    pure = SPOT_GKS / TROY
+    print(f"spot {SPOT_GKS}: saf ${pure:.4f}/g; 14K melt ${pure * 0.585:.2f}/g, $100/g içinde işçilik ${100 - pure * 0.585:.2f}/g")
+    print("$/g (derivePurchaseCentsPerGram): " + "  ".join(f"{k} {tmc_rate_cents(k, SPOT_GKS) / 100:.2f}" for k in GKS_KARATS))
+    print(f"ekler: {GKS_STONES} taş × (${GKS_STONE_USD:.2f} + takma ${GKS_SETTING_EACH}) + 2 × desen ${GKS_KEY_EACH} = ${gks_extras():.2f}; "
+          f"paket+kargo ${GKS_PACK_SHIP}")
+    her, his = GKS_ANCHOR
+    for t in GKS_T:
+        print(f"\n==== 7 mm × {t} mm ====")
+        print("çift (kadın, erkek)   " + "   ".join(f"{k}: gram   maliyet" for k in GKS_KARATS))
+        for a, b in [(4, 7), (5, 8.5), (6.5, 10), (8, 11.5), (10, 14), (16, 16)]:
+            cells = "   ".join(f"{gks_g(a, k, t) + gks_g(b, k, t):6.2f} {gks_cost(a, b, k, t):9.2f}" for k in GKS_KARATS)
+            print(f"  US {a:<4g} + US {b:<5g}  {cells}")
+        for k in GKS_KARATS:
+            landed = gks_cost(her, his, k, t) + GKS_PACK_SHIP
+            eng, lst, s, p = retail(landed, MULT_NARROW, 0.75)
+            piece = gks_cost_piece(her, his, k, t)
+            print(f"  {k} tipik çift: maliyet ${gks_cost(her, his, k, t):.2f} (parça başı okuma ${piece:.2f}) landed ${landed:.2f} | "
+                  f"motor {eng} liste {lst} alıcı {s} kâr {p} | taban her çift ≤16/16: %25 {gks_floor(k, t)}, %35 {gks_floor(k, t, sale=0.65)}; "
+                  f"çift ≤10/14: %25 {gks_floor(k, t, 10, 14)} | referans (doğal, tipik çift) ${GKS_REF[k]:.0f}")
+        print("  -- aday tek fiyatlar: çifte göre kâr (en kötü Offsite | Offsite'sız) --")
+        for k in GKS_KARATS:
+            for lst in GKS_LISTS[t][k]:
+                for sale in (0.75, 0.65):
+                    buyer = lst * sale
+                    row = "  ".join(f"{a:g}+{b:g} {gks_profit(buyer, a, b, k, t):+.0f}|{gks_profit(buyer, a, b, k, t, False):+.0f}"
+                                    for a, b in [(4, 7), (6.5, 10), (10, 14), (16, 16)])
+                    print(f"  {k} liste {lst} @ {1 - sale:.0%} (alıcı {buyer:.2f}, referansın {buyer / GKS_REF[k]:.2f} katı): {row}")
+
+
 if __name__ == "__main__":
-    {"vb": vb, "fr": fr, "hs": hs, "hep": hep, "pc": pc, "tmc": tmc, "dp": dp, "sde": sde}.get(
+    {"vb": vb, "fr": fr, "hs": hs, "hep": hep, "pc": pc, "tmc": tmc, "dp": dp, "sde": sde, "gks": gks}.get(
         sys.argv[1] if len(sys.argv) > 1 else "", dsp)()

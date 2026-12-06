@@ -1,0 +1,154 @@
+{
+ "product": "EON-GKS7",
+ "note": "Owner card 2026-12-05: 9 Higgsfield frames from the prompt sheet + the typeset spec card, hero first, about 26 credits, cap 40. Hero: v1 drew the stones about 0.45 of the band width (design 0.29, reference 0.32); a one-change edit (v2) fixed the size but split the panel into separate boxes; v3 rejoined the seats into one framed panel (stones 0.30); v4 swapped the hero's small double-spiral key for the reference's larger interlocking hooks after 03 showed the reference variant (set consistency). Wave 1: 02 and 03 held; 05 v1 drew the five-stone ring as a plain brushed band with the panel and no key pattern, fixed by a one-change edit (v2). Before wave 2 one sentence was added to the unshot frames (04, 06-09): the key pattern shows on both sides of the panel; all five held at full resolution. Ratios were measured by coordinates on the full-size files, not by eye.",
+ "references": {
+  "source": "Sahibin linkindeki TDN Stores render'ları (Amphion HH286267, 700 px, 2026-12-05 indirildi; repoya ALINMADI). Yüzük başına sıkı kırpım, 3x büyütülmüş; büyük filigran dışarıda, soluk tekrar eden eşkenar dörtgen logo izlerini prompt yok saydırır. Beyaz, rose ve üç-renk karelerinde siyah-beyaz kopya (renk yalnız metinden).",
+  "refHer": "taşlı yüzüğün önü, dik: cilalı dar panelde yukarıdan aşağı beş taş, üstte ve altta anahtar deseni (kırpım kutusu 28,104-204,696 → 528x1776)",
+  "refHis": "anahtarlı yüzüğün yüzü: kesintisiz desen, iki kenarda pah + oluk (kırpım kutusu 448,22-662,664 → 642x1926)",
+  "fileMd5Prefix": {
+   "refHer": "7529b17a73df",
+   "refHis": "c41eaa5a9bdb",
+   "refHer_bw": "36ff49dce31b",
+   "refHis_bw": "c0862561bfd6"
+  },
+  "byFrame": {
+   "01-hero": [
+    "refHer",
+    "refHis"
+   ],
+   "02-stones": [
+    "refHer",
+    "refHis"
+   ],
+   "03-key": [
+    "refHis"
+   ],
+   "04-hands": [
+    "refHer",
+    "refHis"
+   ],
+   "05-white": [
+    "refHer_bw",
+    "refHis_bw"
+   ],
+   "06-rose": [
+    "refHer_bw",
+    "refHis_bw"
+   ],
+   "07-three": [
+    "refHer_bw",
+    "refHis_bw"
+   ],
+   "08-scale": [
+    "refHer",
+    "refHis"
+   ],
+   "09-dark": [
+    "refHer",
+    "refHis"
+   ]
+  },
+  "mediaIds": {
+   "refHer": "022cf8f6-e2dc-4632-95f7-488256d97b43",
+   "refHis": "01726646-cf70-40b1-b85a-87c49ab9e56d",
+   "refHer_bw": "e3b041f1-041e-4520-926c-b8897b69b686",
+   "refHis_bw": "8494d667-fce4-4a53-9c78-539badf7dfd2"
+  }
+ },
+ "credits": {
+  "used": 26,
+  "estimate": 26,
+  "cap": 40,
+  "perImage": 2,
+  "balanceBefore": 5985
+ },
+ "accepted": 9,
+ "rejected": 4,
+ "typeset": {
+  "frame": 10,
+  "script": "docs/eon/lab-grown/10-greek-key-set/images/spec_card.py",
+  "content": "both bands laid flat (1 mm = 42 px, 32 mm), key unit 4.5 mm, five 2 mm stones in a 2.5 x 11 mm panel; cross-section 7 x 1.8 mm with 0.5 mm bevels and grooves; no carat or gram"
+ },
+ "gallery": [
+  {
+   "position": 0,
+   "file": "public/eon/lab-grown-gks7/01.jpg",
+   "url": "https://amuletta.artifactstudio.info/eon/lab-grown-gks7/01.jpg",
+   "source": "01-hero v4",
+   "alt": "The matching set standing on a pale blue-grey tile: a gold Greek key band and its five-stone partner, five round lab-grown diamonds in a polished panel framed by the same key pattern.",
+   "md5": "22f0fb7d79d70de06d63398e11dcd3ea"
+  },
+  {
+   "position": 1,
+   "file": "public/eon/lab-grown-gks7/02.jpg",
+   "url": "https://amuletta.artifactstudio.info/eon/lab-grown-gks7/02.jpg",
+   "source": "02-stones v1",
+   "alt": "Close view of the five-stone band's front: five round lab-grown diamonds in square beaded seats inside a narrow polished panel, plain brushed gold on each side and the Greek key beyond.",
+   "md5": "e9a20900595c63ba2d99061de9f4e48f"
+  },
+  {
+   "position": 2,
+   "file": "public/eon/lab-grown-gks7/03.jpg",
+   "url": "https://amuletta.artifactstudio.info/eon/lab-grown-gks7/03.jpg",
+   "source": "03-key v1",
+   "alt": "The Greek key band lying on charcoal slate, seen from the front: the continuous key pattern cut into the brushed face between the polished beveled edges.",
+   "md5": "1af87cb74e72f327d1cbabb9689b56ff"
+  },
+  {
+   "position": 3,
+   "file": "public/eon/lab-grown-gks7/04.jpg",
+   "url": "https://amuletta.artifactstudio.info/eon/lab-grown-gks7/04.jpg",
+   "source": "04-hands v1",
+   "alt": "A man's and a woman's left hand on grey wool: he wears the Greek key band, she wears the five-stone band, its lab-grown diamonds across the top of her ring finger.",
+   "md5": "533c06649d6d873a45ab7b12589ef7c7"
+  },
+  {
+   "position": 4,
+   "file": "public/eon/lab-grown-gks7/05.jpg",
+   "url": "https://amuletta.artifactstudio.info/eon/lab-grown-gks7/05.jpg",
+   "source": "05-white v2",
+   "alt": "The set in white gold on warm sandstone: the five-stone band in front with its line of lab-grown diamonds, the Greek key band behind it.",
+   "md5": "2105059375d4677db9d4a5c04f15fc94"
+  },
+  {
+   "position": 5,
+   "file": "public/eon/lab-grown-gks7/06.jpg",
+   "url": "https://amuletta.artifactstudio.info/eon/lab-grown-gks7/06.jpg",
+   "source": "06-rose v1",
+   "alt": "The set in rose gold on sage green linen: the Greek key band lying flat and the five-stone band standing against it, its lab-grown diamonds running up the front.",
+   "md5": "b4c057d84cf20e3a7a1a97dbfcb8d987"
+  },
+  {
+   "position": 6,
+   "file": "public/eon/lab-grown-gks7/07.jpg",
+   "url": "https://amuletta.artifactstudio.info/eon/lab-grown-gks7/07.jpg",
+   "source": "07-three v1",
+   "alt": "The five-stone band in yellow, white and rose gold side by side on pale limestone, each with five round lab-grown diamonds framed by the Greek key pattern.",
+   "md5": "3f367aaee5993d6e4dc16deed8f9c021"
+  },
+  {
+   "position": 7,
+   "file": "public/eon/lab-grown-gks7/08.jpg",
+   "url": "https://amuletta.artifactstudio.info/eon/lab-grown-gks7/08.jpg",
+   "source": "08-scale v1",
+   "alt": "Both bands resting in a man's open palm to show their size: the five-stone band with its lab-grown diamonds in front, the Greek key band beside it.",
+   "md5": "1c8b53792045f1b4c7c5a378888fa786"
+  },
+  {
+   "position": 8,
+   "file": "public/eon/lab-grown-gks7/09.jpg",
+   "url": "https://amuletta.artifactstudio.info/eon/lab-grown-gks7/09.jpg",
+   "source": "09-dark v1",
+   "alt": "On black basalt the Greek key band stands upright in front, and the five-stone band lies behind it with its five round lab-grown diamonds facing the camera.",
+   "md5": "a3ae18fee1f50df1e3d67d70be6e8fd1"
+  },
+  {
+   "position": 9,
+   "file": "public/eon/lab-grown-gks7/10.jpg",
+   "url": "https://amuletta.artifactstudio.info/eon/lab-grown-gks7/10.jpg",
+   "source": "spec card (typeset)",
+   "alt": "Drawing of both bands laid flat and in cross-section: about 7 mm wide and 1.8 mm thick, a Greek key repeating about every 4.5 mm, five round lab-grown diamonds of about 2 mm on one ring.",
+   "md5": "27e03722416755728613c2a7d02cb331"
+  }
+ ]
+}
