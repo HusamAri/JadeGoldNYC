@@ -1491,6 +1491,12 @@ repodaki hedefidir.
   grup kuralını ezer. Yan not: "Try again" gibi iki okumalı bir talimatta ücretsiz okumayı
   (inceleme akışını yeniden başlatmak) ve istenen okumayı (2 kredilik yeniden çekim) birlikte yap,
   sormak için durma.
+  **Güçlendirme (2026-12-06, EON-GKS7) — dalga, sınıf kusurunu çekilmemiş karelere taşımadan yakalar; düzenleme ise ölçtüğün
+  sayıyı düzeltip komşu yapıyı bozabilir:** ilk dalgada (02, 03, 05) 05 taşlı yüzüğü desensiz çizdi; kalan beş kareye tek cümle
+  ("desen panelin iki yanında görünür") eklenince beşi de tuttu, düzeltme yalnız 05 için 2 kredi oldu. Hero'da "taşları küçült"
+  düzenlemesi oranı 0,45'ten 0,28'e indirdi ama paneli beş ayrı kutuya böldü; her düzenlemeden sonra yalnız hedef sayıyı değil
+  özelliğin bütününü (panel tek mi, yuvalar dayalı mı) referansla yan yana oku. Motif varyantı da set kusurudur: tek referanslı 03
+  referansın kancasını verdi, iki referanslı hero başka bir menderes çizdi; ikisini referans kırpımıyla üst üste koymak gösterdi.
 
 - **Bir isteği yerine getirmek, brief'in koyduğu kullanım yasağını kaldırmaz; ve doğrulayıcının kırmızısı önce
   KARŞILAŞTIRMANIN iki tarafını aynı biçime getirip getirmediğine bakılarak okunur (2026-10-18, FW26 Trend Edit):**
@@ -2185,6 +2191,11 @@ repodaki hedefidir.
   commit'le silindi. Aynı tur ikinci bir şey gösterdi: mirror tazelemesi sahibin 6 günde tüm yüzükleri elle ×1,25
   yaptığını ortaya çıkardı. Fiyat maliyetten mutlak kurulduğu için plan değişmedi, ama "önce" mührü ve dry-run
   beklentisi canlıdan yeniden kuruldu; yarım dolarlık yuvarlama 6 satırlık farkı açıkladı.
+  **Güçlendirme (2026-12-05, depolama kısıtı) — kısıtlı projede "temizlik" kısıtı kaldırmaz, plan isteyene bunu SAYIYLA göster:**
+  `exceed_storage_size_quota`'da Storage API 402 döner, `storage.objects` satırını SQL ile silmek dosyayı yetim bırakır ve
+  kullanımı düşürmez (Supabase belgesi), kullanım fatura dönemi bitene kadar sayılır, ikinci aşımda bekleme süresi yoktur.
+  Free sınıra inmek (1 GB + 0,5 GB) panelin canlı listing kopyalarını ve `audit_log`'un yarısını silmek demekti; plan bunu
+  senaryo tablosuyla gösterdi, hiçbir şey silinmedi (`docs/supabase-depolama-temizlik-plani-2026-12.md`).
 
 ## Ürün/UX dersleri
 
