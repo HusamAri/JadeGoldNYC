@@ -327,6 +327,19 @@ Studio'nun üreticisiyle aynı: 14K bant = gram × $100 işçilik dahil, ek kale
   10 görsel Supabase depolamasında). Dokunulmadı.
 - **Engel (2026-12-05):** Supabase projesi kısıtlı (`exceed_storage_size_quota`; org `free` planda, depolama 4,99 GB, DB 821 MB);
   REST, auth ve storage 402 döndürüyor, yani panel ve her Etsy itiş rotası kapalı. Son başarılı cron 2026-11-30 08:44.
+- **Sahip kartı 2026-12-05:** 1,8 mm, 10K $3.550 / 14K $4.800 / 18K $6.400 (alıcı %25 vitrinle $2.662,50 / $3.600 / $4.800); gravür
+  yok; galeri "hero önce" (~26 kredi, tavan 40); panel kapalı için "temizlik planı". Panel taslağı **0197 uygulandı**
+  (canlı ad `20261205211337 0197_eon_lab_grown_gks7`; ürün `b9c83d2f-8d39-4045-9a31-5817804c7b0a`, 9 varyant, mühür `a7efca75…`;
+  başlık, açıklama, tag, malzeme ve `listing_metadata` md5'leri dosyayla birebir, 10 audit satırı). Uygulamadan önce açıklamadaki
+  "set flush" taş iddiası düzeltildi (tasarım: kare yuvada köşe boncukları) ve üreteç açıklamada flush iddiasını reddediyor.
+- **Galeri:** 9 Higgsfield karesi + yerelde dizilmiş ölçü kartı → `public/eon/lab-grown-gks7/01-10.jpg`, galeri migration'ı
+  **0198** (merge + prod dağıtımı + 10 URL 200 olmadan uygulanmaz). 26 kredi (13 çekim). Hero dört çekim: v1 taş/bant 0,45
+  (tasarım 0,29) → tek değişiklikli düzenlemelerle v2 boy, v3 tek panel, v4 anahtar deseni referansın büyük kenetli kancasına
+  (03 referans varyantını gösterince). 05 v1 taşlı yüzükte deseni kaybetti → düzenleme; çekilmemiş 04, 06-09'a "desen panelin
+  iki yanında görünür" cümlesi eklendi, beşi de tuttu. Oranlar tam çözünürlükte koordinatla ölçüldü. Kayıt: `images/jobs.json`,
+  `images/status.json`; ölçü kartı `images/spec_card.py`.
+- **Depolama temizlik planı:** `docs/supabase-depolama-temizlik-plani-2026-12.md` (hiçbir şey silinmedi; temizlik tek başına kısıtı
+  hızlı kaldıramaz: Storage API 402, kullanım fatura dönemi bitene kadar sayılır; öneri Pro + güvenli adımlar).
 
 ## Üreticiye açık sorular (cevap gelmeden Etsy'ye çıkmaz)
 0. **(2026-11-07, DSP canlı)** $550 (Model 1) ve $1.150 (Model 2) fiyatlarına taş ve taş takma dahil mi? Model 2'de
