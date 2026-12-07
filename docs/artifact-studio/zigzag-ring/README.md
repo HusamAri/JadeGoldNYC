@@ -3,6 +3,12 @@
 Reference: a Turkish shop's "Ince Zig Zag Yuzuk" (form only, `ref/`; their maker stamp was blurred out
 of the crop before it was used as a reference). Nothing of theirs is reused.
 
+## Status (2026-12-07)
+
+- Etsy draft **4634772129** (Leander, Rings, category 1239), created via Alura; 243 options, 10 images (order fixed after upload), 1080p video. Alura listing score 100.
+- Panel row `BAS-SBR-R01` linked; migration 0199 applied via pg_net (md5 25c63ee7…), variant seal f1df6c1a… matches.
+- Etsy grid uses 2 dropdowns (Metal × Ring Size), the Alura limit.
+
 ## Sizes (Turkey → USA)
 
 The reference sells Turkish sizes 5 to 20. A Turkish size is the inner circumference in mm minus 40,

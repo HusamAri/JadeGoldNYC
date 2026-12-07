@@ -111,6 +111,17 @@ Jade Gold NYC Etsy mağazası için uçtan uca yönetim/raporlama paneli. Tüm s
 - **Leander görsel dili (2026-12-07):** Leander listing görseli üretmeden önce
   `docs/artifact-studio/brand/leander/VISUAL-LANGUAGE.md` okunur (gri taş thumbnail,
   listing başına tek koyu/sıcak renk dünyası, bölüm başına sabit 10 kare dizisi).
+- **Yeni listing akışı = Alura (sahip talimatı 2026-12-07):** yeni Etsy taslağı
+  Alura `create_my_listing` ile açılır (state `draft`, `request_id` tekil). Görsel ve
+  video Alura'ya yalnız public https URL olarak gider: panel deploy'unu BEKLEME,
+  dosyaları Higgsfield `media_upload` → curl PUT → `media_confirm` ile yükle, dönen
+  `d2ol7oe51mr4n9.cloudfront.net/...` URL'lerini ver (önce byte md5 eşitliğini sına).
+  Alura sınırları: en çok 2 varyasyon ekseni → Karat+Renk tek `Metal` (514, ör.
+  "14K Yellow Gold") × `Ring Size` (513); fiziksel listing'de her offering'e
+  `processing_profile_id`. Alura görselleri paralel yükler ve sırayı korumaz (hepsi rank 1): create'ten hemen sonra `update_my_listing image_changes.order` ile hero ilk olacak şekilde sırala. Sonra `list_my_changes` + `get_my_listing include
+  inventory` ile doğrula, Etsy listing id'sini panel ürününe yaz. Repo kaydı
+  (catalog.py, migration, görseller, README) aynen sürer. Video: çok sahneli,
+  doğal, reklam filmi gibi (4 kesme, sessiz, 10 sn).
 - **Her yeni listing'e bir Etsy videosu** (sahip talimatı 2026-12-07): görsel setiyle
   birlikte 5–15 sn, sessiz (Etsy sesi oynatmaz), en az 1080p, ürün tek başına; kredi
   kuralı aynen geçerli (prompt + maliyet önce gösterilir, onay alınır, tek üretim).
