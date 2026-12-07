@@ -49,29 +49,43 @@ def price(karat, g):
 
 
 def size_label(s):
-    return f"US {int(s)}" if s == int(s) else f"US {int(s)} 1/2"
+    # the shop's existing Ring Size values (property 513) read "US 3.5", not "US 3 1/2"
+    return f"US {int(s)}" if s == int(s) else f"US {s}"
 
 
 NAME = "Open Diamond Ring"
-TITLE = "Open Diamond Ring, Solid Gold Two Stone Bezel Ring, Dainty Stacking Ring"
+TITLE = "Open Diamond Ring in 10K, 14K or 18K Solid Gold, Two Stone Bezel Stacker"
 TAGS = ["open diamond ring", "two stone ring", "bezel diamond ring", "open ring", "dainty diamond ring",
         "stacking ring", "solid gold ring", "minimalist ring", "natural diamond ring", "14k gold ring",
         "10k gold ring", "18k gold ring", "toi et moi ring"]
 
-LEAD = "A fine open ring in solid gold, with one small natural diamond at each end."
-STORY = ("The band is round 1.2 mm wire that stops short of closing. Each end finishes in a polished bezel cup "
-         "holding one diamond, so the two stones face each other across a narrow gap on top of the finger. "
-         "It is thin enough to wear every day and to stack with other bands.")
-METAL = ("Metal: solid 10K, 14K or 18K gold in yellow, white or rose. "
-         "White gold, not rhodium plated: a soft warm grey, warmer at 10K.")
-STONE = ("Stones: two natural diamonds, round brilliant cut, about 1.5 mm each, about 0.03 ct in total, "
-         "set in solid gold bezels.")
-SIZE = ("Size: US 3 to 16 in whole and half sizes. The ring is made to your size and keeps its shape; "
-        "it is not meant to be bent open or closed.")
-SHIP = ("Each piece is made to order in solid gold and ships free within the United States. "
-        "Add a gift message at checkout and it ships with the piece.")
-CARE = "Care: solid gold does not tarnish. Wipe it with a soft cloth; take it off for the gym and the pool."
-DESCRIPTION = "\n\n".join([LEAD, STORY, "\n".join([METAL, STONE, SIZE]), SHIP, CARE])
+LEAD = ("Open diamond ring in solid 10K, 14K or 18K gold, a fine round band that stops short of closing with one "
+        "natural diamond at each end, in yellow, white or rose gold, made to order and shipped from New Jersey.")
+STORY = ("Each end of the 1.2 mm band finishes in a polished bezel cup holding one small diamond, so the two stones "
+         "face each other across a narrow gap on top of the finger. It is thin enough to wear every day, alone or "
+         "stacked with plain bands.")
+DETAILS = "\n".join([
+    "DETAILS",
+    "Metal: solid 10K, 14K or 18K gold, choose yellow, white or rose. White gold is not rhodium plated: a soft warm grey, warmer at 10K.",
+    "Stones: two natural diamonds, round brilliant cut, about 1.5 mm each, about 0.03 ct in total, in solid gold bezels.",
+    "Band: 1.2 mm round, polished; the ring is made to your size and is not meant to be bent open or closed.",
+    "Sizes: any US size from 3 to 16, including half sizes.",
+    "What arrives: one ring.",
+])
+SIZING = "\n".join([
+    "SIZING",
+    "Choose your US size in the menu. Half sizes are available. This is a slim band, so choose your usual size; "
+    "message us before ordering if you are unsure of your size.",
+])
+MADE = "\n".join([
+    "MADE TO ORDER",
+    "Each piece is made to order in 3 to 5 business days and ships free within the United States from New Jersey. "
+    "Add a gift message at checkout and it ships with the piece.",
+])
+RETURNS = "RETURNS\nReturns and exchanges are accepted within 30 days, as described in the shop policies."
+CARE = ("CARE\nWipe the gold with a soft cloth, remove the piece before swimming, showering and heavy work, and store "
+        "it flat, apart from other jewelry.")
+DESCRIPTION = "\n\n".join([LEAD, STORY, DETAILS, SIZING, MADE, RETURNS, CARE])
 
 BAN = ["lab grown", "lab-grown", "moissanite", "cz", "cubic", "vermeil", "filled", "luck", "protect",
        "mejuri", "adjustable", "visualization", "ai-", "—", "–", "â", "gift for her"]
