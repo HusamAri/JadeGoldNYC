@@ -108,6 +108,9 @@ Jade Gold NYC Etsy mağazası için uçtan uca yönetim/raporlama paneli. Tüm s
   (3.2 mm band, Twin Seeds, Star Band, Moon Slide) bu kuralın dışında.
   Tek renkli bantlar 1,5 mm kalır. Ayrıntı:
   `docs/eon/pricing/2026-09-29-two-tone-1_6mm-250.sql`.
+- **Her yeni listing'e bir Etsy videosu** (sahip talimatı 2026-12-07): görsel setiyle
+  birlikte 5–15 sn, sessiz (Etsy sesi oynatmaz), en az 1080p, ürün tek başına; kredi
+  kuralı aynen geçerli (prompt + maliyet önce gösterilir, onay alınır, tek üretim).
 - **Tablo teslimatı = Apple Numbers, Excel DEĞİL** (kullanıcı talimatı 2026-08-15).
   Kullanıcı Mac'te Numbers kullanıyor; çıktılar ona göre kurulur. Kısıt: formüllü
   `.numbers` yalnız Numbers.app üretebilir (`numbers-parser` .numbers yazar ama
