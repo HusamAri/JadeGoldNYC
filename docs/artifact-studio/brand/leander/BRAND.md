@@ -189,6 +189,11 @@ headline to feel finished, the layout is wrong, not the type size.
 
 ## 8. Photography
 
+**Listing images follow `VISUAL-LANGUAGE.md` (studied from the live shop
+2026-12-07): grey stone thumbnail, one deep or warm colour world per listing in the
+gallery, a fixed 10-frame sequence per section.** Where it differs from the list
+below, VISUAL-LANGUAGE.md wins.
+
 The identity never competes with the product. Photography rules already in use
 in the shop stay in force and become brand rules:
 
