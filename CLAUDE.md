@@ -125,7 +125,7 @@ Jade Gold NYC Etsy mağazası için uçtan uca yönetim/raporlama paneli. Tüm s
   `d2ol7oe51mr4n9.cloudfront.net/...` URL'lerini ver (önce byte md5 eşitliğini sına).
   Alura sınırları: en çok 2 varyasyon ekseni → Karat+Renk tek `Metal` (514, ör.
   "14K Yellow Gold") × `Ring Size` (513); fiziksel listing'de her offering'e
-  `processing_profile_id`. Alura görselleri paralel yükler ve sırayı korumaz (hepsi rank 1): create'ten hemen sonra `update_my_listing image_changes.order` ile hero ilk olacak şekilde sırala. Sonra `list_my_changes` + `get_my_listing include
+  `processing_profile_id`. Alura görselleri paralel yükler ve sırayı korumaz (hepsi rank 1): create'ten hemen sonra `update_my_listing image_changes.order` ile hero ilk olacak şekilde sırala. Create en çok 10 görsel alır; fazlası (beden/gravür kartları) aynı `order` çağrısında pozisyonsuz `add` ile gider ve sıralanan id'lerin ardına düşer. Bazı nitelikler (Band color) tek değer alır. `get_my_listing` envanterin yalnız ilk 15 ürününü döker; tam envanter geri okuması panelin `price-sync?detail=1`'idir. Sonra `list_my_changes` + `get_my_listing include
   inventory` ile doğrula, Etsy listing id'sini panel ürününe yaz. Repo kaydı
   (catalog.py, migration, görseller, README) aynen sürer. Video: çok sahneli,
   doğal, reklam filmi gibi (4 kesme, sessiz, 10 sn).
