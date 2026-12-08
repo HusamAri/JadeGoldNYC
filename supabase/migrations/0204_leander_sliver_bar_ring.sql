@@ -1,4 +1,4 @@
--- 0203_leander_sliver_bar_ring.sql
+-- 0204_leander_sliver_bar_ring.sql
 -- Leander (by Artifact Studio Jewelry): Sliver Bar Ring, 1 listing, 243 variants
 -- (Karat x Metal Color x Ring Size), 10 images. Panel draft only; this migration does not write to Etsy.
 -- Source package: docs/artifact-studio/cizgi/ (catalog.py). Generator: gen_migration.py. DO NOT EDIT BY HAND.

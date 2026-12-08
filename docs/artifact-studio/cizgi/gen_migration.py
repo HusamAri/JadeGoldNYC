@@ -1,4 +1,4 @@
-"""catalog.json -> supabase/migrations/0203_leander_sliver_bar_ring.sql (+ seal.json).
+"""catalog.json -> supabase/migrations/0204_leander_sliver_bar_ring.sql (+ seal.json).
 
 Panel draft only (products.status='draft', etsy_listing_id null); nothing is written to Etsy.
 Shape of twig/gen_migration.py: one product, 243 variants (Karat x Metal Color x Ring Size),
@@ -79,7 +79,7 @@ meta = {
 SEP = ",\n"
 VROWS = SEP.join(f"  ({q(v['sku'])}, {q(n + ': ' + v['properties']['Karat'] + ' ' + v['properties']['Metal Color'] + ', ' + v['properties']['Ring Size'])}, {q(json.dumps(v['properties']))}, {v['price_cents']}, {v['grams']:.2f})" for v in it['variants'])
 GROWS = SEP.join(f"  ({p}, {q(u)}, {q(a)})" for p, u, a in gal)
-sql = f"""-- 0203_leander_sliver_bar_ring.sql
+sql = f"""-- 0204_leander_sliver_bar_ring.sql
 -- Leander (by Artifact Studio Jewelry): Sliver Bar Ring, 1 listing, 243 variants
 -- (Karat x Metal Color x Ring Size), 10 images. Panel draft only; this migration does not write to Etsy.
 -- Source package: docs/artifact-studio/cizgi/ (catalog.py). Generator: gen_migration.py. DO NOT EDIT BY HAND.
@@ -123,7 +123,7 @@ from (values
 join public.products p on p.org_id = '{ORG}' and p.sku = {q(it['sku'])} and p.etsy_listing_id is null
 where not exists (select 1 from public.listing_images li where li.product_id = p.id and li.url = g.url);
 """
-out = ROOT / "supabase/migrations/0203_leander_sliver_bar_ring.sql"
+out = ROOT / "supabase/migrations/0204_leander_sliver_bar_ring.sql"
 out.write_text(sql)
 json.dump({"variantSeal": SEAL, "variants": 243, "descMd5": DESC_MD5, "tagSeal": TAG_SEAL, "gallerySeal": GAL_SEAL},
           open(HERE / "seal.json", "w"), indent=1)
