@@ -1,0 +1,18 @@
+{
+ "model": "nano_banana_2", "aspect_ratio": "1:1", "resolution": "2k", "count": 1,
+ "why": "resolution default is 1k; always pass 2k. count is always 1 (CLAUDE.md).",
+ "reference": "tight crop of 01-hero.png (ring only), shape and colour only",
+ "ring": "the open ring from the reference image, copied exactly: thin round 1.2 mm polished gold wire that does not close, each open end finishing in a small round bezel cup holding one 1.5 mm round brilliant white diamond, the two diamonds facing each other across a narrow gap",
+ "style": "Warm ivory linen and pale stone, soft natural daylight from one side, one soft shadow. Only this one ring unless stated; no other jewellery, no text, no logo, no gradient, no vignette. True gold colour. Canon 50mm, f/2.8, ISO 400. Take only the ring's shape and colour from the reference, not its camera angle or framing.",
+ "frames": {
+  "02-flat": "The ring lies flat on ivory linen, camera directly above, the gap at the top of the frame so the open circle and both diamonds read clearly; ring fills about a third of the frame.",
+  "03-macro": "Close macro: the ring lies on ivory linen, camera a few centimetres away, the two bezel diamonds and the gap between them fill the frame, the rest of the wire curves out of focus.",
+  "04-index": "Worn on the index finger of a relaxed woman's hand resting on ivory linen, back of the hand to the camera, the gap and both diamonds on top of the finger; the ring is about 2 cm across, as wide as the finger; no other rings, no nail art, natural short nails.",
+  "05-fingertips": "Held upright between the thumb and index fingertip of a woman's hand against a plain ivory background; the ring is about the size of a fingertip, never larger; gap at the top.",
+  "06-profile": "Side view at table level: the ring stands on pale travertine, seen edge-on so the thin 1.2 mm wire reads as a fine line, one diamond toward the camera.",
+  "07-three-golds": "Three identical rings lie in a row on pale stone, camera above: yellow gold on the left, white gold in the middle, rose gold on the right; only the metal colour changes, shape and diamonds identical.",
+  "08-stone": "The ring stands on a small block of pale travertine in warm morning daylight, three-quarter view, gap toward the camera.",
+  "09-sleeve": "Worn on the ring finger of a woman's hand resting on a soft ivory knit sleeve, close crop on the hand, the gap and both diamonds on top; no other jewellery.",
+  "10-box": "The ring sits in a small open box of plain ivory uncoated board on ivory linen, three-quarter view from above; the box carries no logo, no print, no ribbon."
+ }
+}

@@ -2209,6 +2209,14 @@ repodaki hedefidir.
   kullanımı düşürmez (Supabase belgesi), kullanım fatura dönemi bitene kadar sayılır, ikinci aşımda bekleme süresi yoktur.
   Free sınıra inmek (1 GB + 0,5 GB) panelin canlı listing kopyalarını ve `audit_log`'un yarısını silmek demekti; plan bunu
   senaryo tablosuyla gösterdi, hiçbir şey silinmedi (`docs/supabase-depolama-temizlik-plani-2026-12.md`).
+  **Devamı (2026-12-07, Leander Open Diamond Ring) — panel yolu kısıtlıyken Etsy'ye ikinci yol Alura, ama aracın sözleşmesi
+  repo kuralından DAR olabilir:** kısıt drafts-push'u 401'e düşürdü (token UPDATE'i REST 402 yiyordu; MCP SQL çalışıyordu). Taslak
+  Alura `create_my_listing` ile açıldı: görseller ve video panelin kendi alan adından https URL, `request_id` idempotens. İki red,
+  ikisi de "Nothing was sent": (1) `property_values` en çok 2, repo kuralı 3 eksen; sahibe sayıyla soruldu, Karat+Renk tek `Metal`
+  eksenine birleşti (9 × 27 = 243, SKU ve fiyat aynı), istisna ürün metadata'sına ve README'ye yazıldı; (2) fiziksel listing'de her
+  offering `processing_profile_id` ister. Doğrulama: `list_my_changes` 13/13 applied, `get_my_listing` 243 ürün, panel satırı bağlandı.
+  Kural: yeni bir yazma aracında kuralı delmeden önce aracın sınırını sahibe göster; 60 KB'lık yükü elle iki kez göndermemek için önce
+  `dry_run: true` ile şemayı sına.
 
 ## Ürün/UX dersleri
 
