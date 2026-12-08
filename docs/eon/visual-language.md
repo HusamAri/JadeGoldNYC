@@ -124,8 +124,10 @@ Surfaces:
 | S11 | Real photo, unedited, last ("Real photo of the EON ...", alt text names the metal shown) | every listing |
 
 A gallery is about 10 photos (S1 to S9, no composition used twice), the S10 cards where the owner uses them (Y10,
-BW and FL do; the other five skip them), then S11 last. The video is a 5 to 6 second square cut of the gallery
-stills, no text.
+BW and FL do; the other five skip them), then S11 last. The reference listings carry a 5 to 6 second square cut of
+the gallery stills; **new listings get a 10 second, silent, four-cut commercial instead** (owner, 2026-12-07,
+CLAUDE.md): seedance_2_5 omni_reference, 1:1, three gallery frames as references, set in this world (macro glide,
+an orbit beside the accent glass, the ring slipped on, a resting hand), 720p upscaled to 1080.
 
 **Cards (S10)** are one template: charcoal paper under warm raking light, a serif caps title (WIDTH GUIDE, RING
 SIZE, INSIDE ENGRAVING), small monospace labels, a thin gold rule or plaque and "MEANING DESIGNED TO LAST".
