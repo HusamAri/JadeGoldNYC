@@ -12,6 +12,8 @@ Kaynak: `source/04-*.txt` (M4), okuma 2026-10-22.
 - İlk fotoğraf: tek bitmiş ürün, kolaj yok, yazı yok, iyi ışık; 1:1, 4:3, 3:4 kırpmada kesilmesin [M4 S7].
 - Set (en az 10): hero · elde ölçek · gravür makro · profil (genişlik/kalınlık) · DÜZENLENMEMİŞ gerçek · gerçek metal renkleri yan yana (renk değiştirilmemiş) · cetvel/para ölçek · damga yakın (14K/585) · gönderildiği gibi paket · stack/yaşam. Yazılı kartlar (font, beden, ayar/gram, bakım) slot 1 hariç [M4 §5].
 
+- **EON (2026-12-08):** EON galerisinin görsel dili, çekim listesi ve prompt blokları `docs/eon/visual-language.md`.
+
 ## Video
 - Listing başına 1; 3-15 sn; ≤100 MB; ≥500 px (1080 ideal); ses silinir [M4 S12]. Etsy "aramada görünümü iyileştirebilir" der; sıralama faktörü olduğuna dair birincil kaynak yok [M3 §1.6].
 

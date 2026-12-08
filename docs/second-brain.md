@@ -1331,6 +1331,19 @@ repodaki hedefidir.
   bırakmıştı. Yani sıkıştırma gecikmeli de olabilir; aynı turdaki geri okuma yetmez, bağımsız okuma
   bir süre SONRA da koşulmalı. Keten bir kez daha (onaylı kapsamda) 11'e alındı, bir dakika sonraki
   okumada ikisi de birebir 01..10 + keten.
+  **Güçlendirme (2026-12-06, EON-GKS7) — üçüncü taraf aracın "başarılı" raporu sırayı kanıtlamaz; panel
+  yolu kapalıyken onun sözleşmesini KODDAN kopyala, sırayı İÇERİKTEN doğrula:** Supabase 402 yüzünden
+  `ops/drafts-push` koşamadı, taslak Alura `create_my_listing` ile açıldı. Yük panelin kendi
+  fonksiyonlarıyla kuruldu (açıklama `stripPublicDescription`'dan geçti, slot 513/514, profiller
+  `resolveShopProfiles` kuralıyla), aynı `draftTransfer` CAS kilidi alındı, metin birebir geri okundu
+  (Alura'nın `*_version` alanı sha256'nın ilk 32 hanesi: bedava bayt eşitliği). Ama araç on görseli
+  eşzamanlı yükledi: her rank 1, sıra 02,03,05,08,01,... ve rapor "images[new:0..9] uygulandı, failed
+  boş" dedi. Yakalatan şey Etsy kopyalarını indirip kaynak dosyalarla küçültülmüş görüntü farkıyla
+  eşlemekti (≤0,22 karşı ≥31). Kural: (1) galeri sırası yükleyenin raporundan değil, yüklenen içeriğin
+  kaynakla eşlenmesinden okunur; (2) sıralı yükleme garantisi olmayan araçla galeri kurulacaksa sırayı
+  ayrı bir adımda kur ve o adımı da içerikten doğrula; (3) aracın kendi onay istemi reddedilirse yeniden
+  deneme yok: kusur kayda (`needs_review`) ve sahibe gider. Sahip "yanlışlıkla reddettim, yeniden iste"
+  deyince tek `image_changes.order` çağrısı sırayı kurdu (ranklar 1..10) ve içerik eşlemesi doğruladı.
 
 - **Sette tek bir detay değişince kareleri yeniden üretme, her kareyi KENDİSİNDEN düzenle; ve
   "exact copy, same metal" cümlesi renk karesinde yanlış rengi kopyalatır (2026-10-13):** Moth kolyenin
@@ -1443,6 +1456,18 @@ repodaki hedefidir.
   (2) üst yazı fotoğrafın boş alanını ister, boş alan yoksa kareyi değiştir ya da metni sil,
   fotoğrafı karartma; (3) feed tek dünyada durmalı, listing dünyası feed dünyasıyla çelişiyorsa
   listing karesini değil feed karesini üret.
+  **Güçlendirme (2026-12-08, EON görsel dili): sahibin bir ilkesini yasak listesine çevirmeden önce sahibin
+  beğendiği CANLI işi ölç.** Sahibin 2026-11-10 notu "doğal ışık, metal dokusu korunur, daha doğal, color
+  theory" idi; ben bunu "tek pencere, hiç renkli ışık yok, düşük doygun tamamlayıcı zemin, metal tek doygun öğe"
+  diye yasaklara çevirdim ve HS5'ten GKS7'ye yedi galeri bu brief'le üretildi. Sahip dört referans listing
+  gösterince dil başka çıktı: metale göre tek aksan renkli cam, sert güneş, traverten, yasemin, kaynağı karede
+  duran kostikler. Not bunlarla çelişmiyordu, çelişen benim yasaklarımdı; FR6'nın kusuru renk değil, rengin
+  kaynağının kadraj dışında olmasıydı. Aynı ailenin sekiz listing'i yan yana konunca sabit bir çekim listesi
+  (S1-S11) ve metal başına aksan (beyaz aqua, rose gül-mor) göründü; tek listing'e bakınca görünmezdi. Kural:
+  (1) estetik geri bildirimde önce sahibin canlı listing'lerinden referans bul ya da iste; (2) reddedilen
+  örnekte neyin yanlış olduğunu ayır (renk mi, nedensiz renk mi) ve yasağı o kadar dar yaz; (3) görsel dili
+  sıfatla değil ölçümle yaz (Lab palet, highlight ve gölge rengi, kontrast) ve bir ailenin tüm metal ve ayar
+  listing'lerini yan yana koy. Kayıt: `docs/eon/visual-language.md`.
 
 - **Yeni bir Etsy protokolünün taksonomi adı ve KÖKÜ koda yazılmadan önce canlı ağaçtan okunur;
   "mantıklı" kök yanlış köktür, ve bağlam devrinden sonra "yapılmadı" sandığın iş DB'de bitmiş
@@ -2024,6 +2049,13 @@ repodaki hedefidir.
   sarı ve rose kareleriyle yan yana konunca sarı okundu. Kural: (1) oranı halkanın derinliğindeki uzuvla, koordinatla ölç;
   (2) uzuvlar çelişirse kabul edilmiş emsal kareye kalibre et; (3) renk metriği ortam yansımasıyla kirlenir, son hakem setin
   kendi renk kareleridir.
+  **Güçlendirme-2 (2026-12-08, EON Harlequin): kabul aralığını yargılamadan ÖNCE kur, sahibin canlı listing'inden ve
+  aynı ölçüm aracıyla.** 08 v1'de (perde önünde el) bandı gözle "parmağın yarısı" bulup yeniden çektim (2 kredi). Aralığı
+  sonra kurdum: altın lekesinin kısa/uzun oranı (PCA, `bandpca.py`) sahibin referans listing'i 4560186803'ün üç el
+  fotoğrafında 0,38 / 0,45 / 0,50; v1 0,46 ile aralığın içindeydi, kusur değildi (v2 0,39, hero ile eşleşen altın rengi ve
+  perde için tutuldu). Aynı aralık videonun el kesmelerini (3 ve 4: 0,47-0,51, üst uçta) de geçirdi, 70 kredilik yeniden
+  üretim gerekmedi. Kural: oran ya da ölçek yüzünden yeniden çekmeden önce kabul aralığını sahibin kabul ettiği gerçek
+  karelerden, yeni kareyi ölçeceğin araçla çıkar; eşik gözden değil o aralıktan gelir.
 
 - **Kontrol döngüsünün kendisi de çürütülür: kanıt alanının dolu olduğunu, okuduğu tablonun RLS'te
   görünür olduğunu ve iki yöndeki hatasını ölçmeden "kuruldu" deme (2026-11-09):** 0178'in 11 muhasebe
@@ -2671,6 +2703,16 @@ repodaki hedefidir.
   yan yana ölçek gösteren karelerde boyut, bilinen bir nesneye göre sayıyla
   yazılır; (3) set ilk turdan sonra tek kontak baskısında yan yana okunur:
   kadraj kopyaları ve ölçek hatası orada görünür, kare kare bakınca görünmez.
+  **Güçlendirme-4 (2026-12-08, EON Harlequin): sahnenin konusu cümlede zayıfsa model referansın kendisini döndürür;
+  referans dış bir render'sa filigranı da gelir.** 03 v1 (parmak ucunda kıstırma) tek referansla, TDN'nin siyah-beyaz
+  render kırpımıyla gitti; sahne cümlesi eli yalnız "başparmak ve işaret parmağı yüzüğü kenarından tutar" diye anıp
+  zemini "odak dışı soluk aqua fon" diye geçiyordu. Çıktı render'ın kendisiydi: beyaz fonda gümüş yüzük, el yok, kenarda render'ın logo işaretleri
+  ve "diamond" kelimesi (başkasının markası, taşsız üründe taş iması). Aynı tek referansla 05 (el baştan tam tarifli) ve
+  iki B/W referansla yedi kare tuttu, yani kusuru referans + konusu zayıf cümle birlikte üretti. v2: cümle konuyla açıldı
+  ("A close photograph of a man's hand: ...") ve referans kendi onaylı hero'muzun sıkı bant kırpımı oldu ("tasarım, yüzey,
+  renk al; fon, ışık, açı alma; harf ya da işaret yok"); ilk denemede tuttu. Kural: (1) karenin konusunu sahne cümlesinin
+  başında tam kur, boşluğu referansın kadrajı doldurmasın; (2) yeniden çekimde dış render yerine onaylı hero'nun kırpımını
+  ver; (3) dış render referanslı her karede kenarları filigran ve logo metni için ayrıca oku.
 - **Üretilen görsel görevini yapmıyorsa önce "hangi BOYUT görünüyor?" diye sor;
   ve kareyi reddederken kusuru TEK TEK adlandır (2026-09-13):** Meridian'ın 05
   karesi "1,5 mm et kalınlığını göster" diye kurulmuştu ve iki turdur

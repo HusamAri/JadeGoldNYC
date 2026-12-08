@@ -1,0 +1,2951 @@
+{
+ "org": "9d0336c0-8772-456d-a80c-a5f2cfe7bbd0",
+ "source": "eon-harlequin-band-v1",
+ "etsy": {
+  "shopId": "61324215",
+  "categoryId": "1247",
+  "categoryPath": "Jewelry > Rings > Wedding & Engagement > Wedding Bands",
+  "sectionId": "59712574",
+  "sectionTitle": "Textured Gold Bands",
+  "shippingProfileId": "280617172615",
+  "returnPolicyId": "1399239750589",
+  "processingProfileId": "1402619742170",
+  "processing": "made_to_order, 3 to 5 days (as EON-GKS7)",
+  "whoMade": "i_did",
+  "whenMade": "made_to_order",
+  "quantityPerVariant": 20,
+  "dimensions": {
+   "length": 4,
+   "width": 4,
+   "height": 2,
+   "unit": "in",
+   "weight": 3,
+   "weight_unit": "oz"
+  },
+  "source": "EON reference listing 4560186803 and the EON-GKS7 Alura draft (docs/eon/lab-grown/README.md)"
+ },
+ "pricingBasis": {
+  "spotUsdOzt": 3769.41,
+  "spotSource": "gold-api.com 2026-12-08T18:31Z",
+  "stressSpot": 4160.0,
+  "rule": "A: Willow formula ((g + 1) x spot / 31.1034768 x fineness x 1.08 + 130 + 8 + 22) x 2.05 / 0.75, up to USD 5; every variant >= the Cyber floor at the stress spot",
+  "estimated": [
+   "grams from the engine's 1.5 mm table, 6 mm column, half sizes interpolated (no maker quote)",
+   "labour as the Willow family (USD 130), not quoted for the harlequin pattern"
+  ]
+ },
+ "items": [
+  {
+   "id": "HQ6",
+   "productId": "1d702840-1578-5481-ac51-3add378cd5c1",
+   "sku": "EON-HQ6",
+   "productType": "ring",
+   "listingProtocol": "wedding_band",
+   "name": "Harlequin Wedding Band",
+   "title": "Harlequin Pattern Gold Wedding Band, 6mm, Solid 10K 14K 18K, Yellow White Rose",
+   "tags": [
+    "mens wedding band",
+    "gold wedding band",
+    "harlequin ring",
+    "geometric band",
+    "patterned gold band",
+    "6mm wedding band",
+    "10k gold band",
+    "14k gold band",
+    "18k gold band",
+    "white gold band",
+    "rose gold band",
+    "comfort fit band",
+    "engraved ring"
+   ],
+   "materials": [
+    "Solid 10K yellow gold",
+    "Solid 10K white gold",
+    "Solid 10K rose gold",
+    "Solid 14K yellow gold",
+    "Solid 14K white gold",
+    "Solid 14K rose gold",
+    "Solid 18K yellow gold",
+    "Solid 18K white gold",
+    "Solid 18K rose gold"
+   ],
+   "description": "Harlequin wedding band in solid 10K, 14K or 18K gold, in yellow, white or rose gold: a 6mm band with one row of polished rhombus shapes cut all the way around it on a finely frosted ground. Made to order in your size, with optional inside engraving.\n\nTHE DETAILS\nMetal: solid 10K, 14K or 18K gold, in yellow, white or rose. Solid gold throughout, never gold plated or gold filled.\nPattern: one continuous row of rhombus shapes, squares turned on point and touching point to point, outlined by fine cut lines; the rhombuses are polished and the small triangles between them are frosted.\nEdges: a narrow mirror-polished rail along each edge with a small polished step, set off from the pattern by a fine groove.\nFit: polished comfort-fit interior.\nWidth: 6mm.\nThickness: 1.5mm.\nSizes: US 4 through 16, whole and half sizes.\nStones: none. The pattern is cut into the gold.\n\nThe polished rhombuses catch the light one after another as the hand moves, while the frosted ground between them stays soft, so the pattern reads clearly from across a table and stays quiet up close.\n\nMETAL AND SIZE\nChoose Metal (10K, 14K or 18K in yellow, white or rose gold) and Ring Size, US 4 through 16, including half sizes. A 6mm band can feel a little snugger than a narrow one, so message us before ordering if you are between sizes.\n\nINSIDE ENGRAVING\nInside band engraving: enter the exact text, up to 30 characters including spaces. Leave blank for no engraving.\nEngraving Font: choose 1 | Prata, 2 | Cinzel, 3 | Cinzel Decorative or 4 | Great Vibes.\n\nMADE TO ORDER\nEach band is made to order for the karat, color and size you select, with the polished rhombuses and the frosted ground finished by hand. The delivery date shown at checkout includes the making time. Shipping and return terms follow the shop policies shown at checkout.\n\nCARE\nClean with warm water, mild soap and a soft cloth. Avoid chlorine and abrasive compounds. Store the ring separately when it is not being worn.\n\nWHY EON\nHarlequin repeats one simple shape around the band, bright against frosted, so a plain wedding band gains a steady rhythm without turning ornamental.",
+   "dims": "6 x 1.5 mm flat band, polished stepped rails, recessed field with a row of polished rhombuses on a frosted ground, comfort fit",
+   "variationAxes": {
+    "panel": [
+     "Karat",
+     "Metal Color",
+     "Ring Size"
+    ],
+    "etsy": [
+     [
+      "514",
+      "Metal"
+     ],
+     [
+      "513",
+      "Ring Size"
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "sku": "EON-HQ6-10KY-US4",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 4"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 120000,
+     "grams": 4.11,
+     "floorList": 859
+    },
+    {
+     "sku": "EON-HQ6-10KY-US4_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 4.5"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 121500,
+     "grams": 4.205,
+     "floorList": 875
+    },
+    {
+     "sku": "EON-HQ6-10KY-US5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 5"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 123000,
+     "grams": 4.3,
+     "floorList": 891
+    },
+    {
+     "sku": "EON-HQ6-10KY-US5_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 5.5"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 124500,
+     "grams": 4.4,
+     "floorList": 905
+    },
+    {
+     "sku": "EON-HQ6-10KY-US6",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 6"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 126000,
+     "grams": 4.5,
+     "floorList": 919
+    },
+    {
+     "sku": "EON-HQ6-10KY-US6_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 6.5"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 127500,
+     "grams": 4.6,
+     "floorList": 933
+    },
+    {
+     "sku": "EON-HQ6-10KY-US7",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 7"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 129000,
+     "grams": 4.7,
+     "floorList": 947
+    },
+    {
+     "sku": "EON-HQ6-10KY-US7_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 7.5"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 130500,
+     "grams": 4.8,
+     "floorList": 962
+    },
+    {
+     "sku": "EON-HQ6-10KY-US8",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 8"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 132000,
+     "grams": 4.9,
+     "floorList": 976
+    },
+    {
+     "sku": "EON-HQ6-10KY-US8_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 8.5"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 133500,
+     "grams": 5.0,
+     "floorList": 990
+    },
+    {
+     "sku": "EON-HQ6-10KY-US9",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 9"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 135000,
+     "grams": 5.1,
+     "floorList": 1004
+    },
+    {
+     "sku": "EON-HQ6-10KY-US9_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 9.5"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 136500,
+     "grams": 5.2,
+     "floorList": 1018
+    },
+    {
+     "sku": "EON-HQ6-10KY-US10",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 10"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 138000,
+     "grams": 5.3,
+     "floorList": 1032
+    },
+    {
+     "sku": "EON-HQ6-10KY-US10_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 10.5"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 139500,
+     "grams": 5.4,
+     "floorList": 1046
+    },
+    {
+     "sku": "EON-HQ6-10KY-US11",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 11"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 141000,
+     "grams": 5.5,
+     "floorList": 1061
+    },
+    {
+     "sku": "EON-HQ6-10KY-US11_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 11.5"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 142500,
+     "grams": 5.6,
+     "floorList": 1075
+    },
+    {
+     "sku": "EON-HQ6-10KY-US12",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 12"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 144000,
+     "grams": 5.7,
+     "floorList": 1089
+    },
+    {
+     "sku": "EON-HQ6-10KY-US12_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 12.5"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 145500,
+     "grams": 5.8,
+     "floorList": 1103
+    },
+    {
+     "sku": "EON-HQ6-10KY-US13",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 13"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 147000,
+     "grams": 5.9,
+     "floorList": 1117
+    },
+    {
+     "sku": "EON-HQ6-10KY-US13_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 13.5"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 148500,
+     "grams": 6.0,
+     "floorList": 1131
+    },
+    {
+     "sku": "EON-HQ6-10KY-US14",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 14"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 150000,
+     "grams": 6.1,
+     "floorList": 1145
+    },
+    {
+     "sku": "EON-HQ6-10KY-US14_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 14.5"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 151500,
+     "grams": 6.195,
+     "floorList": 1159
+    },
+    {
+     "sku": "EON-HQ6-10KY-US15",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 15"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 152500,
+     "grams": 6.29,
+     "floorList": 1172
+    },
+    {
+     "sku": "EON-HQ6-10KY-US15_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 15.5"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 154000,
+     "grams": 6.39,
+     "floorList": 1187
+    },
+    {
+     "sku": "EON-HQ6-10KY-US16",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 16"
+     },
+     "metal": "10K Yellow Gold",
+     "price_cents": 155500,
+     "grams": 6.49,
+     "floorList": 1201
+    },
+    {
+     "sku": "EON-HQ6-10KW-US4",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 4"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 120000,
+     "grams": 4.11,
+     "floorList": 859
+    },
+    {
+     "sku": "EON-HQ6-10KW-US4_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 4.5"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 121500,
+     "grams": 4.205,
+     "floorList": 875
+    },
+    {
+     "sku": "EON-HQ6-10KW-US5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 5"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 123000,
+     "grams": 4.3,
+     "floorList": 891
+    },
+    {
+     "sku": "EON-HQ6-10KW-US5_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 5.5"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 124500,
+     "grams": 4.4,
+     "floorList": 905
+    },
+    {
+     "sku": "EON-HQ6-10KW-US6",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 6"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 126000,
+     "grams": 4.5,
+     "floorList": 919
+    },
+    {
+     "sku": "EON-HQ6-10KW-US6_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 6.5"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 127500,
+     "grams": 4.6,
+     "floorList": 933
+    },
+    {
+     "sku": "EON-HQ6-10KW-US7",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 7"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 129000,
+     "grams": 4.7,
+     "floorList": 947
+    },
+    {
+     "sku": "EON-HQ6-10KW-US7_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 7.5"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 130500,
+     "grams": 4.8,
+     "floorList": 962
+    },
+    {
+     "sku": "EON-HQ6-10KW-US8",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 8"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 132000,
+     "grams": 4.9,
+     "floorList": 976
+    },
+    {
+     "sku": "EON-HQ6-10KW-US8_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 8.5"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 133500,
+     "grams": 5.0,
+     "floorList": 990
+    },
+    {
+     "sku": "EON-HQ6-10KW-US9",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 9"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 135000,
+     "grams": 5.1,
+     "floorList": 1004
+    },
+    {
+     "sku": "EON-HQ6-10KW-US9_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 9.5"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 136500,
+     "grams": 5.2,
+     "floorList": 1018
+    },
+    {
+     "sku": "EON-HQ6-10KW-US10",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 10"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 138000,
+     "grams": 5.3,
+     "floorList": 1032
+    },
+    {
+     "sku": "EON-HQ6-10KW-US10_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 10.5"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 139500,
+     "grams": 5.4,
+     "floorList": 1046
+    },
+    {
+     "sku": "EON-HQ6-10KW-US11",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 11"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 141000,
+     "grams": 5.5,
+     "floorList": 1061
+    },
+    {
+     "sku": "EON-HQ6-10KW-US11_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 11.5"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 142500,
+     "grams": 5.6,
+     "floorList": 1075
+    },
+    {
+     "sku": "EON-HQ6-10KW-US12",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 12"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 144000,
+     "grams": 5.7,
+     "floorList": 1089
+    },
+    {
+     "sku": "EON-HQ6-10KW-US12_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 12.5"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 145500,
+     "grams": 5.8,
+     "floorList": 1103
+    },
+    {
+     "sku": "EON-HQ6-10KW-US13",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 13"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 147000,
+     "grams": 5.9,
+     "floorList": 1117
+    },
+    {
+     "sku": "EON-HQ6-10KW-US13_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 13.5"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 148500,
+     "grams": 6.0,
+     "floorList": 1131
+    },
+    {
+     "sku": "EON-HQ6-10KW-US14",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 14"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 150000,
+     "grams": 6.1,
+     "floorList": 1145
+    },
+    {
+     "sku": "EON-HQ6-10KW-US14_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 14.5"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 151500,
+     "grams": 6.195,
+     "floorList": 1159
+    },
+    {
+     "sku": "EON-HQ6-10KW-US15",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 15"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 152500,
+     "grams": 6.29,
+     "floorList": 1172
+    },
+    {
+     "sku": "EON-HQ6-10KW-US15_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 15.5"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 154000,
+     "grams": 6.39,
+     "floorList": 1187
+    },
+    {
+     "sku": "EON-HQ6-10KW-US16",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 16"
+     },
+     "metal": "10K White Gold",
+     "price_cents": 155500,
+     "grams": 6.49,
+     "floorList": 1201
+    },
+    {
+     "sku": "EON-HQ6-10KR-US4",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 4"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 120000,
+     "grams": 4.11,
+     "floorList": 859
+    },
+    {
+     "sku": "EON-HQ6-10KR-US4_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 4.5"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 121500,
+     "grams": 4.205,
+     "floorList": 875
+    },
+    {
+     "sku": "EON-HQ6-10KR-US5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 5"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 123000,
+     "grams": 4.3,
+     "floorList": 891
+    },
+    {
+     "sku": "EON-HQ6-10KR-US5_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 5.5"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 124500,
+     "grams": 4.4,
+     "floorList": 905
+    },
+    {
+     "sku": "EON-HQ6-10KR-US6",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 6"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 126000,
+     "grams": 4.5,
+     "floorList": 919
+    },
+    {
+     "sku": "EON-HQ6-10KR-US6_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 6.5"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 127500,
+     "grams": 4.6,
+     "floorList": 933
+    },
+    {
+     "sku": "EON-HQ6-10KR-US7",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 7"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 129000,
+     "grams": 4.7,
+     "floorList": 947
+    },
+    {
+     "sku": "EON-HQ6-10KR-US7_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 7.5"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 130500,
+     "grams": 4.8,
+     "floorList": 962
+    },
+    {
+     "sku": "EON-HQ6-10KR-US8",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 8"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 132000,
+     "grams": 4.9,
+     "floorList": 976
+    },
+    {
+     "sku": "EON-HQ6-10KR-US8_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 8.5"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 133500,
+     "grams": 5.0,
+     "floorList": 990
+    },
+    {
+     "sku": "EON-HQ6-10KR-US9",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 9"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 135000,
+     "grams": 5.1,
+     "floorList": 1004
+    },
+    {
+     "sku": "EON-HQ6-10KR-US9_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 9.5"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 136500,
+     "grams": 5.2,
+     "floorList": 1018
+    },
+    {
+     "sku": "EON-HQ6-10KR-US10",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 10"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 138000,
+     "grams": 5.3,
+     "floorList": 1032
+    },
+    {
+     "sku": "EON-HQ6-10KR-US10_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 10.5"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 139500,
+     "grams": 5.4,
+     "floorList": 1046
+    },
+    {
+     "sku": "EON-HQ6-10KR-US11",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 11"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 141000,
+     "grams": 5.5,
+     "floorList": 1061
+    },
+    {
+     "sku": "EON-HQ6-10KR-US11_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 11.5"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 142500,
+     "grams": 5.6,
+     "floorList": 1075
+    },
+    {
+     "sku": "EON-HQ6-10KR-US12",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 12"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 144000,
+     "grams": 5.7,
+     "floorList": 1089
+    },
+    {
+     "sku": "EON-HQ6-10KR-US12_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 12.5"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 145500,
+     "grams": 5.8,
+     "floorList": 1103
+    },
+    {
+     "sku": "EON-HQ6-10KR-US13",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 13"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 147000,
+     "grams": 5.9,
+     "floorList": 1117
+    },
+    {
+     "sku": "EON-HQ6-10KR-US13_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 13.5"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 148500,
+     "grams": 6.0,
+     "floorList": 1131
+    },
+    {
+     "sku": "EON-HQ6-10KR-US14",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 14"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 150000,
+     "grams": 6.1,
+     "floorList": 1145
+    },
+    {
+     "sku": "EON-HQ6-10KR-US14_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 14.5"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 151500,
+     "grams": 6.195,
+     "floorList": 1159
+    },
+    {
+     "sku": "EON-HQ6-10KR-US15",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 15"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 152500,
+     "grams": 6.29,
+     "floorList": 1172
+    },
+    {
+     "sku": "EON-HQ6-10KR-US15_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 15.5"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 154000,
+     "grams": 6.39,
+     "floorList": 1187
+    },
+    {
+     "sku": "EON-HQ6-10KR-US16",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 16"
+     },
+     "metal": "10K Rose Gold",
+     "price_cents": 155500,
+     "grams": 6.49,
+     "floorList": 1201
+    },
+    {
+     "sku": "EON-HQ6-14KY-US4",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 4"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 162500,
+     "grams": 4.67,
+     "floorList": 1169
+    },
+    {
+     "sku": "EON-HQ6-14KY-US4_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 4.5"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 165000,
+     "grams": 4.78,
+     "floorList": 1189
+    },
+    {
+     "sku": "EON-HQ6-14KY-US5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 5"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 167500,
+     "grams": 4.89,
+     "floorList": 1209
+    },
+    {
+     "sku": "EON-HQ6-14KY-US5_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 5.5"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 169500,
+     "grams": 5.005,
+     "floorList": 1230
+    },
+    {
+     "sku": "EON-HQ6-14KY-US6",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 6"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 172000,
+     "grams": 5.12,
+     "floorList": 1251
+    },
+    {
+     "sku": "EON-HQ6-14KY-US6_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 6.5"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 174500,
+     "grams": 5.23,
+     "floorList": 1271
+    },
+    {
+     "sku": "EON-HQ6-14KY-US7",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 7"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 176500,
+     "grams": 5.34,
+     "floorList": 1291
+    },
+    {
+     "sku": "EON-HQ6-14KY-US7_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 7.5"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 179000,
+     "grams": 5.455,
+     "floorList": 1312
+    },
+    {
+     "sku": "EON-HQ6-14KY-US8",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 8"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 181500,
+     "grams": 5.57,
+     "floorList": 1333
+    },
+    {
+     "sku": "EON-HQ6-14KY-US8_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 8.5"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 184000,
+     "grams": 5.685,
+     "floorList": 1356
+    },
+    {
+     "sku": "EON-HQ6-14KY-US9",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 9"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 186500,
+     "grams": 5.8,
+     "floorList": 1380
+    },
+    {
+     "sku": "EON-HQ6-14KY-US9_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 9.5"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 188500,
+     "grams": 5.91,
+     "floorList": 1403
+    },
+    {
+     "sku": "EON-HQ6-14KY-US10",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 10"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 191000,
+     "grams": 6.02,
+     "floorList": 1425
+    },
+    {
+     "sku": "EON-HQ6-14KY-US10_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 10.5"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 193500,
+     "grams": 6.135,
+     "floorList": 1449
+    },
+    {
+     "sku": "EON-HQ6-14KY-US11",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 11"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 195500,
+     "grams": 6.25,
+     "floorList": 1472
+    },
+    {
+     "sku": "EON-HQ6-14KY-US11_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 11.5"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 198000,
+     "grams": 6.36,
+     "floorList": 1495
+    },
+    {
+     "sku": "EON-HQ6-14KY-US12",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 12"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 200500,
+     "grams": 6.47,
+     "floorList": 1517
+    },
+    {
+     "sku": "EON-HQ6-14KY-US12_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 12.5"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 202500,
+     "grams": 6.585,
+     "floorList": 1541
+    },
+    {
+     "sku": "EON-HQ6-14KY-US13",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 13"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 205000,
+     "grams": 6.7,
+     "floorList": 1564
+    },
+    {
+     "sku": "EON-HQ6-14KY-US13_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 13.5"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 207500,
+     "grams": 6.815,
+     "floorList": 1588
+    },
+    {
+     "sku": "EON-HQ6-14KY-US14",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 14"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 210000,
+     "grams": 6.93,
+     "floorList": 1612
+    },
+    {
+     "sku": "EON-HQ6-14KY-US14_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 14.5"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 212000,
+     "grams": 7.04,
+     "floorList": 1634
+    },
+    {
+     "sku": "EON-HQ6-14KY-US15",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 15"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 214500,
+     "grams": 7.15,
+     "floorList": 1657
+    },
+    {
+     "sku": "EON-HQ6-14KY-US15_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 15.5"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 217000,
+     "grams": 7.265,
+     "floorList": 1680
+    },
+    {
+     "sku": "EON-HQ6-14KY-US16",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 16"
+     },
+     "metal": "14K Yellow Gold",
+     "price_cents": 219500,
+     "grams": 7.38,
+     "floorList": 1704
+    },
+    {
+     "sku": "EON-HQ6-14KW-US4",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 4"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 162500,
+     "grams": 4.67,
+     "floorList": 1169
+    },
+    {
+     "sku": "EON-HQ6-14KW-US4_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 4.5"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 165000,
+     "grams": 4.78,
+     "floorList": 1189
+    },
+    {
+     "sku": "EON-HQ6-14KW-US5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 5"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 167500,
+     "grams": 4.89,
+     "floorList": 1209
+    },
+    {
+     "sku": "EON-HQ6-14KW-US5_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 5.5"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 169500,
+     "grams": 5.005,
+     "floorList": 1230
+    },
+    {
+     "sku": "EON-HQ6-14KW-US6",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 6"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 172000,
+     "grams": 5.12,
+     "floorList": 1251
+    },
+    {
+     "sku": "EON-HQ6-14KW-US6_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 6.5"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 174500,
+     "grams": 5.23,
+     "floorList": 1271
+    },
+    {
+     "sku": "EON-HQ6-14KW-US7",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 7"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 176500,
+     "grams": 5.34,
+     "floorList": 1291
+    },
+    {
+     "sku": "EON-HQ6-14KW-US7_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 7.5"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 179000,
+     "grams": 5.455,
+     "floorList": 1312
+    },
+    {
+     "sku": "EON-HQ6-14KW-US8",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 8"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 181500,
+     "grams": 5.57,
+     "floorList": 1333
+    },
+    {
+     "sku": "EON-HQ6-14KW-US8_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 8.5"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 184000,
+     "grams": 5.685,
+     "floorList": 1356
+    },
+    {
+     "sku": "EON-HQ6-14KW-US9",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 9"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 186500,
+     "grams": 5.8,
+     "floorList": 1380
+    },
+    {
+     "sku": "EON-HQ6-14KW-US9_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 9.5"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 188500,
+     "grams": 5.91,
+     "floorList": 1403
+    },
+    {
+     "sku": "EON-HQ6-14KW-US10",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 10"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 191000,
+     "grams": 6.02,
+     "floorList": 1425
+    },
+    {
+     "sku": "EON-HQ6-14KW-US10_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 10.5"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 193500,
+     "grams": 6.135,
+     "floorList": 1449
+    },
+    {
+     "sku": "EON-HQ6-14KW-US11",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 11"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 195500,
+     "grams": 6.25,
+     "floorList": 1472
+    },
+    {
+     "sku": "EON-HQ6-14KW-US11_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 11.5"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 198000,
+     "grams": 6.36,
+     "floorList": 1495
+    },
+    {
+     "sku": "EON-HQ6-14KW-US12",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 12"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 200500,
+     "grams": 6.47,
+     "floorList": 1517
+    },
+    {
+     "sku": "EON-HQ6-14KW-US12_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 12.5"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 202500,
+     "grams": 6.585,
+     "floorList": 1541
+    },
+    {
+     "sku": "EON-HQ6-14KW-US13",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 13"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 205000,
+     "grams": 6.7,
+     "floorList": 1564
+    },
+    {
+     "sku": "EON-HQ6-14KW-US13_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 13.5"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 207500,
+     "grams": 6.815,
+     "floorList": 1588
+    },
+    {
+     "sku": "EON-HQ6-14KW-US14",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 14"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 210000,
+     "grams": 6.93,
+     "floorList": 1612
+    },
+    {
+     "sku": "EON-HQ6-14KW-US14_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 14.5"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 212000,
+     "grams": 7.04,
+     "floorList": 1634
+    },
+    {
+     "sku": "EON-HQ6-14KW-US15",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 15"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 214500,
+     "grams": 7.15,
+     "floorList": 1657
+    },
+    {
+     "sku": "EON-HQ6-14KW-US15_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 15.5"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 217000,
+     "grams": 7.265,
+     "floorList": 1680
+    },
+    {
+     "sku": "EON-HQ6-14KW-US16",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 16"
+     },
+     "metal": "14K White Gold",
+     "price_cents": 219500,
+     "grams": 7.38,
+     "floorList": 1704
+    },
+    {
+     "sku": "EON-HQ6-14KR-US4",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 4"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 162500,
+     "grams": 4.67,
+     "floorList": 1169
+    },
+    {
+     "sku": "EON-HQ6-14KR-US4_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 4.5"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 165000,
+     "grams": 4.78,
+     "floorList": 1189
+    },
+    {
+     "sku": "EON-HQ6-14KR-US5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 5"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 167500,
+     "grams": 4.89,
+     "floorList": 1209
+    },
+    {
+     "sku": "EON-HQ6-14KR-US5_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 5.5"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 169500,
+     "grams": 5.005,
+     "floorList": 1230
+    },
+    {
+     "sku": "EON-HQ6-14KR-US6",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 6"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 172000,
+     "grams": 5.12,
+     "floorList": 1251
+    },
+    {
+     "sku": "EON-HQ6-14KR-US6_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 6.5"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 174500,
+     "grams": 5.23,
+     "floorList": 1271
+    },
+    {
+     "sku": "EON-HQ6-14KR-US7",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 7"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 176500,
+     "grams": 5.34,
+     "floorList": 1291
+    },
+    {
+     "sku": "EON-HQ6-14KR-US7_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 7.5"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 179000,
+     "grams": 5.455,
+     "floorList": 1312
+    },
+    {
+     "sku": "EON-HQ6-14KR-US8",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 8"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 181500,
+     "grams": 5.57,
+     "floorList": 1333
+    },
+    {
+     "sku": "EON-HQ6-14KR-US8_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 8.5"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 184000,
+     "grams": 5.685,
+     "floorList": 1356
+    },
+    {
+     "sku": "EON-HQ6-14KR-US9",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 9"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 186500,
+     "grams": 5.8,
+     "floorList": 1380
+    },
+    {
+     "sku": "EON-HQ6-14KR-US9_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 9.5"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 188500,
+     "grams": 5.91,
+     "floorList": 1403
+    },
+    {
+     "sku": "EON-HQ6-14KR-US10",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 10"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 191000,
+     "grams": 6.02,
+     "floorList": 1425
+    },
+    {
+     "sku": "EON-HQ6-14KR-US10_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 10.5"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 193500,
+     "grams": 6.135,
+     "floorList": 1449
+    },
+    {
+     "sku": "EON-HQ6-14KR-US11",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 11"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 195500,
+     "grams": 6.25,
+     "floorList": 1472
+    },
+    {
+     "sku": "EON-HQ6-14KR-US11_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 11.5"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 198000,
+     "grams": 6.36,
+     "floorList": 1495
+    },
+    {
+     "sku": "EON-HQ6-14KR-US12",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 12"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 200500,
+     "grams": 6.47,
+     "floorList": 1517
+    },
+    {
+     "sku": "EON-HQ6-14KR-US12_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 12.5"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 202500,
+     "grams": 6.585,
+     "floorList": 1541
+    },
+    {
+     "sku": "EON-HQ6-14KR-US13",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 13"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 205000,
+     "grams": 6.7,
+     "floorList": 1564
+    },
+    {
+     "sku": "EON-HQ6-14KR-US13_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 13.5"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 207500,
+     "grams": 6.815,
+     "floorList": 1588
+    },
+    {
+     "sku": "EON-HQ6-14KR-US14",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 14"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 210000,
+     "grams": 6.93,
+     "floorList": 1612
+    },
+    {
+     "sku": "EON-HQ6-14KR-US14_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 14.5"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 212000,
+     "grams": 7.04,
+     "floorList": 1634
+    },
+    {
+     "sku": "EON-HQ6-14KR-US15",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 15"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 214500,
+     "grams": 7.15,
+     "floorList": 1657
+    },
+    {
+     "sku": "EON-HQ6-14KR-US15_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 15.5"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 217000,
+     "grams": 7.265,
+     "floorList": 1680
+    },
+    {
+     "sku": "EON-HQ6-14KR-US16",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 16"
+     },
+     "metal": "14K Rose Gold",
+     "price_cents": 219500,
+     "grams": 7.38,
+     "floorList": 1704
+    },
+    {
+     "sku": "EON-HQ6-18KY-US4",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 4"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 215500,
+     "grams": 5.4,
+     "floorList": 1587
+    },
+    {
+     "sku": "EON-HQ6-18KY-US4_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 4.5"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 219000,
+     "grams": 5.515,
+     "floorList": 1616
+    },
+    {
+     "sku": "EON-HQ6-18KY-US5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 5"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 222000,
+     "grams": 5.63,
+     "floorList": 1645
+    },
+    {
+     "sku": "EON-HQ6-18KY-US5_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 5.5"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 225000,
+     "grams": 5.745,
+     "floorList": 1674
+    },
+    {
+     "sku": "EON-HQ6-18KY-US6",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 6"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 228000,
+     "grams": 5.86,
+     "floorList": 1703
+    },
+    {
+     "sku": "EON-HQ6-18KY-US6_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 6.5"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 231000,
+     "grams": 5.97,
+     "floorList": 1730
+    },
+    {
+     "sku": "EON-HQ6-18KY-US7",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 7"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 234000,
+     "grams": 6.08,
+     "floorList": 1758
+    },
+    {
+     "sku": "EON-HQ6-18KY-US7_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 7.5"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 237000,
+     "grams": 6.195,
+     "floorList": 1787
+    },
+    {
+     "sku": "EON-HQ6-18KY-US8",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 8"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 240000,
+     "grams": 6.31,
+     "floorList": 1816
+    },
+    {
+     "sku": "EON-HQ6-18KY-US8_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 8.5"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 243000,
+     "grams": 6.42,
+     "floorList": 1843
+    },
+    {
+     "sku": "EON-HQ6-18KY-US9",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 9"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 246000,
+     "grams": 6.53,
+     "floorList": 1871
+    },
+    {
+     "sku": "EON-HQ6-18KY-US9_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 9.5"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 249000,
+     "grams": 6.645,
+     "floorList": 1900
+    },
+    {
+     "sku": "EON-HQ6-18KY-US10",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 10"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 252000,
+     "grams": 6.76,
+     "floorList": 1929
+    },
+    {
+     "sku": "EON-HQ6-18KY-US10_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 10.5"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 255000,
+     "grams": 6.87,
+     "floorList": 1956
+    },
+    {
+     "sku": "EON-HQ6-18KY-US11",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 11"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 258000,
+     "grams": 6.98,
+     "floorList": 1984
+    },
+    {
+     "sku": "EON-HQ6-18KY-US11_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 11.5"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 261000,
+     "grams": 7.095,
+     "floorList": 2013
+    },
+    {
+     "sku": "EON-HQ6-18KY-US12",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 12"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 264500,
+     "grams": 7.21,
+     "floorList": 2042
+    },
+    {
+     "sku": "EON-HQ6-18KY-US12_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 12.5"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 267500,
+     "grams": 7.325,
+     "floorList": 2071
+    },
+    {
+     "sku": "EON-HQ6-18KY-US13",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 13"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 270500,
+     "grams": 7.44,
+     "floorList": 2099
+    },
+    {
+     "sku": "EON-HQ6-18KY-US13_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 13.5"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 272000,
+     "grams": 7.505,
+     "floorList": 2116
+    },
+    {
+     "sku": "EON-HQ6-18KY-US14",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 14"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 274000,
+     "grams": 7.57,
+     "floorList": 2132
+    },
+    {
+     "sku": "EON-HQ6-18KY-US14_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 14.5"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 279000,
+     "grams": 7.75,
+     "floorList": 2177
+    },
+    {
+     "sku": "EON-HQ6-18KY-US15",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 15"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 283500,
+     "grams": 7.93,
+     "floorList": 2222
+    },
+    {
+     "sku": "EON-HQ6-18KY-US15_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 15.5"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 286500,
+     "grams": 8.045,
+     "floorList": 2251
+    },
+    {
+     "sku": "EON-HQ6-18KY-US16",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 16"
+     },
+     "metal": "18K Yellow Gold",
+     "price_cents": 290000,
+     "grams": 8.16,
+     "floorList": 2280
+    },
+    {
+     "sku": "EON-HQ6-18KW-US4",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 4"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 215500,
+     "grams": 5.4,
+     "floorList": 1587
+    },
+    {
+     "sku": "EON-HQ6-18KW-US4_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 4.5"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 219000,
+     "grams": 5.515,
+     "floorList": 1616
+    },
+    {
+     "sku": "EON-HQ6-18KW-US5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 5"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 222000,
+     "grams": 5.63,
+     "floorList": 1645
+    },
+    {
+     "sku": "EON-HQ6-18KW-US5_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 5.5"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 225000,
+     "grams": 5.745,
+     "floorList": 1674
+    },
+    {
+     "sku": "EON-HQ6-18KW-US6",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 6"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 228000,
+     "grams": 5.86,
+     "floorList": 1703
+    },
+    {
+     "sku": "EON-HQ6-18KW-US6_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 6.5"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 231000,
+     "grams": 5.97,
+     "floorList": 1730
+    },
+    {
+     "sku": "EON-HQ6-18KW-US7",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 7"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 234000,
+     "grams": 6.08,
+     "floorList": 1758
+    },
+    {
+     "sku": "EON-HQ6-18KW-US7_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 7.5"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 237000,
+     "grams": 6.195,
+     "floorList": 1787
+    },
+    {
+     "sku": "EON-HQ6-18KW-US8",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 8"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 240000,
+     "grams": 6.31,
+     "floorList": 1816
+    },
+    {
+     "sku": "EON-HQ6-18KW-US8_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 8.5"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 243000,
+     "grams": 6.42,
+     "floorList": 1843
+    },
+    {
+     "sku": "EON-HQ6-18KW-US9",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 9"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 246000,
+     "grams": 6.53,
+     "floorList": 1871
+    },
+    {
+     "sku": "EON-HQ6-18KW-US9_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 9.5"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 249000,
+     "grams": 6.645,
+     "floorList": 1900
+    },
+    {
+     "sku": "EON-HQ6-18KW-US10",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 10"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 252000,
+     "grams": 6.76,
+     "floorList": 1929
+    },
+    {
+     "sku": "EON-HQ6-18KW-US10_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 10.5"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 255000,
+     "grams": 6.87,
+     "floorList": 1956
+    },
+    {
+     "sku": "EON-HQ6-18KW-US11",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 11"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 258000,
+     "grams": 6.98,
+     "floorList": 1984
+    },
+    {
+     "sku": "EON-HQ6-18KW-US11_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 11.5"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 261000,
+     "grams": 7.095,
+     "floorList": 2013
+    },
+    {
+     "sku": "EON-HQ6-18KW-US12",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 12"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 264500,
+     "grams": 7.21,
+     "floorList": 2042
+    },
+    {
+     "sku": "EON-HQ6-18KW-US12_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 12.5"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 267500,
+     "grams": 7.325,
+     "floorList": 2071
+    },
+    {
+     "sku": "EON-HQ6-18KW-US13",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 13"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 270500,
+     "grams": 7.44,
+     "floorList": 2099
+    },
+    {
+     "sku": "EON-HQ6-18KW-US13_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 13.5"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 272000,
+     "grams": 7.505,
+     "floorList": 2116
+    },
+    {
+     "sku": "EON-HQ6-18KW-US14",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 14"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 274000,
+     "grams": 7.57,
+     "floorList": 2132
+    },
+    {
+     "sku": "EON-HQ6-18KW-US14_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 14.5"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 279000,
+     "grams": 7.75,
+     "floorList": 2177
+    },
+    {
+     "sku": "EON-HQ6-18KW-US15",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 15"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 283500,
+     "grams": 7.93,
+     "floorList": 2222
+    },
+    {
+     "sku": "EON-HQ6-18KW-US15_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 15.5"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 286500,
+     "grams": 8.045,
+     "floorList": 2251
+    },
+    {
+     "sku": "EON-HQ6-18KW-US16",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 16"
+     },
+     "metal": "18K White Gold",
+     "price_cents": 290000,
+     "grams": 8.16,
+     "floorList": 2280
+    },
+    {
+     "sku": "EON-HQ6-18KR-US4",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 4"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 215500,
+     "grams": 5.4,
+     "floorList": 1587
+    },
+    {
+     "sku": "EON-HQ6-18KR-US4_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 4.5"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 219000,
+     "grams": 5.515,
+     "floorList": 1616
+    },
+    {
+     "sku": "EON-HQ6-18KR-US5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 5"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 222000,
+     "grams": 5.63,
+     "floorList": 1645
+    },
+    {
+     "sku": "EON-HQ6-18KR-US5_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 5.5"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 225000,
+     "grams": 5.745,
+     "floorList": 1674
+    },
+    {
+     "sku": "EON-HQ6-18KR-US6",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 6"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 228000,
+     "grams": 5.86,
+     "floorList": 1703
+    },
+    {
+     "sku": "EON-HQ6-18KR-US6_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 6.5"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 231000,
+     "grams": 5.97,
+     "floorList": 1730
+    },
+    {
+     "sku": "EON-HQ6-18KR-US7",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 7"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 234000,
+     "grams": 6.08,
+     "floorList": 1758
+    },
+    {
+     "sku": "EON-HQ6-18KR-US7_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 7.5"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 237000,
+     "grams": 6.195,
+     "floorList": 1787
+    },
+    {
+     "sku": "EON-HQ6-18KR-US8",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 8"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 240000,
+     "grams": 6.31,
+     "floorList": 1816
+    },
+    {
+     "sku": "EON-HQ6-18KR-US8_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 8.5"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 243000,
+     "grams": 6.42,
+     "floorList": 1843
+    },
+    {
+     "sku": "EON-HQ6-18KR-US9",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 9"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 246000,
+     "grams": 6.53,
+     "floorList": 1871
+    },
+    {
+     "sku": "EON-HQ6-18KR-US9_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 9.5"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 249000,
+     "grams": 6.645,
+     "floorList": 1900
+    },
+    {
+     "sku": "EON-HQ6-18KR-US10",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 10"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 252000,
+     "grams": 6.76,
+     "floorList": 1929
+    },
+    {
+     "sku": "EON-HQ6-18KR-US10_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 10.5"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 255000,
+     "grams": 6.87,
+     "floorList": 1956
+    },
+    {
+     "sku": "EON-HQ6-18KR-US11",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 11"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 258000,
+     "grams": 6.98,
+     "floorList": 1984
+    },
+    {
+     "sku": "EON-HQ6-18KR-US11_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 11.5"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 261000,
+     "grams": 7.095,
+     "floorList": 2013
+    },
+    {
+     "sku": "EON-HQ6-18KR-US12",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 12"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 264500,
+     "grams": 7.21,
+     "floorList": 2042
+    },
+    {
+     "sku": "EON-HQ6-18KR-US12_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 12.5"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 267500,
+     "grams": 7.325,
+     "floorList": 2071
+    },
+    {
+     "sku": "EON-HQ6-18KR-US13",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 13"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 270500,
+     "grams": 7.44,
+     "floorList": 2099
+    },
+    {
+     "sku": "EON-HQ6-18KR-US13_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 13.5"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 272000,
+     "grams": 7.505,
+     "floorList": 2116
+    },
+    {
+     "sku": "EON-HQ6-18KR-US14",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 14"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 274000,
+     "grams": 7.57,
+     "floorList": 2132
+    },
+    {
+     "sku": "EON-HQ6-18KR-US14_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 14.5"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 279000,
+     "grams": 7.75,
+     "floorList": 2177
+    },
+    {
+     "sku": "EON-HQ6-18KR-US15",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 15"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 283500,
+     "grams": 7.93,
+     "floorList": 2222
+    },
+    {
+     "sku": "EON-HQ6-18KR-US15_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 15.5"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 286500,
+     "grams": 8.045,
+     "floorList": 2251
+    },
+    {
+     "sku": "EON-HQ6-18KR-US16",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 16"
+     },
+     "metal": "18K Rose Gold",
+     "price_cents": 290000,
+     "grams": 8.16,
+     "floorList": 2280
+    }
+   ],
+   "personalization": [
+    {
+     "type": "text_input",
+     "text": "Inside band engraving (optional)",
+     "instructions": "Optional inside-band engraving, up to 30 characters. Select the numbered font below. Blank means no engraving.",
+     "required": false,
+     "max_characters": 30
+    },
+    {
+     "type": "dropdown",
+     "text": "Engraving Font",
+     "required": false,
+     "options": [
+      {
+       "label": "1| Prata"
+      },
+      {
+       "label": "2| Cinzel"
+      },
+      {
+       "label": "3| Cinzel Decorative"
+      },
+      {
+       "label": "4| Great Vibes"
+      }
+     ]
+    }
+   ],
+   "attributes": [
+    {
+     "property_id": "46803063641",
+     "values": [
+      "Wedding"
+     ]
+    },
+    {
+     "property_id": "145330288530",
+     "values": [
+      "Unisex adults",
+      "Men",
+      "Women"
+     ]
+    },
+    {
+     "property_id": "148789511893",
+     "values": [
+      "Yellow gold",
+      "White gold",
+      "Rose gold",
+      "Gold"
+     ]
+    },
+    {
+     "property_id": "570246213608",
+     "values": [
+      "Solid gold"
+     ]
+    },
+    {
+     "property_id": "570246213609",
+     "values": [
+      "10k",
+      "14k",
+      "18k"
+     ]
+    },
+    {
+     "property_id": "105721677642",
+     "values": [
+      "Yellow"
+     ]
+    },
+    {
+     "property_id": "570246213531",
+     "values": [
+      "Straight"
+     ]
+    },
+    {
+     "property_id": "168246862721",
+     "values": [
+      "Art deco"
+     ]
+    },
+    {
+     "property_id": "99837394348",
+     "values": [
+      "No"
+     ]
+    },
+    {
+     "property_id": "164901868044",
+     "values": [
+      "No"
+     ]
+    },
+    {
+     "property_id": "148789511775",
+     "values": [
+      "Yes"
+     ]
+    }
+   ],
+   "gallery": [
+    {
+     "file": "01-hero.jpg",
+     "alt": "The Harlequin band in yellow gold standing on pale travertine beside an aqua glass block: a row of polished rhombus shapes on a frosted ground between polished rails, white jasmine at the left."
+    },
+    {
+     "file": "02-macro.jpg",
+     "alt": "Close view of the front of the yellow gold Harlequin band: polished rhombuses touching point to point, frosted triangles between them, fine grooves and polished stepped rails."
+    },
+    {
+     "file": "03-pinch.jpg",
+     "alt": "A man's thumb and index finger hold the yellow gold Harlequin band against a pale aqua wall, showing the row of rhombus shapes and the polished comfort-fit inside."
+    },
+    {
+     "file": "04-pad.jpg",
+     "alt": "The yellow gold Harlequin band lying flat on a round butter-yellow pad on travertine, white jasmine and a green leaf at the corner, leaf shadows across the stone."
+    },
+    {
+     "file": "05-worn-book.jpg",
+     "alt": "The yellow gold Harlequin band on the ring finger of a man's left hand resting on a cream book, white jasmine behind."
+    },
+    {
+     "file": "06-white.jpg",
+     "alt": "The Harlequin band in white gold standing on a slab of aqua sea glass on travertine, an olive sprig behind and a pool of aqua light on the stone."
+    },
+    {
+     "file": "07-rose.jpg",
+     "alt": "The Harlequin band in rose gold lying flat on a round dusty-rose pad on travertine, a mauve glass cube and white jasmine at the edges."
+    },
+    {
+     "file": "08-curtain-glass.jpg",
+     "alt": "A man's hand wearing the yellow gold Harlequin band on the ring finger beside a ribbed glass and a sheer white curtain with leaf shadows."
+    },
+    {
+     "file": "09-prism.jpg",
+     "alt": "The yellow gold Harlequin band standing on a travertine ledge beside a clear glass block that casts a small rainbow on the stone."
+    },
+    {
+     "file": "10-three-colours.jpg",
+     "alt": "Three Harlequin bands side by side on travertine in yellow, white and rose gold, identical in design, white jasmine in front."
+    },
+    {
+     "file": "11-ring-size-card.jpg",
+     "alt": "Ring size card on dark slate: a gold band beside a brass caliper, marked US 7, 17.3 mm."
+    },
+    {
+     "file": "12-inside-engraving-card.jpg",
+     "alt": "Inside engraving card on dark slate: four numbered fonts, Prata, Cinzel, Cinzel Decorative and Great Vibes, beside a gold band engraved inside."
+    }
+   ],
+   "video": "video/eon-harlequin-band.mp4",
+   "grams14Ref": 5.8,
+   "refPriceCents": 186500
+  }
+ ]
+}
