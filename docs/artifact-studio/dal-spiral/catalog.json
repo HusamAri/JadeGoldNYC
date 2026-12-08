@@ -1,0 +1,2723 @@
+{
+ "org": "2c254edf-2119-4079-b09e-dc672e32c1f9",
+ "source": "leander-briar-ring-v1",
+ "pricingBasis": {
+  "spotUsdOzt": 3774.64,
+  "spotSource": "gold-api.com 2026-12-07T20:13Z",
+  "rule": "list = ceil((cost + 22.45) / (0.75 x 0.805)); cost = fine gold x spot + 130 labour + 50 assembly",
+  "estimated": [
+   "grams from band geometry anchored to the reference weight 1.57 g 14K (UNCALIBRATED_ASSUMPTION)"
+  ]
+ },
+ "items": [
+  {
+   "id": "R01",
+   "productId": "33da7b20-1145-57ff-908a-75182ad77d1d",
+   "sku": "BAS-BRR-R01",
+   "productType": "ring",
+   "listingProtocol": "stacking_ring",
+   "name": "Briar Ring",
+   "title": "Briar Ring in 10K, 14K or 18K Solid Gold, Thin Branch Stacking Band",
+   "tags": [
+    "branch ring",
+    "twig ring",
+    "briar ring",
+    "thorn ring",
+    "nature ring",
+    "stacking ring",
+    "solid gold ring",
+    "dainty gold ring",
+    "botanical ring",
+    "14k gold ring",
+    "10k gold ring",
+    "18k gold ring",
+    "organic gold ring"
+   ],
+   "description": "Briar ring in solid 10K, 14K or 18K gold, a thin polished band with short angular spurs breaking out of both edges like a bare branch, in yellow, white or rose gold, made to order and shipped from New Jersey.\n\nThe spurs sit at uneven intervals, the way they grow on a real stem, so the ring reads as a quiet line on the finger and only shows its branch shape up close. It is slim enough to wear every day and to stack with plain bands.\n\nDETAILS\nMetal: solid 10K, 14K or 18K gold, choose yellow, white or rose. White gold is not rhodium plated: a soft warm grey, warmer at 10K.\nBand: about 1.6 mm wide and 1.1 mm thick, flat and polished, with short angular spurs on both edges; smooth on the inside.\nStones: none.\nSizes: any US size from 3 to 16, including half sizes.\nWhat arrives: one ring.\n\nSIZING\nChoose your US size in the menu. Half sizes are available. This is a slim band, so most people order their usual size; message us before ordering if you are unsure of your size.\n\nMADE TO ORDER\nEach piece is made to order in 3 to 5 business days and ships free within the United States from New Jersey. Add a gift message at checkout and it ships with the piece.\n\nRETURNS\nReturns and exchanges are accepted within 30 days, as described in the shop policies.\n\nCARE\nWipe the gold with a soft cloth, remove the piece before swimming, showering and heavy work, and store it flat, apart from other jewelry.",
+   "dims": "1.6 x 1.1 mm flat band with angular spurs on both edges",
+   "variationAxes": [
+    "Karat",
+    "Metal Color",
+    "Ring Size"
+   ],
+   "variants": [
+    {
+     "sku": "BAS-BRR-R01-10KY-US3",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 3"
+     },
+     "price_cents": 43600,
+     "grams": 1.2,
+     "makerCostUsd": 240.73
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US3_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 3.5"
+     },
+     "price_cents": 43900,
+     "grams": 1.23,
+     "makerCostUsd": 242.25
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US4",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 4"
+     },
+     "price_cents": 44100,
+     "grams": 1.26,
+     "makerCostUsd": 243.76
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US4_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 4.5"
+     },
+     "price_cents": 44500,
+     "grams": 1.3,
+     "makerCostUsd": 245.79
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 5"
+     },
+     "price_cents": 44700,
+     "grams": 1.33,
+     "makerCostUsd": 247.31
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US5_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 5.5"
+     },
+     "price_cents": 45000,
+     "grams": 1.36,
+     "makerCostUsd": 248.82
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US6",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 6"
+     },
+     "price_cents": 45200,
+     "grams": 1.39,
+     "makerCostUsd": 250.34
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US6_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 6.5"
+     },
+     "price_cents": 45500,
+     "grams": 1.42,
+     "makerCostUsd": 251.86
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US7",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 7"
+     },
+     "price_cents": 45800,
+     "grams": 1.46,
+     "makerCostUsd": 253.88
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US7_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 7.5"
+     },
+     "price_cents": 46100,
+     "grams": 1.49,
+     "makerCostUsd": 255.4
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US8",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 8"
+     },
+     "price_cents": 46300,
+     "grams": 1.52,
+     "makerCostUsd": 256.92
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US8_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 8.5"
+     },
+     "price_cents": 46600,
+     "grams": 1.55,
+     "makerCostUsd": 258.44
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US9",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 9"
+     },
+     "price_cents": 46800,
+     "grams": 1.58,
+     "makerCostUsd": 259.96
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US9_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 9.5"
+     },
+     "price_cents": 47200,
+     "grams": 1.62,
+     "makerCostUsd": 261.98
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US10",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 10"
+     },
+     "price_cents": 47400,
+     "grams": 1.65,
+     "makerCostUsd": 263.5
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US10_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 10.5"
+     },
+     "price_cents": 47700,
+     "grams": 1.68,
+     "makerCostUsd": 265.02
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US11",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 11"
+     },
+     "price_cents": 47900,
+     "grams": 1.71,
+     "makerCostUsd": 266.54
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US11_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 11.5"
+     },
+     "price_cents": 48300,
+     "grams": 1.75,
+     "makerCostUsd": 268.56
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US12",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 12"
+     },
+     "price_cents": 48500,
+     "grams": 1.78,
+     "makerCostUsd": 270.08
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US12_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 12.5"
+     },
+     "price_cents": 48800,
+     "grams": 1.81,
+     "makerCostUsd": 271.6
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US13",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 13"
+     },
+     "price_cents": 49000,
+     "grams": 1.84,
+     "makerCostUsd": 273.12
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US13_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 13.5"
+     },
+     "price_cents": 49300,
+     "grams": 1.87,
+     "makerCostUsd": 274.63
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US14",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 14"
+     },
+     "price_cents": 49600,
+     "grams": 1.91,
+     "makerCostUsd": 276.66
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US14_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 14.5"
+     },
+     "price_cents": 49800,
+     "grams": 1.94,
+     "makerCostUsd": 278.18
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US15",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 15"
+     },
+     "price_cents": 50100,
+     "grams": 1.97,
+     "makerCostUsd": 279.69
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US15_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 15.5"
+     },
+     "price_cents": 50300,
+     "grams": 2.0,
+     "makerCostUsd": 281.21
+    },
+    {
+     "sku": "BAS-BRR-R01-10KY-US16",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 16"
+     },
+     "price_cents": 50600,
+     "grams": 2.03,
+     "makerCostUsd": 282.73
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US3",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 3"
+     },
+     "price_cents": 43600,
+     "grams": 1.2,
+     "makerCostUsd": 240.73
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US3_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 3.5"
+     },
+     "price_cents": 43900,
+     "grams": 1.23,
+     "makerCostUsd": 242.25
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US4",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 4"
+     },
+     "price_cents": 44100,
+     "grams": 1.26,
+     "makerCostUsd": 243.76
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US4_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 4.5"
+     },
+     "price_cents": 44500,
+     "grams": 1.3,
+     "makerCostUsd": 245.79
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 5"
+     },
+     "price_cents": 44700,
+     "grams": 1.33,
+     "makerCostUsd": 247.31
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US5_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 5.5"
+     },
+     "price_cents": 45000,
+     "grams": 1.36,
+     "makerCostUsd": 248.82
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US6",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 6"
+     },
+     "price_cents": 45200,
+     "grams": 1.39,
+     "makerCostUsd": 250.34
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US6_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 6.5"
+     },
+     "price_cents": 45500,
+     "grams": 1.42,
+     "makerCostUsd": 251.86
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US7",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 7"
+     },
+     "price_cents": 45800,
+     "grams": 1.46,
+     "makerCostUsd": 253.88
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US7_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 7.5"
+     },
+     "price_cents": 46100,
+     "grams": 1.49,
+     "makerCostUsd": 255.4
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US8",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 8"
+     },
+     "price_cents": 46300,
+     "grams": 1.52,
+     "makerCostUsd": 256.92
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US8_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 8.5"
+     },
+     "price_cents": 46600,
+     "grams": 1.55,
+     "makerCostUsd": 258.44
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US9",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 9"
+     },
+     "price_cents": 46800,
+     "grams": 1.58,
+     "makerCostUsd": 259.96
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US9_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 9.5"
+     },
+     "price_cents": 47200,
+     "grams": 1.62,
+     "makerCostUsd": 261.98
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US10",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 10"
+     },
+     "price_cents": 47400,
+     "grams": 1.65,
+     "makerCostUsd": 263.5
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US10_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 10.5"
+     },
+     "price_cents": 47700,
+     "grams": 1.68,
+     "makerCostUsd": 265.02
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US11",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 11"
+     },
+     "price_cents": 47900,
+     "grams": 1.71,
+     "makerCostUsd": 266.54
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US11_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 11.5"
+     },
+     "price_cents": 48300,
+     "grams": 1.75,
+     "makerCostUsd": 268.56
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US12",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 12"
+     },
+     "price_cents": 48500,
+     "grams": 1.78,
+     "makerCostUsd": 270.08
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US12_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 12.5"
+     },
+     "price_cents": 48800,
+     "grams": 1.81,
+     "makerCostUsd": 271.6
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US13",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 13"
+     },
+     "price_cents": 49000,
+     "grams": 1.84,
+     "makerCostUsd": 273.12
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US13_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 13.5"
+     },
+     "price_cents": 49300,
+     "grams": 1.87,
+     "makerCostUsd": 274.63
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US14",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 14"
+     },
+     "price_cents": 49600,
+     "grams": 1.91,
+     "makerCostUsd": 276.66
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US14_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 14.5"
+     },
+     "price_cents": 49800,
+     "grams": 1.94,
+     "makerCostUsd": 278.18
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US15",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 15"
+     },
+     "price_cents": 50100,
+     "grams": 1.97,
+     "makerCostUsd": 279.69
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US15_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 15.5"
+     },
+     "price_cents": 50300,
+     "grams": 2.0,
+     "makerCostUsd": 281.21
+    },
+    {
+     "sku": "BAS-BRR-R01-10KW-US16",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 16"
+     },
+     "price_cents": 50600,
+     "grams": 2.03,
+     "makerCostUsd": 282.73
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US3",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 3"
+     },
+     "price_cents": 43600,
+     "grams": 1.2,
+     "makerCostUsd": 240.73
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US3_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 3.5"
+     },
+     "price_cents": 43900,
+     "grams": 1.23,
+     "makerCostUsd": 242.25
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US4",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 4"
+     },
+     "price_cents": 44100,
+     "grams": 1.26,
+     "makerCostUsd": 243.76
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US4_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 4.5"
+     },
+     "price_cents": 44500,
+     "grams": 1.3,
+     "makerCostUsd": 245.79
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 5"
+     },
+     "price_cents": 44700,
+     "grams": 1.33,
+     "makerCostUsd": 247.31
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US5_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 5.5"
+     },
+     "price_cents": 45000,
+     "grams": 1.36,
+     "makerCostUsd": 248.82
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US6",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 6"
+     },
+     "price_cents": 45200,
+     "grams": 1.39,
+     "makerCostUsd": 250.34
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US6_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 6.5"
+     },
+     "price_cents": 45500,
+     "grams": 1.42,
+     "makerCostUsd": 251.86
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US7",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 7"
+     },
+     "price_cents": 45800,
+     "grams": 1.46,
+     "makerCostUsd": 253.88
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US7_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 7.5"
+     },
+     "price_cents": 46100,
+     "grams": 1.49,
+     "makerCostUsd": 255.4
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US8",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 8"
+     },
+     "price_cents": 46300,
+     "grams": 1.52,
+     "makerCostUsd": 256.92
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US8_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 8.5"
+     },
+     "price_cents": 46600,
+     "grams": 1.55,
+     "makerCostUsd": 258.44
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US9",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 9"
+     },
+     "price_cents": 46800,
+     "grams": 1.58,
+     "makerCostUsd": 259.96
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US9_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 9.5"
+     },
+     "price_cents": 47200,
+     "grams": 1.62,
+     "makerCostUsd": 261.98
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US10",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 10"
+     },
+     "price_cents": 47400,
+     "grams": 1.65,
+     "makerCostUsd": 263.5
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US10_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 10.5"
+     },
+     "price_cents": 47700,
+     "grams": 1.68,
+     "makerCostUsd": 265.02
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US11",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 11"
+     },
+     "price_cents": 47900,
+     "grams": 1.71,
+     "makerCostUsd": 266.54
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US11_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 11.5"
+     },
+     "price_cents": 48300,
+     "grams": 1.75,
+     "makerCostUsd": 268.56
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US12",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 12"
+     },
+     "price_cents": 48500,
+     "grams": 1.78,
+     "makerCostUsd": 270.08
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US12_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 12.5"
+     },
+     "price_cents": 48800,
+     "grams": 1.81,
+     "makerCostUsd": 271.6
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US13",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 13"
+     },
+     "price_cents": 49000,
+     "grams": 1.84,
+     "makerCostUsd": 273.12
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US13_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 13.5"
+     },
+     "price_cents": 49300,
+     "grams": 1.87,
+     "makerCostUsd": 274.63
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US14",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 14"
+     },
+     "price_cents": 49600,
+     "grams": 1.91,
+     "makerCostUsd": 276.66
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US14_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 14.5"
+     },
+     "price_cents": 49800,
+     "grams": 1.94,
+     "makerCostUsd": 278.18
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US15",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 15"
+     },
+     "price_cents": 50100,
+     "grams": 1.97,
+     "makerCostUsd": 279.69
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US15_5",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 15.5"
+     },
+     "price_cents": 50300,
+     "grams": 2.0,
+     "makerCostUsd": 281.21
+    },
+    {
+     "sku": "BAS-BRR-R01-10KR-US16",
+     "properties": {
+      "Karat": "10K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 16"
+     },
+     "price_cents": 50600,
+     "grams": 2.03,
+     "makerCostUsd": 282.73
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US3",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 3"
+     },
+     "price_cents": 49300,
+     "grams": 1.34,
+     "makerCostUsd": 275.13
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US3_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 3.5"
+     },
+     "price_cents": 49800,
+     "grams": 1.38,
+     "makerCostUsd": 277.97
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US4",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 4"
+     },
+     "price_cents": 50300,
+     "grams": 1.42,
+     "makerCostUsd": 280.81
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US4_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 4.5"
+     },
+     "price_cents": 50600,
+     "grams": 1.45,
+     "makerCostUsd": 282.94
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 5"
+     },
+     "price_cents": 51100,
+     "grams": 1.49,
+     "makerCostUsd": 285.78
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US5_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 5.5"
+     },
+     "price_cents": 51500,
+     "grams": 1.52,
+     "makerCostUsd": 287.91
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US6",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 6"
+     },
+     "price_cents": 51900,
+     "grams": 1.56,
+     "makerCostUsd": 290.75
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US6_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 6.5"
+     },
+     "price_cents": 52400,
+     "grams": 1.6,
+     "makerCostUsd": 293.59
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US7",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 7"
+     },
+     "price_cents": 52700,
+     "grams": 1.63,
+     "makerCostUsd": 295.72
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US7_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 7.5"
+     },
+     "price_cents": 53200,
+     "grams": 1.67,
+     "makerCostUsd": 298.56
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US8",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 8"
+     },
+     "price_cents": 53600,
+     "grams": 1.7,
+     "makerCostUsd": 300.69
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US8_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 8.5"
+     },
+     "price_cents": 54000,
+     "grams": 1.74,
+     "makerCostUsd": 303.53
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US9",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 9"
+     },
+     "price_cents": 54500,
+     "grams": 1.78,
+     "makerCostUsd": 306.37
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US9_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 9.5"
+     },
+     "price_cents": 54900,
+     "grams": 1.81,
+     "makerCostUsd": 308.5
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US10",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 10"
+     },
+     "price_cents": 55300,
+     "grams": 1.85,
+     "makerCostUsd": 311.34
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US10_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 10.5"
+     },
+     "price_cents": 55700,
+     "grams": 1.88,
+     "makerCostUsd": 313.47
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US11",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 11"
+     },
+     "price_cents": 56200,
+     "grams": 1.92,
+     "makerCostUsd": 316.31
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US11_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 11.5"
+     },
+     "price_cents": 56600,
+     "grams": 1.96,
+     "makerCostUsd": 319.15
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US12",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 12"
+     },
+     "price_cents": 57000,
+     "grams": 1.99,
+     "makerCostUsd": 321.28
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US12_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 12.5"
+     },
+     "price_cents": 57500,
+     "grams": 2.03,
+     "makerCostUsd": 324.12
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US13",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 13"
+     },
+     "price_cents": 57800,
+     "grams": 2.06,
+     "makerCostUsd": 326.25
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US13_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 13.5"
+     },
+     "price_cents": 58300,
+     "grams": 2.1,
+     "makerCostUsd": 329.09
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US14",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 14"
+     },
+     "price_cents": 58700,
+     "grams": 2.14,
+     "makerCostUsd": 331.93
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US14_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 14.5"
+     },
+     "price_cents": 59100,
+     "grams": 2.17,
+     "makerCostUsd": 334.06
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US15",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 15"
+     },
+     "price_cents": 59600,
+     "grams": 2.21,
+     "makerCostUsd": 336.9
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US15_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 15.5"
+     },
+     "price_cents": 60000,
+     "grams": 2.25,
+     "makerCostUsd": 339.74
+    },
+    {
+     "sku": "BAS-BRR-R01-14KY-US16",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 16"
+     },
+     "price_cents": 60400,
+     "grams": 2.28,
+     "makerCostUsd": 341.87
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US3",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 3"
+     },
+     "price_cents": 49300,
+     "grams": 1.34,
+     "makerCostUsd": 275.13
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US3_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 3.5"
+     },
+     "price_cents": 49800,
+     "grams": 1.38,
+     "makerCostUsd": 277.97
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US4",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 4"
+     },
+     "price_cents": 50300,
+     "grams": 1.42,
+     "makerCostUsd": 280.81
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US4_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 4.5"
+     },
+     "price_cents": 50600,
+     "grams": 1.45,
+     "makerCostUsd": 282.94
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 5"
+     },
+     "price_cents": 51100,
+     "grams": 1.49,
+     "makerCostUsd": 285.78
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US5_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 5.5"
+     },
+     "price_cents": 51500,
+     "grams": 1.52,
+     "makerCostUsd": 287.91
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US6",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 6"
+     },
+     "price_cents": 51900,
+     "grams": 1.56,
+     "makerCostUsd": 290.75
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US6_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 6.5"
+     },
+     "price_cents": 52400,
+     "grams": 1.6,
+     "makerCostUsd": 293.59
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US7",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 7"
+     },
+     "price_cents": 52700,
+     "grams": 1.63,
+     "makerCostUsd": 295.72
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US7_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 7.5"
+     },
+     "price_cents": 53200,
+     "grams": 1.67,
+     "makerCostUsd": 298.56
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US8",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 8"
+     },
+     "price_cents": 53600,
+     "grams": 1.7,
+     "makerCostUsd": 300.69
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US8_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 8.5"
+     },
+     "price_cents": 54000,
+     "grams": 1.74,
+     "makerCostUsd": 303.53
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US9",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 9"
+     },
+     "price_cents": 54500,
+     "grams": 1.78,
+     "makerCostUsd": 306.37
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US9_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 9.5"
+     },
+     "price_cents": 54900,
+     "grams": 1.81,
+     "makerCostUsd": 308.5
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US10",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 10"
+     },
+     "price_cents": 55300,
+     "grams": 1.85,
+     "makerCostUsd": 311.34
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US10_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 10.5"
+     },
+     "price_cents": 55700,
+     "grams": 1.88,
+     "makerCostUsd": 313.47
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US11",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 11"
+     },
+     "price_cents": 56200,
+     "grams": 1.92,
+     "makerCostUsd": 316.31
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US11_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 11.5"
+     },
+     "price_cents": 56600,
+     "grams": 1.96,
+     "makerCostUsd": 319.15
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US12",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 12"
+     },
+     "price_cents": 57000,
+     "grams": 1.99,
+     "makerCostUsd": 321.28
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US12_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 12.5"
+     },
+     "price_cents": 57500,
+     "grams": 2.03,
+     "makerCostUsd": 324.12
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US13",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 13"
+     },
+     "price_cents": 57800,
+     "grams": 2.06,
+     "makerCostUsd": 326.25
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US13_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 13.5"
+     },
+     "price_cents": 58300,
+     "grams": 2.1,
+     "makerCostUsd": 329.09
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US14",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 14"
+     },
+     "price_cents": 58700,
+     "grams": 2.14,
+     "makerCostUsd": 331.93
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US14_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 14.5"
+     },
+     "price_cents": 59100,
+     "grams": 2.17,
+     "makerCostUsd": 334.06
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US15",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 15"
+     },
+     "price_cents": 59600,
+     "grams": 2.21,
+     "makerCostUsd": 336.9
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US15_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 15.5"
+     },
+     "price_cents": 60000,
+     "grams": 2.25,
+     "makerCostUsd": 339.74
+    },
+    {
+     "sku": "BAS-BRR-R01-14KW-US16",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 16"
+     },
+     "price_cents": 60400,
+     "grams": 2.28,
+     "makerCostUsd": 341.87
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US3",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 3"
+     },
+     "price_cents": 49300,
+     "grams": 1.34,
+     "makerCostUsd": 275.13
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US3_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 3.5"
+     },
+     "price_cents": 49800,
+     "grams": 1.38,
+     "makerCostUsd": 277.97
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US4",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 4"
+     },
+     "price_cents": 50300,
+     "grams": 1.42,
+     "makerCostUsd": 280.81
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US4_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 4.5"
+     },
+     "price_cents": 50600,
+     "grams": 1.45,
+     "makerCostUsd": 282.94
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 5"
+     },
+     "price_cents": 51100,
+     "grams": 1.49,
+     "makerCostUsd": 285.78
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US5_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 5.5"
+     },
+     "price_cents": 51500,
+     "grams": 1.52,
+     "makerCostUsd": 287.91
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US6",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 6"
+     },
+     "price_cents": 51900,
+     "grams": 1.56,
+     "makerCostUsd": 290.75
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US6_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 6.5"
+     },
+     "price_cents": 52400,
+     "grams": 1.6,
+     "makerCostUsd": 293.59
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US7",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 7"
+     },
+     "price_cents": 52700,
+     "grams": 1.63,
+     "makerCostUsd": 295.72
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US7_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 7.5"
+     },
+     "price_cents": 53200,
+     "grams": 1.67,
+     "makerCostUsd": 298.56
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US8",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 8"
+     },
+     "price_cents": 53600,
+     "grams": 1.7,
+     "makerCostUsd": 300.69
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US8_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 8.5"
+     },
+     "price_cents": 54000,
+     "grams": 1.74,
+     "makerCostUsd": 303.53
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US9",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 9"
+     },
+     "price_cents": 54500,
+     "grams": 1.78,
+     "makerCostUsd": 306.37
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US9_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 9.5"
+     },
+     "price_cents": 54900,
+     "grams": 1.81,
+     "makerCostUsd": 308.5
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US10",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 10"
+     },
+     "price_cents": 55300,
+     "grams": 1.85,
+     "makerCostUsd": 311.34
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US10_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 10.5"
+     },
+     "price_cents": 55700,
+     "grams": 1.88,
+     "makerCostUsd": 313.47
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US11",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 11"
+     },
+     "price_cents": 56200,
+     "grams": 1.92,
+     "makerCostUsd": 316.31
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US11_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 11.5"
+     },
+     "price_cents": 56600,
+     "grams": 1.96,
+     "makerCostUsd": 319.15
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US12",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 12"
+     },
+     "price_cents": 57000,
+     "grams": 1.99,
+     "makerCostUsd": 321.28
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US12_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 12.5"
+     },
+     "price_cents": 57500,
+     "grams": 2.03,
+     "makerCostUsd": 324.12
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US13",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 13"
+     },
+     "price_cents": 57800,
+     "grams": 2.06,
+     "makerCostUsd": 326.25
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US13_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 13.5"
+     },
+     "price_cents": 58300,
+     "grams": 2.1,
+     "makerCostUsd": 329.09
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US14",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 14"
+     },
+     "price_cents": 58700,
+     "grams": 2.14,
+     "makerCostUsd": 331.93
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US14_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 14.5"
+     },
+     "price_cents": 59100,
+     "grams": 2.17,
+     "makerCostUsd": 334.06
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US15",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 15"
+     },
+     "price_cents": 59600,
+     "grams": 2.21,
+     "makerCostUsd": 336.9
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US15_5",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 15.5"
+     },
+     "price_cents": 60000,
+     "grams": 2.25,
+     "makerCostUsd": 339.74
+    },
+    {
+     "sku": "BAS-BRR-R01-14KR-US16",
+     "properties": {
+      "Karat": "14K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 16"
+     },
+     "price_cents": 60400,
+     "grams": 2.28,
+     "makerCostUsd": 341.87
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US3",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 3"
+     },
+     "price_cents": 56600,
+     "grams": 1.53,
+     "makerCostUsd": 319.26
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US3_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 3.5"
+     },
+     "price_cents": 57300,
+     "grams": 1.57,
+     "makerCostUsd": 322.9
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US4",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 4"
+     },
+     "price_cents": 57900,
+     "grams": 1.61,
+     "makerCostUsd": 326.54
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US4_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 4.5"
+     },
+     "price_cents": 58500,
+     "grams": 1.65,
+     "makerCostUsd": 330.18
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 5"
+     },
+     "price_cents": 59100,
+     "grams": 1.69,
+     "makerCostUsd": 333.82
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US5_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 5.5"
+     },
+     "price_cents": 59700,
+     "grams": 1.73,
+     "makerCostUsd": 337.46
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US6",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 6"
+     },
+     "price_cents": 60300,
+     "grams": 1.77,
+     "makerCostUsd": 341.1
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US6_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 6.5"
+     },
+     "price_cents": 61000,
+     "grams": 1.82,
+     "makerCostUsd": 345.65
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US7",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 7"
+     },
+     "price_cents": 61600,
+     "grams": 1.86,
+     "makerCostUsd": 349.29
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US7_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 7.5"
+     },
+     "price_cents": 62200,
+     "grams": 1.9,
+     "makerCostUsd": 352.93
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US8",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 8"
+     },
+     "price_cents": 62800,
+     "grams": 1.94,
+     "makerCostUsd": 356.58
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US8_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 8.5"
+     },
+     "price_cents": 63400,
+     "grams": 1.98,
+     "makerCostUsd": 360.22
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US9",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 9"
+     },
+     "price_cents": 64000,
+     "grams": 2.02,
+     "makerCostUsd": 363.86
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US9_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 9.5"
+     },
+     "price_cents": 64600,
+     "grams": 2.06,
+     "makerCostUsd": 367.5
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US10",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 10"
+     },
+     "price_cents": 65200,
+     "grams": 2.1,
+     "makerCostUsd": 371.14
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US10_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 10.5"
+     },
+     "price_cents": 65800,
+     "grams": 2.14,
+     "makerCostUsd": 374.78
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US11",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 11"
+     },
+     "price_cents": 66400,
+     "grams": 2.18,
+     "makerCostUsd": 378.42
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US11_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 11.5"
+     },
+     "price_cents": 67200,
+     "grams": 2.23,
+     "makerCostUsd": 382.97
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US12",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 12"
+     },
+     "price_cents": 67800,
+     "grams": 2.27,
+     "makerCostUsd": 386.61
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US12_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 12.5"
+     },
+     "price_cents": 68400,
+     "grams": 2.31,
+     "makerCostUsd": 390.25
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US13",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 13"
+     },
+     "price_cents": 69000,
+     "grams": 2.35,
+     "makerCostUsd": 393.89
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US13_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 13.5"
+     },
+     "price_cents": 69600,
+     "grams": 2.39,
+     "makerCostUsd": 397.53
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US14",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 14"
+     },
+     "price_cents": 70200,
+     "grams": 2.43,
+     "makerCostUsd": 401.17
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US14_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 14.5"
+     },
+     "price_cents": 70800,
+     "grams": 2.47,
+     "makerCostUsd": 404.81
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US15",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 15"
+     },
+     "price_cents": 71400,
+     "grams": 2.51,
+     "makerCostUsd": 408.46
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US15_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 15.5"
+     },
+     "price_cents": 72000,
+     "grams": 2.55,
+     "makerCostUsd": 412.1
+    },
+    {
+     "sku": "BAS-BRR-R01-18KY-US16",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Yellow Gold",
+      "Ring Size": "US 16"
+     },
+     "price_cents": 72600,
+     "grams": 2.59,
+     "makerCostUsd": 415.74
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US3",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 3"
+     },
+     "price_cents": 56600,
+     "grams": 1.53,
+     "makerCostUsd": 319.26
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US3_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 3.5"
+     },
+     "price_cents": 57300,
+     "grams": 1.57,
+     "makerCostUsd": 322.9
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US4",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 4"
+     },
+     "price_cents": 57900,
+     "grams": 1.61,
+     "makerCostUsd": 326.54
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US4_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 4.5"
+     },
+     "price_cents": 58500,
+     "grams": 1.65,
+     "makerCostUsd": 330.18
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 5"
+     },
+     "price_cents": 59100,
+     "grams": 1.69,
+     "makerCostUsd": 333.82
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US5_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 5.5"
+     },
+     "price_cents": 59700,
+     "grams": 1.73,
+     "makerCostUsd": 337.46
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US6",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 6"
+     },
+     "price_cents": 60300,
+     "grams": 1.77,
+     "makerCostUsd": 341.1
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US6_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 6.5"
+     },
+     "price_cents": 61000,
+     "grams": 1.82,
+     "makerCostUsd": 345.65
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US7",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 7"
+     },
+     "price_cents": 61600,
+     "grams": 1.86,
+     "makerCostUsd": 349.29
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US7_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 7.5"
+     },
+     "price_cents": 62200,
+     "grams": 1.9,
+     "makerCostUsd": 352.93
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US8",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 8"
+     },
+     "price_cents": 62800,
+     "grams": 1.94,
+     "makerCostUsd": 356.58
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US8_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 8.5"
+     },
+     "price_cents": 63400,
+     "grams": 1.98,
+     "makerCostUsd": 360.22
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US9",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 9"
+     },
+     "price_cents": 64000,
+     "grams": 2.02,
+     "makerCostUsd": 363.86
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US9_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 9.5"
+     },
+     "price_cents": 64600,
+     "grams": 2.06,
+     "makerCostUsd": 367.5
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US10",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 10"
+     },
+     "price_cents": 65200,
+     "grams": 2.1,
+     "makerCostUsd": 371.14
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US10_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 10.5"
+     },
+     "price_cents": 65800,
+     "grams": 2.14,
+     "makerCostUsd": 374.78
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US11",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 11"
+     },
+     "price_cents": 66400,
+     "grams": 2.18,
+     "makerCostUsd": 378.42
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US11_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 11.5"
+     },
+     "price_cents": 67200,
+     "grams": 2.23,
+     "makerCostUsd": 382.97
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US12",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 12"
+     },
+     "price_cents": 67800,
+     "grams": 2.27,
+     "makerCostUsd": 386.61
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US12_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 12.5"
+     },
+     "price_cents": 68400,
+     "grams": 2.31,
+     "makerCostUsd": 390.25
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US13",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 13"
+     },
+     "price_cents": 69000,
+     "grams": 2.35,
+     "makerCostUsd": 393.89
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US13_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 13.5"
+     },
+     "price_cents": 69600,
+     "grams": 2.39,
+     "makerCostUsd": 397.53
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US14",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 14"
+     },
+     "price_cents": 70200,
+     "grams": 2.43,
+     "makerCostUsd": 401.17
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US14_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 14.5"
+     },
+     "price_cents": 70800,
+     "grams": 2.47,
+     "makerCostUsd": 404.81
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US15",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 15"
+     },
+     "price_cents": 71400,
+     "grams": 2.51,
+     "makerCostUsd": 408.46
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US15_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 15.5"
+     },
+     "price_cents": 72000,
+     "grams": 2.55,
+     "makerCostUsd": 412.1
+    },
+    {
+     "sku": "BAS-BRR-R01-18KW-US16",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "White Gold",
+      "Ring Size": "US 16"
+     },
+     "price_cents": 72600,
+     "grams": 2.59,
+     "makerCostUsd": 415.74
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US3",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 3"
+     },
+     "price_cents": 56600,
+     "grams": 1.53,
+     "makerCostUsd": 319.26
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US3_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 3.5"
+     },
+     "price_cents": 57300,
+     "grams": 1.57,
+     "makerCostUsd": 322.9
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US4",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 4"
+     },
+     "price_cents": 57900,
+     "grams": 1.61,
+     "makerCostUsd": 326.54
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US4_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 4.5"
+     },
+     "price_cents": 58500,
+     "grams": 1.65,
+     "makerCostUsd": 330.18
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 5"
+     },
+     "price_cents": 59100,
+     "grams": 1.69,
+     "makerCostUsd": 333.82
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US5_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 5.5"
+     },
+     "price_cents": 59700,
+     "grams": 1.73,
+     "makerCostUsd": 337.46
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US6",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 6"
+     },
+     "price_cents": 60300,
+     "grams": 1.77,
+     "makerCostUsd": 341.1
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US6_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 6.5"
+     },
+     "price_cents": 61000,
+     "grams": 1.82,
+     "makerCostUsd": 345.65
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US7",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 7"
+     },
+     "price_cents": 61600,
+     "grams": 1.86,
+     "makerCostUsd": 349.29
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US7_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 7.5"
+     },
+     "price_cents": 62200,
+     "grams": 1.9,
+     "makerCostUsd": 352.93
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US8",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 8"
+     },
+     "price_cents": 62800,
+     "grams": 1.94,
+     "makerCostUsd": 356.58
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US8_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 8.5"
+     },
+     "price_cents": 63400,
+     "grams": 1.98,
+     "makerCostUsd": 360.22
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US9",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 9"
+     },
+     "price_cents": 64000,
+     "grams": 2.02,
+     "makerCostUsd": 363.86
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US9_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 9.5"
+     },
+     "price_cents": 64600,
+     "grams": 2.06,
+     "makerCostUsd": 367.5
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US10",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 10"
+     },
+     "price_cents": 65200,
+     "grams": 2.1,
+     "makerCostUsd": 371.14
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US10_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 10.5"
+     },
+     "price_cents": 65800,
+     "grams": 2.14,
+     "makerCostUsd": 374.78
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US11",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 11"
+     },
+     "price_cents": 66400,
+     "grams": 2.18,
+     "makerCostUsd": 378.42
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US11_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 11.5"
+     },
+     "price_cents": 67200,
+     "grams": 2.23,
+     "makerCostUsd": 382.97
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US12",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 12"
+     },
+     "price_cents": 67800,
+     "grams": 2.27,
+     "makerCostUsd": 386.61
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US12_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 12.5"
+     },
+     "price_cents": 68400,
+     "grams": 2.31,
+     "makerCostUsd": 390.25
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US13",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 13"
+     },
+     "price_cents": 69000,
+     "grams": 2.35,
+     "makerCostUsd": 393.89
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US13_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 13.5"
+     },
+     "price_cents": 69600,
+     "grams": 2.39,
+     "makerCostUsd": 397.53
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US14",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 14"
+     },
+     "price_cents": 70200,
+     "grams": 2.43,
+     "makerCostUsd": 401.17
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US14_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 14.5"
+     },
+     "price_cents": 70800,
+     "grams": 2.47,
+     "makerCostUsd": 404.81
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US15",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 15"
+     },
+     "price_cents": 71400,
+     "grams": 2.51,
+     "makerCostUsd": 408.46
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US15_5",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 15.5"
+     },
+     "price_cents": 72000,
+     "grams": 2.55,
+     "makerCostUsd": 412.1
+    },
+    {
+     "sku": "BAS-BRR-R01-18KR-US16",
+     "properties": {
+      "Karat": "18K",
+      "Metal Color": "Rose Gold",
+      "Ring Size": "US 16"
+     },
+     "price_cents": 72600,
+     "grams": 2.59,
+     "makerCostUsd": 415.74
+    }
+   ],
+   "grams14Ref": 1.63,
+   "refPriceCents": 52700,
+   "makerCost14KRefUsd": 295.72
+  }
+ ]
+}
