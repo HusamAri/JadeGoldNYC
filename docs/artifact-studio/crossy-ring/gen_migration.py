@@ -45,9 +45,9 @@ for pos, alt in enumerate(ALTS):
         assert bad not in alt.lower(), alt
     gal.append((pos, f"{BASE}/R01/{pos + 1:02d}.jpg", alt))
 
-seal_lines = sorted(
+seal_lines = list(
     ("|".join([v["sku"], v["properties"]["Karat"], v["properties"]["Metal Color"], v["properties"]["Ring Size"],
-               str(v["price_cents"]), f"{v['grams']:.2f}"]) for v in it["variants"]), key=lambda s: s.encode())
+               str(v["price_cents"]), f"{v['grams']:.2f}"]) for v in sorted(it["variants"], key=lambda v: v["sku"].encode())))
 SEAL = hashlib.md5("\n".join(seal_lines).encode()).hexdigest()
 DESC_MD5 = hashlib.md5(it["description"].encode()).hexdigest()
 TAG_SEAL = hashlib.md5((it["sku"] + "|" + ",".join(it["tags"])).encode()).hexdigest()

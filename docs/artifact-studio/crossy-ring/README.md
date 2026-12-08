@@ -5,7 +5,7 @@ Reference: a Turkish shop's "Crossy Ring" (form only, `ref/`). Nothing of theirs
 ## Status (2026-12-08)
 
 - Etsy draft **4635011075** (Leander, Rings, category 1239), created via Alura; 243 options, 10 images (order fixed after upload), 1080p video. Alura listing score 99.
-- Panel row `BAS-MWR-R01`: migration 0200 applied via pg_net (see below for the seal).
+- Panel row `BAS-MWR-R01` linked to 4635011075; migration 0200 applied via pg_net (md5 232d412d…), 243 variants, 10 images, variant seal 92c8ec32… matches (the generator now sorts by SKU, as the header states).
 - Etsy grid uses 2 dropdowns (Metal × Ring Size), the Alura limit.
 
 ## Sizes (Turkey → USA)
