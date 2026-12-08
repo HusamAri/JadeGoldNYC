@@ -1456,6 +1456,18 @@ repodaki hedefidir.
   (2) üst yazı fotoğrafın boş alanını ister, boş alan yoksa kareyi değiştir ya da metni sil,
   fotoğrafı karartma; (3) feed tek dünyada durmalı, listing dünyası feed dünyasıyla çelişiyorsa
   listing karesini değil feed karesini üret.
+  **Güçlendirme (2026-12-08, EON görsel dili): sahibin bir ilkesini yasak listesine çevirmeden önce sahibin
+  beğendiği CANLI işi ölç.** Sahibin 2026-11-10 notu "doğal ışık, metal dokusu korunur, daha doğal, color
+  theory" idi; ben bunu "tek pencere, hiç renkli ışık yok, düşük doygun tamamlayıcı zemin, metal tek doygun öğe"
+  diye yasaklara çevirdim ve HS5'ten GKS7'ye yedi galeri bu brief'le üretildi. Sahip dört referans listing
+  gösterince dil başka çıktı: metale göre tek aksan renkli cam, sert güneş, traverten, yasemin, kaynağı karede
+  duran kostikler. Not bunlarla çelişmiyordu, çelişen benim yasaklarımdı; FR6'nın kusuru renk değil, rengin
+  kaynağının kadraj dışında olmasıydı. Aynı ailenin sekiz listing'i yan yana konunca sabit bir çekim listesi
+  (S1-S11) ve metal başına aksan (beyaz aqua, rose gül-mor) göründü; tek listing'e bakınca görünmezdi. Kural:
+  (1) estetik geri bildirimde önce sahibin canlı listing'lerinden referans bul ya da iste; (2) reddedilen
+  örnekte neyin yanlış olduğunu ayır (renk mi, nedensiz renk mi) ve yasağı o kadar dar yaz; (3) görsel dili
+  sıfatla değil ölçümle yaz (Lab palet, highlight ve gölge rengi, kontrast) ve bir ailenin tüm metal ve ayar
+  listing'lerini yan yana koy. Kayıt: `docs/eon/visual-language.md`.
 
 - **Yeni bir Etsy protokolünün taksonomi adı ve KÖKÜ koda yazılmadan önce canlı ağaçtan okunur;
   "mantıklı" kök yanlış köktür, ve bağlam devrinden sonra "yapılmadı" sandığın iş DB'de bitmiş

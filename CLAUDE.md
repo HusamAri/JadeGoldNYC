@@ -63,6 +63,13 @@ Jade Gold NYC Etsy mağazası için uçtan uca yönetim/raporlama paneli. Tüm s
   `node scripts/theme-lab/compile.mjs` + `shoot.mjs` ile derle ve ölç.
 - **Etsy yönetimi (her mağaza):** Etsy'ye dokunan her işte önce `docs/etsy-playbook/INDEX.md`
   (konu → dosya tablosu), sonra YALNIZ o işin konu dosyası okunur; `source/` okunmaz.
+- **EON görsel dili (sahip referansı 2026-12-08):** EON için görsel, prompt ya da galeri işinden
+  önce `docs/eon/visual-language.md` okunur (sahibin seçtiği dört listing + aynı ailenin beyaz ve
+  rose'u; ölçülmüş palet, metal, ışık, çekim listesi S1-S11, prompt blokları, QA). Akdeniz gün
+  ışığı natürmortu: traverten/sıva/keten, metale göre tek aksan renkli cam (sarı aqua-teal ya da
+  amber, beyaz aqua, rose gül-mor), yasemin, sert güneş. Renk görünür nesnede, ışık beyaz gün
+  ışığı; kaynağı kadraj dışında renkli ışık lekesi yok. 2026-11-10…12-05 "tek pencere, nötr
+  zemin, metal tek doygun öğe" brief'i geçersiz.
 - **Muhasebe kontrol döngüleri (0178 + 0181, 2026-11-09; 0181 canlıda MCP adı `0179_accounting_checks_fixes`):** `accounting_checks(org)` 14 salt
   okunur kontrolü Uyarı Merkezi'ne düşer (ledger bakiye zinciri ve tazeliği, iade kuyruğu,
   sipariş ücreti farkı, iptalde COGS, ShipStation, reklam verisi, postaj çift sayımı,
