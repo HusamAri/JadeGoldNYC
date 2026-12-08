@@ -12,8 +12,8 @@
  "items": [
   {
    "id": "R01",
-   "productId": "847c4a98-a81e-5768-9002-73742fe925f8",
-   "sku": "BAS-SBR-R01",
+   "productId": "037d3ea4-0bfa-589a-add2-23cb2187d291",
+   "sku": "BAS-SLB-R01",
    "productType": "ring",
    "listingProtocol": "stacking_ring",
    "name": "Sliver Bar Ring",
@@ -42,7 +42,7 @@
    ],
    "variants": [
     {
-     "sku": "BAS-SBR-R01-10KY-US3",
+     "sku": "BAS-SLB-R01-10KY-US3",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -53,7 +53,7 @@
      "makerCostUsd": 233.64
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US3_5",
+     "sku": "BAS-SLB-R01-10KY-US3_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -64,7 +64,7 @@
      "makerCostUsd": 234.65
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US4",
+     "sku": "BAS-SLB-R01-10KY-US4",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -75,7 +75,7 @@
      "makerCostUsd": 235.67
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US4_5",
+     "sku": "BAS-SLB-R01-10KY-US4_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -86,7 +86,7 @@
      "makerCostUsd": 237.18
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US5",
+     "sku": "BAS-SLB-R01-10KY-US5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -97,7 +97,7 @@
      "makerCostUsd": 238.2
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US5_5",
+     "sku": "BAS-SLB-R01-10KY-US5_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -108,7 +108,7 @@
      "makerCostUsd": 239.72
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US6",
+     "sku": "BAS-SLB-R01-10KY-US6",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -119,7 +119,7 @@
      "makerCostUsd": 240.73
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US6_5",
+     "sku": "BAS-SLB-R01-10KY-US6_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -130,7 +130,7 @@
      "makerCostUsd": 242.25
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US7",
+     "sku": "BAS-SLB-R01-10KY-US7",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -141,7 +141,7 @@
      "makerCostUsd": 243.26
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US7_5",
+     "sku": "BAS-SLB-R01-10KY-US7_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -152,7 +152,7 @@
      "makerCostUsd": 244.78
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US8",
+     "sku": "BAS-SLB-R01-10KY-US8",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -163,7 +163,7 @@
      "makerCostUsd": 245.79
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US8_5",
+     "sku": "BAS-SLB-R01-10KY-US8_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -174,7 +174,7 @@
      "makerCostUsd": 247.31
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US9",
+     "sku": "BAS-SLB-R01-10KY-US9",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -185,7 +185,7 @@
      "makerCostUsd": 248.32
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US9_5",
+     "sku": "BAS-SLB-R01-10KY-US9_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -196,7 +196,7 @@
      "makerCostUsd": 249.84
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US10",
+     "sku": "BAS-SLB-R01-10KY-US10",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -207,7 +207,7 @@
      "makerCostUsd": 250.85
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US10_5",
+     "sku": "BAS-SLB-R01-10KY-US10_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -218,7 +218,7 @@
      "makerCostUsd": 252.37
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US11",
+     "sku": "BAS-SLB-R01-10KY-US11",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -229,7 +229,7 @@
      "makerCostUsd": 253.38
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US11_5",
+     "sku": "BAS-SLB-R01-10KY-US11_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -240,7 +240,7 @@
      "makerCostUsd": 254.9
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US12",
+     "sku": "BAS-SLB-R01-10KY-US12",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -251,7 +251,7 @@
      "makerCostUsd": 255.91
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US12_5",
+     "sku": "BAS-SLB-R01-10KY-US12_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -262,7 +262,7 @@
      "makerCostUsd": 256.92
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US13",
+     "sku": "BAS-SLB-R01-10KY-US13",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -273,7 +273,7 @@
      "makerCostUsd": 258.44
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US13_5",
+     "sku": "BAS-SLB-R01-10KY-US13_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -284,7 +284,7 @@
      "makerCostUsd": 259.45
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US14",
+     "sku": "BAS-SLB-R01-10KY-US14",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -295,7 +295,7 @@
      "makerCostUsd": 260.97
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US14_5",
+     "sku": "BAS-SLB-R01-10KY-US14_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -306,7 +306,7 @@
      "makerCostUsd": 261.98
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US15",
+     "sku": "BAS-SLB-R01-10KY-US15",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -317,7 +317,7 @@
      "makerCostUsd": 263.5
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US15_5",
+     "sku": "BAS-SLB-R01-10KY-US15_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -328,7 +328,7 @@
      "makerCostUsd": 264.51
     },
     {
-     "sku": "BAS-SBR-R01-10KY-US16",
+     "sku": "BAS-SLB-R01-10KY-US16",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Yellow Gold",
@@ -339,7 +339,7 @@
      "makerCostUsd": 266.03
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US3",
+     "sku": "BAS-SLB-R01-10KW-US3",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -350,7 +350,7 @@
      "makerCostUsd": 233.64
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US3_5",
+     "sku": "BAS-SLB-R01-10KW-US3_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -361,7 +361,7 @@
      "makerCostUsd": 234.65
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US4",
+     "sku": "BAS-SLB-R01-10KW-US4",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -372,7 +372,7 @@
      "makerCostUsd": 235.67
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US4_5",
+     "sku": "BAS-SLB-R01-10KW-US4_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -383,7 +383,7 @@
      "makerCostUsd": 237.18
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US5",
+     "sku": "BAS-SLB-R01-10KW-US5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -394,7 +394,7 @@
      "makerCostUsd": 238.2
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US5_5",
+     "sku": "BAS-SLB-R01-10KW-US5_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -405,7 +405,7 @@
      "makerCostUsd": 239.72
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US6",
+     "sku": "BAS-SLB-R01-10KW-US6",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -416,7 +416,7 @@
      "makerCostUsd": 240.73
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US6_5",
+     "sku": "BAS-SLB-R01-10KW-US6_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -427,7 +427,7 @@
      "makerCostUsd": 242.25
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US7",
+     "sku": "BAS-SLB-R01-10KW-US7",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -438,7 +438,7 @@
      "makerCostUsd": 243.26
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US7_5",
+     "sku": "BAS-SLB-R01-10KW-US7_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -449,7 +449,7 @@
      "makerCostUsd": 244.78
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US8",
+     "sku": "BAS-SLB-R01-10KW-US8",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -460,7 +460,7 @@
      "makerCostUsd": 245.79
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US8_5",
+     "sku": "BAS-SLB-R01-10KW-US8_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -471,7 +471,7 @@
      "makerCostUsd": 247.31
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US9",
+     "sku": "BAS-SLB-R01-10KW-US9",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -482,7 +482,7 @@
      "makerCostUsd": 248.32
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US9_5",
+     "sku": "BAS-SLB-R01-10KW-US9_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -493,7 +493,7 @@
      "makerCostUsd": 249.84
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US10",
+     "sku": "BAS-SLB-R01-10KW-US10",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -504,7 +504,7 @@
      "makerCostUsd": 250.85
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US10_5",
+     "sku": "BAS-SLB-R01-10KW-US10_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -515,7 +515,7 @@
      "makerCostUsd": 252.37
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US11",
+     "sku": "BAS-SLB-R01-10KW-US11",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -526,7 +526,7 @@
      "makerCostUsd": 253.38
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US11_5",
+     "sku": "BAS-SLB-R01-10KW-US11_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -537,7 +537,7 @@
      "makerCostUsd": 254.9
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US12",
+     "sku": "BAS-SLB-R01-10KW-US12",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -548,7 +548,7 @@
      "makerCostUsd": 255.91
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US12_5",
+     "sku": "BAS-SLB-R01-10KW-US12_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -559,7 +559,7 @@
      "makerCostUsd": 256.92
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US13",
+     "sku": "BAS-SLB-R01-10KW-US13",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -570,7 +570,7 @@
      "makerCostUsd": 258.44
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US13_5",
+     "sku": "BAS-SLB-R01-10KW-US13_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -581,7 +581,7 @@
      "makerCostUsd": 259.45
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US14",
+     "sku": "BAS-SLB-R01-10KW-US14",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -592,7 +592,7 @@
      "makerCostUsd": 260.97
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US14_5",
+     "sku": "BAS-SLB-R01-10KW-US14_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -603,7 +603,7 @@
      "makerCostUsd": 261.98
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US15",
+     "sku": "BAS-SLB-R01-10KW-US15",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -614,7 +614,7 @@
      "makerCostUsd": 263.5
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US15_5",
+     "sku": "BAS-SLB-R01-10KW-US15_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -625,7 +625,7 @@
      "makerCostUsd": 264.51
     },
     {
-     "sku": "BAS-SBR-R01-10KW-US16",
+     "sku": "BAS-SLB-R01-10KW-US16",
      "properties": {
       "Karat": "10K",
       "Metal Color": "White Gold",
@@ -636,7 +636,7 @@
      "makerCostUsd": 266.03
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US3",
+     "sku": "BAS-SLB-R01-10KR-US3",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -647,7 +647,7 @@
      "makerCostUsd": 233.64
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US3_5",
+     "sku": "BAS-SLB-R01-10KR-US3_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -658,7 +658,7 @@
      "makerCostUsd": 234.65
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US4",
+     "sku": "BAS-SLB-R01-10KR-US4",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -669,7 +669,7 @@
      "makerCostUsd": 235.67
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US4_5",
+     "sku": "BAS-SLB-R01-10KR-US4_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -680,7 +680,7 @@
      "makerCostUsd": 237.18
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US5",
+     "sku": "BAS-SLB-R01-10KR-US5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -691,7 +691,7 @@
      "makerCostUsd": 238.2
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US5_5",
+     "sku": "BAS-SLB-R01-10KR-US5_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -702,7 +702,7 @@
      "makerCostUsd": 239.72
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US6",
+     "sku": "BAS-SLB-R01-10KR-US6",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -713,7 +713,7 @@
      "makerCostUsd": 240.73
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US6_5",
+     "sku": "BAS-SLB-R01-10KR-US6_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -724,7 +724,7 @@
      "makerCostUsd": 242.25
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US7",
+     "sku": "BAS-SLB-R01-10KR-US7",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -735,7 +735,7 @@
      "makerCostUsd": 243.26
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US7_5",
+     "sku": "BAS-SLB-R01-10KR-US7_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -746,7 +746,7 @@
      "makerCostUsd": 244.78
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US8",
+     "sku": "BAS-SLB-R01-10KR-US8",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -757,7 +757,7 @@
      "makerCostUsd": 245.79
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US8_5",
+     "sku": "BAS-SLB-R01-10KR-US8_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -768,7 +768,7 @@
      "makerCostUsd": 247.31
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US9",
+     "sku": "BAS-SLB-R01-10KR-US9",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -779,7 +779,7 @@
      "makerCostUsd": 248.32
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US9_5",
+     "sku": "BAS-SLB-R01-10KR-US9_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -790,7 +790,7 @@
      "makerCostUsd": 249.84
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US10",
+     "sku": "BAS-SLB-R01-10KR-US10",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -801,7 +801,7 @@
      "makerCostUsd": 250.85
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US10_5",
+     "sku": "BAS-SLB-R01-10KR-US10_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -812,7 +812,7 @@
      "makerCostUsd": 252.37
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US11",
+     "sku": "BAS-SLB-R01-10KR-US11",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -823,7 +823,7 @@
      "makerCostUsd": 253.38
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US11_5",
+     "sku": "BAS-SLB-R01-10KR-US11_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -834,7 +834,7 @@
      "makerCostUsd": 254.9
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US12",
+     "sku": "BAS-SLB-R01-10KR-US12",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -845,7 +845,7 @@
      "makerCostUsd": 255.91
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US12_5",
+     "sku": "BAS-SLB-R01-10KR-US12_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -856,7 +856,7 @@
      "makerCostUsd": 256.92
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US13",
+     "sku": "BAS-SLB-R01-10KR-US13",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -867,7 +867,7 @@
      "makerCostUsd": 258.44
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US13_5",
+     "sku": "BAS-SLB-R01-10KR-US13_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -878,7 +878,7 @@
      "makerCostUsd": 259.45
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US14",
+     "sku": "BAS-SLB-R01-10KR-US14",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -889,7 +889,7 @@
      "makerCostUsd": 260.97
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US14_5",
+     "sku": "BAS-SLB-R01-10KR-US14_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -900,7 +900,7 @@
      "makerCostUsd": 261.98
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US15",
+     "sku": "BAS-SLB-R01-10KR-US15",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -911,7 +911,7 @@
      "makerCostUsd": 263.5
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US15_5",
+     "sku": "BAS-SLB-R01-10KR-US15_5",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -922,7 +922,7 @@
      "makerCostUsd": 264.51
     },
     {
-     "sku": "BAS-SBR-R01-10KR-US16",
+     "sku": "BAS-SLB-R01-10KR-US16",
      "properties": {
       "Karat": "10K",
       "Metal Color": "Rose Gold",
@@ -933,7 +933,7 @@
      "makerCostUsd": 266.03
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US3",
+     "sku": "BAS-SLB-R01-14KY-US3",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -944,7 +944,7 @@
      "makerCostUsd": 263.77
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US3_5",
+     "sku": "BAS-SLB-R01-14KY-US3_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -955,7 +955,7 @@
      "makerCostUsd": 265.9
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US4",
+     "sku": "BAS-SLB-R01-14KY-US4",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -966,7 +966,7 @@
      "makerCostUsd": 268.03
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US4_5",
+     "sku": "BAS-SLB-R01-14KY-US4_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -977,7 +977,7 @@
      "makerCostUsd": 270.16
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US5",
+     "sku": "BAS-SLB-R01-14KY-US5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -988,7 +988,7 @@
      "makerCostUsd": 271.58
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US5_5",
+     "sku": "BAS-SLB-R01-14KY-US5_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -999,7 +999,7 @@
      "makerCostUsd": 273.71
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US6",
+     "sku": "BAS-SLB-R01-14KY-US6",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1010,7 +1010,7 @@
      "makerCostUsd": 275.84
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US6_5",
+     "sku": "BAS-SLB-R01-14KY-US6_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1021,7 +1021,7 @@
      "makerCostUsd": 277.97
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US7",
+     "sku": "BAS-SLB-R01-14KY-US7",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1032,7 +1032,7 @@
      "makerCostUsd": 279.39
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US7_5",
+     "sku": "BAS-SLB-R01-14KY-US7_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1043,7 +1043,7 @@
      "makerCostUsd": 281.52
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US8",
+     "sku": "BAS-SLB-R01-14KY-US8",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1054,7 +1054,7 @@
      "makerCostUsd": 283.65
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US8_5",
+     "sku": "BAS-SLB-R01-14KY-US8_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1065,7 +1065,7 @@
      "makerCostUsd": 285.78
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US9",
+     "sku": "BAS-SLB-R01-14KY-US9",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1076,7 +1076,7 @@
      "makerCostUsd": 287.91
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US9_5",
+     "sku": "BAS-SLB-R01-14KY-US9_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1087,7 +1087,7 @@
      "makerCostUsd": 289.33
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US10",
+     "sku": "BAS-SLB-R01-14KY-US10",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1098,7 +1098,7 @@
      "makerCostUsd": 291.46
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US10_5",
+     "sku": "BAS-SLB-R01-14KY-US10_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1109,7 +1109,7 @@
      "makerCostUsd": 293.59
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US11",
+     "sku": "BAS-SLB-R01-14KY-US11",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1120,7 +1120,7 @@
      "makerCostUsd": 295.72
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US11_5",
+     "sku": "BAS-SLB-R01-14KY-US11_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1131,7 +1131,7 @@
      "makerCostUsd": 297.14
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US12",
+     "sku": "BAS-SLB-R01-14KY-US12",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1142,7 +1142,7 @@
      "makerCostUsd": 299.27
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US12_5",
+     "sku": "BAS-SLB-R01-14KY-US12_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1153,7 +1153,7 @@
      "makerCostUsd": 301.4
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US13",
+     "sku": "BAS-SLB-R01-14KY-US13",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1164,7 +1164,7 @@
      "makerCostUsd": 303.53
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US13_5",
+     "sku": "BAS-SLB-R01-14KY-US13_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1175,7 +1175,7 @@
      "makerCostUsd": 304.95
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US14",
+     "sku": "BAS-SLB-R01-14KY-US14",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1186,7 +1186,7 @@
      "makerCostUsd": 307.08
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US14_5",
+     "sku": "BAS-SLB-R01-14KY-US14_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1197,7 +1197,7 @@
      "makerCostUsd": 309.21
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US15",
+     "sku": "BAS-SLB-R01-14KY-US15",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1208,7 +1208,7 @@
      "makerCostUsd": 311.34
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US15_5",
+     "sku": "BAS-SLB-R01-14KY-US15_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1219,7 +1219,7 @@
      "makerCostUsd": 313.47
     },
     {
-     "sku": "BAS-SBR-R01-14KY-US16",
+     "sku": "BAS-SLB-R01-14KY-US16",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Yellow Gold",
@@ -1230,7 +1230,7 @@
      "makerCostUsd": 314.89
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US3",
+     "sku": "BAS-SLB-R01-14KW-US3",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1241,7 +1241,7 @@
      "makerCostUsd": 263.77
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US3_5",
+     "sku": "BAS-SLB-R01-14KW-US3_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1252,7 +1252,7 @@
      "makerCostUsd": 265.9
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US4",
+     "sku": "BAS-SLB-R01-14KW-US4",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1263,7 +1263,7 @@
      "makerCostUsd": 268.03
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US4_5",
+     "sku": "BAS-SLB-R01-14KW-US4_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1274,7 +1274,7 @@
      "makerCostUsd": 270.16
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US5",
+     "sku": "BAS-SLB-R01-14KW-US5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1285,7 +1285,7 @@
      "makerCostUsd": 271.58
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US5_5",
+     "sku": "BAS-SLB-R01-14KW-US5_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1296,7 +1296,7 @@
      "makerCostUsd": 273.71
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US6",
+     "sku": "BAS-SLB-R01-14KW-US6",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1307,7 +1307,7 @@
      "makerCostUsd": 275.84
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US6_5",
+     "sku": "BAS-SLB-R01-14KW-US6_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1318,7 +1318,7 @@
      "makerCostUsd": 277.97
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US7",
+     "sku": "BAS-SLB-R01-14KW-US7",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1329,7 +1329,7 @@
      "makerCostUsd": 279.39
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US7_5",
+     "sku": "BAS-SLB-R01-14KW-US7_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1340,7 +1340,7 @@
      "makerCostUsd": 281.52
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US8",
+     "sku": "BAS-SLB-R01-14KW-US8",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1351,7 +1351,7 @@
      "makerCostUsd": 283.65
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US8_5",
+     "sku": "BAS-SLB-R01-14KW-US8_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1362,7 +1362,7 @@
      "makerCostUsd": 285.78
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US9",
+     "sku": "BAS-SLB-R01-14KW-US9",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1373,7 +1373,7 @@
      "makerCostUsd": 287.91
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US9_5",
+     "sku": "BAS-SLB-R01-14KW-US9_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1384,7 +1384,7 @@
      "makerCostUsd": 289.33
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US10",
+     "sku": "BAS-SLB-R01-14KW-US10",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1395,7 +1395,7 @@
      "makerCostUsd": 291.46
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US10_5",
+     "sku": "BAS-SLB-R01-14KW-US10_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1406,7 +1406,7 @@
      "makerCostUsd": 293.59
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US11",
+     "sku": "BAS-SLB-R01-14KW-US11",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1417,7 +1417,7 @@
      "makerCostUsd": 295.72
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US11_5",
+     "sku": "BAS-SLB-R01-14KW-US11_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1428,7 +1428,7 @@
      "makerCostUsd": 297.14
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US12",
+     "sku": "BAS-SLB-R01-14KW-US12",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1439,7 +1439,7 @@
      "makerCostUsd": 299.27
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US12_5",
+     "sku": "BAS-SLB-R01-14KW-US12_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1450,7 +1450,7 @@
      "makerCostUsd": 301.4
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US13",
+     "sku": "BAS-SLB-R01-14KW-US13",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1461,7 +1461,7 @@
      "makerCostUsd": 303.53
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US13_5",
+     "sku": "BAS-SLB-R01-14KW-US13_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1472,7 +1472,7 @@
      "makerCostUsd": 304.95
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US14",
+     "sku": "BAS-SLB-R01-14KW-US14",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1483,7 +1483,7 @@
      "makerCostUsd": 307.08
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US14_5",
+     "sku": "BAS-SLB-R01-14KW-US14_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1494,7 +1494,7 @@
      "makerCostUsd": 309.21
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US15",
+     "sku": "BAS-SLB-R01-14KW-US15",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1505,7 +1505,7 @@
      "makerCostUsd": 311.34
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US15_5",
+     "sku": "BAS-SLB-R01-14KW-US15_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1516,7 +1516,7 @@
      "makerCostUsd": 313.47
     },
     {
-     "sku": "BAS-SBR-R01-14KW-US16",
+     "sku": "BAS-SLB-R01-14KW-US16",
      "properties": {
       "Karat": "14K",
       "Metal Color": "White Gold",
@@ -1527,7 +1527,7 @@
      "makerCostUsd": 314.89
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US3",
+     "sku": "BAS-SLB-R01-14KR-US3",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1538,7 +1538,7 @@
      "makerCostUsd": 263.77
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US3_5",
+     "sku": "BAS-SLB-R01-14KR-US3_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1549,7 +1549,7 @@
      "makerCostUsd": 265.9
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US4",
+     "sku": "BAS-SLB-R01-14KR-US4",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1560,7 +1560,7 @@
      "makerCostUsd": 268.03
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US4_5",
+     "sku": "BAS-SLB-R01-14KR-US4_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1571,7 +1571,7 @@
      "makerCostUsd": 270.16
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US5",
+     "sku": "BAS-SLB-R01-14KR-US5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1582,7 +1582,7 @@
      "makerCostUsd": 271.58
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US5_5",
+     "sku": "BAS-SLB-R01-14KR-US5_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1593,7 +1593,7 @@
      "makerCostUsd": 273.71
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US6",
+     "sku": "BAS-SLB-R01-14KR-US6",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1604,7 +1604,7 @@
      "makerCostUsd": 275.84
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US6_5",
+     "sku": "BAS-SLB-R01-14KR-US6_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1615,7 +1615,7 @@
      "makerCostUsd": 277.97
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US7",
+     "sku": "BAS-SLB-R01-14KR-US7",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1626,7 +1626,7 @@
      "makerCostUsd": 279.39
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US7_5",
+     "sku": "BAS-SLB-R01-14KR-US7_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1637,7 +1637,7 @@
      "makerCostUsd": 281.52
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US8",
+     "sku": "BAS-SLB-R01-14KR-US8",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1648,7 +1648,7 @@
      "makerCostUsd": 283.65
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US8_5",
+     "sku": "BAS-SLB-R01-14KR-US8_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1659,7 +1659,7 @@
      "makerCostUsd": 285.78
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US9",
+     "sku": "BAS-SLB-R01-14KR-US9",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1670,7 +1670,7 @@
      "makerCostUsd": 287.91
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US9_5",
+     "sku": "BAS-SLB-R01-14KR-US9_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1681,7 +1681,7 @@
      "makerCostUsd": 289.33
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US10",
+     "sku": "BAS-SLB-R01-14KR-US10",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1692,7 +1692,7 @@
      "makerCostUsd": 291.46
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US10_5",
+     "sku": "BAS-SLB-R01-14KR-US10_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1703,7 +1703,7 @@
      "makerCostUsd": 293.59
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US11",
+     "sku": "BAS-SLB-R01-14KR-US11",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1714,7 +1714,7 @@
      "makerCostUsd": 295.72
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US11_5",
+     "sku": "BAS-SLB-R01-14KR-US11_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1725,7 +1725,7 @@
      "makerCostUsd": 297.14
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US12",
+     "sku": "BAS-SLB-R01-14KR-US12",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1736,7 +1736,7 @@
      "makerCostUsd": 299.27
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US12_5",
+     "sku": "BAS-SLB-R01-14KR-US12_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1747,7 +1747,7 @@
      "makerCostUsd": 301.4
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US13",
+     "sku": "BAS-SLB-R01-14KR-US13",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1758,7 +1758,7 @@
      "makerCostUsd": 303.53
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US13_5",
+     "sku": "BAS-SLB-R01-14KR-US13_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1769,7 +1769,7 @@
      "makerCostUsd": 304.95
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US14",
+     "sku": "BAS-SLB-R01-14KR-US14",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1780,7 +1780,7 @@
      "makerCostUsd": 307.08
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US14_5",
+     "sku": "BAS-SLB-R01-14KR-US14_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1791,7 +1791,7 @@
      "makerCostUsd": 309.21
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US15",
+     "sku": "BAS-SLB-R01-14KR-US15",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1802,7 +1802,7 @@
      "makerCostUsd": 311.34
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US15_5",
+     "sku": "BAS-SLB-R01-14KR-US15_5",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1813,7 +1813,7 @@
      "makerCostUsd": 313.47
     },
     {
-     "sku": "BAS-SBR-R01-14KR-US16",
+     "sku": "BAS-SLB-R01-14KR-US16",
      "properties": {
       "Karat": "14K",
       "Metal Color": "Rose Gold",
@@ -1824,7 +1824,7 @@
      "makerCostUsd": 314.89
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US3",
+     "sku": "BAS-SLB-R01-18KY-US3",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -1835,7 +1835,7 @@
      "makerCostUsd": 302.87
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US3_5",
+     "sku": "BAS-SLB-R01-18KY-US3_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -1846,7 +1846,7 @@
      "makerCostUsd": 305.6
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US4",
+     "sku": "BAS-SLB-R01-18KY-US4",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -1857,7 +1857,7 @@
      "makerCostUsd": 308.34
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US4_5",
+     "sku": "BAS-SLB-R01-18KY-US4_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -1868,7 +1868,7 @@
      "makerCostUsd": 311.07
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US5",
+     "sku": "BAS-SLB-R01-18KY-US5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -1879,7 +1879,7 @@
      "makerCostUsd": 313.8
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US5_5",
+     "sku": "BAS-SLB-R01-18KY-US5_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -1890,7 +1890,7 @@
      "makerCostUsd": 316.53
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US6",
+     "sku": "BAS-SLB-R01-18KY-US6",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -1901,7 +1901,7 @@
      "makerCostUsd": 319.26
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US6_5",
+     "sku": "BAS-SLB-R01-18KY-US6_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -1912,7 +1912,7 @@
      "makerCostUsd": 322.9
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US7",
+     "sku": "BAS-SLB-R01-18KY-US7",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -1923,7 +1923,7 @@
      "makerCostUsd": 325.63
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US7_5",
+     "sku": "BAS-SLB-R01-18KY-US7_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -1934,7 +1934,7 @@
      "makerCostUsd": 328.36
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US8",
+     "sku": "BAS-SLB-R01-18KY-US8",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -1945,7 +1945,7 @@
      "makerCostUsd": 331.09
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US8_5",
+     "sku": "BAS-SLB-R01-18KY-US8_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -1956,7 +1956,7 @@
      "makerCostUsd": 333.82
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US9",
+     "sku": "BAS-SLB-R01-18KY-US9",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -1967,7 +1967,7 @@
      "makerCostUsd": 336.55
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US9_5",
+     "sku": "BAS-SLB-R01-18KY-US9_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -1978,7 +1978,7 @@
      "makerCostUsd": 339.28
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US10",
+     "sku": "BAS-SLB-R01-18KY-US10",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -1989,7 +1989,7 @@
      "makerCostUsd": 342.92
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US10_5",
+     "sku": "BAS-SLB-R01-18KY-US10_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -2000,7 +2000,7 @@
      "makerCostUsd": 345.65
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US11",
+     "sku": "BAS-SLB-R01-18KY-US11",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -2011,7 +2011,7 @@
      "makerCostUsd": 348.38
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US11_5",
+     "sku": "BAS-SLB-R01-18KY-US11_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -2022,7 +2022,7 @@
      "makerCostUsd": 351.11
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US12",
+     "sku": "BAS-SLB-R01-18KY-US12",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -2033,7 +2033,7 @@
      "makerCostUsd": 353.84
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US12_5",
+     "sku": "BAS-SLB-R01-18KY-US12_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -2044,7 +2044,7 @@
      "makerCostUsd": 356.58
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US13",
+     "sku": "BAS-SLB-R01-18KY-US13",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -2055,7 +2055,7 @@
      "makerCostUsd": 359.31
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US13_5",
+     "sku": "BAS-SLB-R01-18KY-US13_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -2066,7 +2066,7 @@
      "makerCostUsd": 362.95
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US14",
+     "sku": "BAS-SLB-R01-18KY-US14",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -2077,7 +2077,7 @@
      "makerCostUsd": 365.68
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US14_5",
+     "sku": "BAS-SLB-R01-18KY-US14_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -2088,7 +2088,7 @@
      "makerCostUsd": 368.41
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US15",
+     "sku": "BAS-SLB-R01-18KY-US15",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -2099,7 +2099,7 @@
      "makerCostUsd": 371.14
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US15_5",
+     "sku": "BAS-SLB-R01-18KY-US15_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -2110,7 +2110,7 @@
      "makerCostUsd": 373.87
     },
     {
-     "sku": "BAS-SBR-R01-18KY-US16",
+     "sku": "BAS-SLB-R01-18KY-US16",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Yellow Gold",
@@ -2121,7 +2121,7 @@
      "makerCostUsd": 376.6
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US3",
+     "sku": "BAS-SLB-R01-18KW-US3",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2132,7 +2132,7 @@
      "makerCostUsd": 302.87
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US3_5",
+     "sku": "BAS-SLB-R01-18KW-US3_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2143,7 +2143,7 @@
      "makerCostUsd": 305.6
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US4",
+     "sku": "BAS-SLB-R01-18KW-US4",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2154,7 +2154,7 @@
      "makerCostUsd": 308.34
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US4_5",
+     "sku": "BAS-SLB-R01-18KW-US4_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2165,7 +2165,7 @@
      "makerCostUsd": 311.07
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US5",
+     "sku": "BAS-SLB-R01-18KW-US5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2176,7 +2176,7 @@
      "makerCostUsd": 313.8
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US5_5",
+     "sku": "BAS-SLB-R01-18KW-US5_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2187,7 +2187,7 @@
      "makerCostUsd": 316.53
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US6",
+     "sku": "BAS-SLB-R01-18KW-US6",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2198,7 +2198,7 @@
      "makerCostUsd": 319.26
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US6_5",
+     "sku": "BAS-SLB-R01-18KW-US6_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2209,7 +2209,7 @@
      "makerCostUsd": 322.9
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US7",
+     "sku": "BAS-SLB-R01-18KW-US7",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2220,7 +2220,7 @@
      "makerCostUsd": 325.63
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US7_5",
+     "sku": "BAS-SLB-R01-18KW-US7_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2231,7 +2231,7 @@
      "makerCostUsd": 328.36
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US8",
+     "sku": "BAS-SLB-R01-18KW-US8",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2242,7 +2242,7 @@
      "makerCostUsd": 331.09
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US8_5",
+     "sku": "BAS-SLB-R01-18KW-US8_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2253,7 +2253,7 @@
      "makerCostUsd": 333.82
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US9",
+     "sku": "BAS-SLB-R01-18KW-US9",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2264,7 +2264,7 @@
      "makerCostUsd": 336.55
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US9_5",
+     "sku": "BAS-SLB-R01-18KW-US9_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2275,7 +2275,7 @@
      "makerCostUsd": 339.28
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US10",
+     "sku": "BAS-SLB-R01-18KW-US10",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2286,7 +2286,7 @@
      "makerCostUsd": 342.92
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US10_5",
+     "sku": "BAS-SLB-R01-18KW-US10_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2297,7 +2297,7 @@
      "makerCostUsd": 345.65
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US11",
+     "sku": "BAS-SLB-R01-18KW-US11",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2308,7 +2308,7 @@
      "makerCostUsd": 348.38
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US11_5",
+     "sku": "BAS-SLB-R01-18KW-US11_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2319,7 +2319,7 @@
      "makerCostUsd": 351.11
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US12",
+     "sku": "BAS-SLB-R01-18KW-US12",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2330,7 +2330,7 @@
      "makerCostUsd": 353.84
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US12_5",
+     "sku": "BAS-SLB-R01-18KW-US12_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2341,7 +2341,7 @@
      "makerCostUsd": 356.58
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US13",
+     "sku": "BAS-SLB-R01-18KW-US13",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2352,7 +2352,7 @@
      "makerCostUsd": 359.31
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US13_5",
+     "sku": "BAS-SLB-R01-18KW-US13_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2363,7 +2363,7 @@
      "makerCostUsd": 362.95
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US14",
+     "sku": "BAS-SLB-R01-18KW-US14",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2374,7 +2374,7 @@
      "makerCostUsd": 365.68
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US14_5",
+     "sku": "BAS-SLB-R01-18KW-US14_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2385,7 +2385,7 @@
      "makerCostUsd": 368.41
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US15",
+     "sku": "BAS-SLB-R01-18KW-US15",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2396,7 +2396,7 @@
      "makerCostUsd": 371.14
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US15_5",
+     "sku": "BAS-SLB-R01-18KW-US15_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2407,7 +2407,7 @@
      "makerCostUsd": 373.87
     },
     {
-     "sku": "BAS-SBR-R01-18KW-US16",
+     "sku": "BAS-SLB-R01-18KW-US16",
      "properties": {
       "Karat": "18K",
       "Metal Color": "White Gold",
@@ -2418,7 +2418,7 @@
      "makerCostUsd": 376.6
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US3",
+     "sku": "BAS-SLB-R01-18KR-US3",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2429,7 +2429,7 @@
      "makerCostUsd": 302.87
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US3_5",
+     "sku": "BAS-SLB-R01-18KR-US3_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2440,7 +2440,7 @@
      "makerCostUsd": 305.6
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US4",
+     "sku": "BAS-SLB-R01-18KR-US4",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2451,7 +2451,7 @@
      "makerCostUsd": 308.34
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US4_5",
+     "sku": "BAS-SLB-R01-18KR-US4_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2462,7 +2462,7 @@
      "makerCostUsd": 311.07
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US5",
+     "sku": "BAS-SLB-R01-18KR-US5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2473,7 +2473,7 @@
      "makerCostUsd": 313.8
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US5_5",
+     "sku": "BAS-SLB-R01-18KR-US5_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2484,7 +2484,7 @@
      "makerCostUsd": 316.53
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US6",
+     "sku": "BAS-SLB-R01-18KR-US6",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2495,7 +2495,7 @@
      "makerCostUsd": 319.26
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US6_5",
+     "sku": "BAS-SLB-R01-18KR-US6_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2506,7 +2506,7 @@
      "makerCostUsd": 322.9
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US7",
+     "sku": "BAS-SLB-R01-18KR-US7",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2517,7 +2517,7 @@
      "makerCostUsd": 325.63
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US7_5",
+     "sku": "BAS-SLB-R01-18KR-US7_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2528,7 +2528,7 @@
      "makerCostUsd": 328.36
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US8",
+     "sku": "BAS-SLB-R01-18KR-US8",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2539,7 +2539,7 @@
      "makerCostUsd": 331.09
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US8_5",
+     "sku": "BAS-SLB-R01-18KR-US8_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2550,7 +2550,7 @@
      "makerCostUsd": 333.82
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US9",
+     "sku": "BAS-SLB-R01-18KR-US9",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2561,7 +2561,7 @@
      "makerCostUsd": 336.55
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US9_5",
+     "sku": "BAS-SLB-R01-18KR-US9_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2572,7 +2572,7 @@
      "makerCostUsd": 339.28
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US10",
+     "sku": "BAS-SLB-R01-18KR-US10",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2583,7 +2583,7 @@
      "makerCostUsd": 342.92
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US10_5",
+     "sku": "BAS-SLB-R01-18KR-US10_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2594,7 +2594,7 @@
      "makerCostUsd": 345.65
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US11",
+     "sku": "BAS-SLB-R01-18KR-US11",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2605,7 +2605,7 @@
      "makerCostUsd": 348.38
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US11_5",
+     "sku": "BAS-SLB-R01-18KR-US11_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2616,7 +2616,7 @@
      "makerCostUsd": 351.11
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US12",
+     "sku": "BAS-SLB-R01-18KR-US12",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2627,7 +2627,7 @@
      "makerCostUsd": 353.84
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US12_5",
+     "sku": "BAS-SLB-R01-18KR-US12_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2638,7 +2638,7 @@
      "makerCostUsd": 356.58
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US13",
+     "sku": "BAS-SLB-R01-18KR-US13",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2649,7 +2649,7 @@
      "makerCostUsd": 359.31
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US13_5",
+     "sku": "BAS-SLB-R01-18KR-US13_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2660,7 +2660,7 @@
      "makerCostUsd": 362.95
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US14",
+     "sku": "BAS-SLB-R01-18KR-US14",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2671,7 +2671,7 @@
      "makerCostUsd": 365.68
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US14_5",
+     "sku": "BAS-SLB-R01-18KR-US14_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2682,7 +2682,7 @@
      "makerCostUsd": 368.41
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US15",
+     "sku": "BAS-SLB-R01-18KR-US15",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2693,7 +2693,7 @@
      "makerCostUsd": 371.14
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US15_5",
+     "sku": "BAS-SLB-R01-18KR-US15_5",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",
@@ -2704,7 +2704,7 @@
      "makerCostUsd": 373.87
     },
     {
-     "sku": "BAS-SBR-R01-18KR-US16",
+     "sku": "BAS-SLB-R01-18KR-US16",
      "properties": {
       "Karat": "18K",
       "Metal Color": "Rose Gold",

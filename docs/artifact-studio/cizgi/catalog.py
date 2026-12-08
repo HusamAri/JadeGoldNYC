@@ -20,7 +20,7 @@ HERE = pathlib.Path(__file__).parent
 ROOT = HERE.parents[2]
 ORG = "2c254edf-2119-4079-b09e-dc672e32c1f9"
 NS = uuid.UUID("9d3c6a1e-41c2-4f5e-8b7a-2f0e6c9b1d47")
-SKU = "BAS-SBR-R01"
+SKU = "BAS-SLB-R01"
 
 SPOT = D("3774.64")              # gold-api.com 2026-12-07 20:13 UTC (same basis as BAS-ODR-R01)
 OZT = D("31.1035")
@@ -86,6 +86,11 @@ DESCRIPTION = "\n\n".join([LEAD, STORY, DETAILS, SIZING, MADE, RETURNS, CARE])
 
 BAN = ["lab grown", "lab-grown", "moissanite", "diamond", "cz", "cubic", "vermeil", "filled", "plated gold",
        "luck", "protect", "reis", "adjustable", "visualization", "ai-", "—", "–", "â", "gift for her"]
+
+# SKU prefix must be unique across packages (BAS-SBR-R01 was already the Stepped Bar Ring, zigzag-ring/, 2026-12-08 collision)
+for other in (HERE.parent).glob("*/catalog.py"):
+    if other.resolve() != (HERE / "catalog.py").resolve():
+        assert f'SKU = "{SKU}"' not in other.read_text(encoding="utf-8"), (SKU, other)
 
 variants = []
 for k in KARATS:
