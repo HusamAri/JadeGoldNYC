@@ -299,8 +299,14 @@ Studio'nun üreticisiyle aynı: 14K bant = gram × $100 işçilik dahil, ek kale
   ("asla avucun üçte biri değil"), "yellow gold, not rose gold", sarı hero kırpımı referans. Yeniden çekimler `retakes.py`
   (v1'den assert'li cümle değişimi). 10. kare `spec_card.py` (eksenden tam daire + 45° pahlı kesit, ölçekli, karat/gram yok),
   11. kare sahibin foto 4'ü bayt bayt (meta veri segmenti yoktu). `public/eon/lab-grown-sde6/01-11.jpg`, kayıt `status.json`.
-  Galeri migration'ı `0196_eon_lab_grown_sde6_gallery.sql` (üreteç `scripts/eon/gen_lab_grown_sde_gallery_migration.mjs`):
-  **PR merge + prod deploy + 11 URL 200 olmadan uygulanmaz.**
+  Galeri migration'ı `0196_eon_lab_grown_sde6_gallery.sql` (üreteç `scripts/eon/gen_lab_grown_sde_gallery_migration.mjs`)
+  **canlıda** (sürüm `20261121113453`; bu satır 2026-12-06'ya kadar "uygulanmaz" diyordu, bayattı).
+- Etsy (2026-12-06 okundu): ürün `2c624729` 2026-11-21 22:33'te Etsy'ye taslak olarak çıktı (`etsy.listing_create`, listing
+  4622771708) ve şu an **aktif**; Etsy senkronu `products.sku`'yu boşalttı, `image_url`'i Etsy CDN'ine çevirdi, 11 galeri satırı
+  duruyor. Başlık Etsy'de iki kez değişti: 11-24 aynasında "Mens Eternity Band, 10K 14K or 18K Gold, 6mm Brushed With Lab Grown
+  Diamond Edges", 11-30 aynasında "Eternity Ring 14K Solid Gold Men's Diamond Band, 6mm Brushed Finish". Son başlıkta "lab grown"
+  yok, dört tag'de niteliksiz "diamond" var (açıklama hâlâ lab grown diyor; FTC §23.12 niteleyiciyi ister). Sahibe bildirildi,
+  Etsy'ye yazılmadı.
 
 ## 10 Greek Key Wedding Band Set, eşleşen iki yüzük (EON-GKS7), 2026-12-05
 - Girdi: sahibin linki TDN Stores "Amphion 7mm Wide, Diamond Wedding Ring Set 0.15 Ctw" (HH286267) + "new listing with this
@@ -327,6 +333,7 @@ Studio'nun üreticisiyle aynı: 14K bant = gram × $100 işçilik dahil, ek kale
   10 görsel Supabase depolamasında). Dokunulmadı.
 - **Engel (2026-12-05):** Supabase projesi kısıtlı (`exceed_storage_size_quota`; org `free` planda, depolama 4,99 GB, DB 821 MB);
   REST, auth ve storage 402 döndürüyor, yani panel ve her Etsy itiş rotası kapalı. Son başarılı cron 2026-11-30 08:44.
+  2026-12-06 17:06Z yeniden sınandı: hâlâ 402.
 - **Sahip kartı 2026-12-05:** 1,8 mm, 10K $3.550 / 14K $4.800 / 18K $6.400 (alıcı %25 vitrinle $2.662,50 / $3.600 / $4.800); gravür
   yok; galeri "hero önce" (~26 kredi, tavan 40); panel kapalı için "temizlik planı". Panel taslağı **0197 uygulandı**
   (canlı ad `20261205211337 0197_eon_lab_grown_gks7`; ürün `b9c83d2f-8d39-4045-9a31-5817804c7b0a`, 9 varyant, mühür `a7efca75…`;
@@ -338,6 +345,28 @@ Studio'nun üreticisiyle aynı: 14K bant = gram × $100 işçilik dahil, ek kale
   (03 referans varyantını gösterince). 05 v1 taşlı yüzükte deseni kaybetti → düzenleme; çekilmemiş 04, 06-09'a "desen panelin
   iki yanında görünür" cümlesi eklendi, beşi de tuttu. Oranlar tam çözünürlükte koordinatla ölçüldü. Kayıt: `images/jobs.json`,
   `images/status.json`; ölçü kartı `images/spec_card.py`.
+- **Galeri canlıda** (MCP 2026-12-06, sürüm `20261206171105`), #512 merge'ünden (`7c66fd4`) ve prod dağıtımından (READY, alan adı
+  bağlı) sonra: 10 URL canlıda 200, md5'leri main'deki dosyayla ve status.json ile aynı; ön koşul tuttu (taslak, Etsy'de değil, galeri
+  boş, `image_url` boş). Ürün `b9c83d2f`: 10 `listing_images` (sıra 0-9, source url), `image_url` 01.jpg, `num_images` 10, galeri
+  mührü `md5(sıra|url|alt)` = `396d435a…` = status.json; 9 varyant dokunulmadı; uygulanan gövde, dosyanın sondaki satır sonu hariç
+  birebir aynısı (`a5d71426…`); audit 10 insert + 1 update. `listing.json` ve paneldeki "Gallery not attached yet" satırı 0197'nin
+  gövdesinden gelir ve artık bayattır (TMC9/PEAR2 ile aynı); panel bu listeyi göstermez ve itişi bloke etmez.
+- **Etsy taslağı** (2026-12-06, sahip: "Merged, push the listing to etsy as draft"): Supabase hâlâ 402, yani `ops/drafts-push`
+  koşamaz. Taslak sahibin Alura bağlantısıyla açıldı (`create_my_listing`, yalnız taslak): **listing 4633782254**, durum `draft`.
+  Sözleşme panelin `createDraftListingFromProduct`'ından birebir: içerik canlı satırdan (repo ile DB md5'leri eşit), açıklama panelin
+  `stripPublicDescription` zincirinden geçti (değişmedi), Karat × Metal Color custom slot 513/514 (fiyat ve SKU slotlarda, SKU
+  sırası), iki zorunlu beden açılır listesi, Bands 1232, `who_made i_did`, `made_to_order`, kargo profili mağazanın tek profili
+  `280617172615`, iade politikası ilk politika `1399239750589` (mağazanın 194 listing'i), işlem profili ilk made_to_order
+  `1402619742170` (3-5 gün), koli 4×4×2 in 3 oz, `should_auto_renew` false. Panel kaydı: önce `draftTransfer: sending` kilidi (CAS),
+  sonra `etsy_listing_id` + url + `draftTransfer` (route `alura/create_my_listing`, change `chn_01M965M0GAPSE83B5XMBJNN98W`, `sent` =
+  gönderilen tag ve açıklama) ve `etsy.listing_create` audit satırı. Geri okuma (Alura, Etsy anlık görüntüsü): başlık, açıklama
+  (sha256[:32] `a06aecb4…` = gönderilen metin), 13 tag, 10 malzeme, 9 varyant/SKU/fiyat, 2 × 25 beden, profiller, koli birebir.
+- **Kusur, giderildi:** Alura on dosyayı eşzamanlı yükledi (her rank 1 okunuyordu); Etsy kopyaları küçültülmüş görüntü
+  karşılaştırmasıyla eşlendi (en iyi fark ≤ 0,22, sonraki ≥ 31): sıra 02, 03, 05, 08, 01, 04, 06, 07, 09, 10, yani ilk kare hero
+  değil 02'ydi. İlk `image_changes.order` (01..10) onay isteminde reddedildi, hiçbir şey yazılmadı; sahip "ops, yanlışlık, yeniden
+  iste" deyince ikinci çağrı 17:23:02Z'de uygulandı (change `chn_01M9662TAZK1PG6M4DT3TV5KWP`). Taze senkron: ranklar 1..10, birincil
+  görsel `9040406059` = 01; Etsy kopyaları sırayla yeniden indirilip eşlendi, 01..10 birebir. `draftTransfer.status = created`.
+  Yayın yine sahip kararı: Etsy en az bir düzenlenmemiş gerçek fotoğraf ister (playbook 04).
 - **Depolama temizlik planı:** `docs/supabase-depolama-temizlik-plani-2026-12.md` (hiçbir şey silinmedi; temizlik tek başına kısıtı
   hızlı kaldıramaz: Storage API 402, kullanım fatura dönemi bitene kadar sayılır; öneri Pro + güvenli adımlar).
 
