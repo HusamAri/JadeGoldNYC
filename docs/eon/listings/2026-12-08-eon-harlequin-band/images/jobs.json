@@ -1,0 +1,216 @@
+{
+ "product": "EON Harlequin band (one listing, Metal x Ring Size, 6 x 1.5 mm)",
+ "model": "nano_banana_2",
+ "aspect_ratio": "1:1",
+ "resolution": "2k",
+ "count": 1,
+ "use_unlim": false,
+ "why": "nano_banana_2 defaults to 1k: 2k is passed explicitly. count is always 1 (CLAUDE.md). Square 1:1 (EON visual language). medias order = the frame's refs order.",
+ "references": {
+  "upper": "36dfafd4-a122-47be-acca-9a70af8ec5c2",
+  "lower": "4fb4b44f-58d7-442b-9928-a0290d34b524",
+  "field": "df8699f9-ce1f-47a2-a596-21c115f22fb1",
+  "heroBandCrop": "8ededefb-3089-4cd1-90eb-7faf87cacf3c"
+ },
+ "referenceSource": "TDN TL282008 700 px yellow render, black and white crops in ref/ (upper half, lower half below the watermark text, centre field); not reused anywhere else",
+ "costCreditsPerImage": 2,
+ "videoCostCredits": 70,
+ "quoted": "2026-12-08 (estimate tools), balance 5474",
+ "ownerApproval": "2026-12-08: one 6 mm listing (225 variants), price A, hero first then the 9 frames and the video",
+ "runs": [
+  {
+   "frame": "01-hero",
+   "version": 1,
+   "job": "8f64e637-99cb-4b8a-bfc7-6bb36aabeea2",
+   "served_model": "nano_banana_flash",
+   "refs": [
+    "upper",
+    "lower"
+   ],
+   "credits": 2,
+   "result": "2048x2048 PNG",
+   "qa": "accepted: pattern matches reference (bright rhombuses, frosted triangles, grooves, stepped rails); world per visual language (travertine, jasmine, aqua block with its pool of light, leaf shadows, warm sun); ring centred about a third of the frame; gold hue 80 deg (reference 79-83), not orange",
+   "status": "accepted by owner (2026-12-08: 'Looks good, continue')"
+  },
+  {
+   "frame": "02-macro",
+   "version": 1,
+   "job": "0f3898eb-d4a4-4df6-9cec-27534a190c79",
+   "served_model": "nano_banana_flash",
+   "refs": [
+    "field",
+    "upper"
+   ],
+   "credits": 2,
+   "result": "2048x2048 PNG",
+   "qa": "accepted: front of the band upright on handmade paper over travertine, pattern, grooves and stepped rails crisp; outer face hue 74 (reference satin 72); inside richer (hue 68). Not a tight macro (band about 55% of the frame height), kept: it still shows the pattern up close and differs from the hero",
+   "status": "accepted"
+  },
+  {
+   "frame": "03-pinch",
+   "version": 1,
+   "job": "2bfa4086-1726-441c-831f-22007dc84e6f",
+   "served_model": "nano_banana_flash",
+   "refs": [
+    "upper"
+   ],
+   "credits": 2,
+   "result": "2048x2048 PNG",
+   "qa": "rejected: the model returned the black and white render itself (silver ring on white, no hand) and drew logo marks with the word 'diamond'",
+   "status": "rejected"
+  },
+  {
+   "frame": "05-worn-book",
+   "version": 1,
+   "job": "57e446d1-d21e-4b60-bc16-db245f852a4c",
+   "served_model": "nano_banana_flash",
+   "refs": [
+    "upper"
+   ],
+   "credits": 2,
+   "result": "2048x2048 PNG",
+   "qa": "accepted: left hand, band on the ring finger (thumb on top), five digits, jasmine at the top; band face hue 76; band ratio 0.50 (reference listing 4560186803 hand frames 0.38 to 0.50)",
+   "status": "accepted"
+  },
+  {
+   "frame": "06-white",
+   "version": 1,
+   "job": "f666c017-6445-4a16-8fb4-93dc2330c3df",
+   "served_model": "nano_banana_flash",
+   "refs": [
+    "upper",
+    "lower"
+   ],
+   "credits": 2,
+   "result": "2048x2048 PNG",
+   "qa": "accepted: white gold upright on aqua sea glass, aqua pool next to its glass, olive sprig; metal chroma 7, b* +3.5 (silver-white, not blue); two small star glints on the polish",
+   "status": "accepted"
+  },
+  {
+   "frame": "03-pinch",
+   "version": 2,
+   "job": "8b1a7719-cd65-4dd8-a152-a2dc10d4c533",
+   "served_model": "nano_banana_flash",
+   "refs": [
+    "heroBandCrop"
+   ],
+   "credits": 2,
+   "result": "2048x2048 PNG",
+   "qa": "accepted: retake with the hero band crop as the only reference and a fuller scene sentence (prompt in retakes); thumb and index finger, pale aqua wall, ring about 1.5x the thumb's visible thickness; outer face hue 76, inside hue 72 chroma 56",
+   "status": "accepted"
+  },
+  {
+   "frame": "04-pad",
+   "version": 1,
+   "job": "9a7e4f26-a985-4d73-87d4-8d1abfc7038e",
+   "served_model": "nano_banana_flash",
+   "refs": [
+    "upper",
+    "lower"
+   ],
+   "credits": 2,
+   "result": "2048x2048 PNG",
+   "qa": "accepted: flat on a butter-yellow pad, jasmine and leaf upper right, leaf shadows, crisp ring shadow; hue 80",
+   "status": "accepted"
+  },
+  {
+   "frame": "07-rose",
+   "version": 1,
+   "job": "05edd088-b6c8-465e-a773-d125745f00ca",
+   "served_model": "nano_banana_flash",
+   "refs": [
+    "upper",
+    "lower"
+   ],
+   "credits": 2,
+   "result": "2048x2048 PNG",
+   "qa": "accepted: rose gold flat on a dusty-rose pad, mauve cube, jasmine; same round-pad composition as 04 by design (approved prompts, one round pad per metal)",
+   "status": "accepted"
+  },
+  {
+   "frame": "08-curtain-glass",
+   "version": 1,
+   "job": "dce34330-ae2a-445f-ba5f-92da3240cf4a",
+   "served_model": "nano_banana_flash",
+   "refs": [
+    "upper",
+    "lower"
+   ],
+   "credits": 2,
+   "result": "2048x2048 PNG",
+   "qa": "replaced: judged too wide by eye (band about half the finger); the calibrated gold-blob ratio later read 0.46, inside the reference listing's 0.38 to 0.50, so v1 was not defective; v2 kept for hero-matched gold and the curtain. 'lower' was added to the approved single ref after 03 v1 echoed its only reference",
+   "status": "replaced"
+  },
+  {
+   "frame": "09-prism",
+   "version": 1,
+   "job": "e7290c61-fd1d-4d36-9c6a-e239f9b2cbfe",
+   "served_model": "nano_banana_flash",
+   "refs": [
+    "upper",
+    "lower"
+   ],
+   "credits": 2,
+   "result": "2048x2048 PNG",
+   "qa": "accepted: upright on a travertine ledge, clear block at right, rainbow only on the stone, window shadow band; hue 80; close in layout to the hero by design (S9 light play)",
+   "status": "accepted"
+  },
+  {
+   "frame": "10-three-colours",
+   "version": 1,
+   "job": "a09a7626-171c-403f-a6f2-e52ce6e664ad",
+   "served_model": "nano_banana_flash",
+   "refs": [
+    "upper",
+    "lower"
+   ],
+   "credits": 2,
+   "result": "2048x2048 PNG",
+   "qa": "accepted: yellow, white, rose identical in design; yellow hue 80, white chroma 7 b* +6.9, rose hue 63",
+   "status": "accepted"
+  },
+  {
+   "frame": "08-curtain-glass",
+   "version": 2,
+   "job": "67bc6e4d-5860-4d0d-a9bb-8229ec050ff3",
+   "served_model": "nano_banana_flash",
+   "refs": [
+    "heroBandCrop"
+   ],
+   "credits": 2,
+   "result": "2048x2048 PNG",
+   "qa": "accepted: hand by a ribbed glass and a sheer curtain with leaf shadows, band on the ring finger; band face hue 74; band ratio 0.39",
+   "status": "accepted"
+  }
+ ],
+ "referenceHeroCrop": "ref/ref-hero-band-crop.jpg: 250x700 crop of the accepted hero's band face (yellow gold, no background), md5 3e443c11a240ab257a923e536d34dd86, uploaded bytes verified equal. Used where the black and white renders failed (03) and for the 08 retake.",
+ "retakes": {
+  "03-pinch v2": "prompts.json 03 prompt with two checked replacements: scene sentence -> 'A close photograph of a man's hand: his thumb and index finger hold the ring by its edges, raised in front of a smooth pale aqua wall far behind, softly out of focus; the row of rhombuses faces the camera.'; reference block -> hero band crop block (yellow gold, take design/surfaces/colour, not background/light/angle, no letters or marks)",
+  "08-curtain-glass v2": "prompts.json 08 prompt with two checked replacements: adds 'True size: the band is only 6 mm wide, so on his finger it covers about one third of the finger's width, never half of it and never wider.'; reference block -> hero band crop block (also 'or its size in the frame')"
+ },
+ "bandScaleCalibration": "Gold-blob PCA (scratchpad bandpca.py): short/long extent of the band's gold pixels on the hand. Owner reference 4560186803 hand photos 05/10/14: 0.50/0.45/0.38. Harlequin 05 0.50, 08 v1 0.46, 08 v2 0.39, video cuts 3/4 0.47 to 0.51.",
+ "video": {
+  "model": "seedance_2_5",
+  "mode": "omni_reference",
+  "duration": 10,
+  "aspect_ratio": "1:1",
+  "generate_audio": false,
+  "resolution": "720p (delivered 960x960, 24 fps, no audio track), upscaled to 1080x1080 locally (lanczos, x264 crf 18, faststart, -an)",
+  "references": {
+   "8f64e637-99cb-4b8a-bfc7-6bb36aabeea2": "01 hero",
+   "0f3898eb-d4a4-4df6-9cec-27534a190c79": "02 macro",
+   "57e446d1-d21e-4b60-bc16-db245f852a4c": "05 worn on a book"
+  },
+  "prompt": "prompts.json video.prompt, unchanged (quote 2cd62715..., 1914 chars)",
+  "job": "6048922a-5eea-40b2-873e-3184015fc2d1",
+  "credits": 70,
+  "file": "video/eon-harlequin-band.mp4 (md5 fecd966aa2a5b047084c30df4819bcdf, 3,223,568 bytes, 10.04 s)",
+  "qa": "accepted: cuts at 2.29, 4.79 and 7.00 s (four cuts); cut 1 the band on travertine with the row of rhombuses, cut 2 upright beside the aqua block with its aqua pool and jasmine, cut 3 right fingers slide it onto the left ring finger, cut 4 left hand by a ribbed glass and jasmine, band on the ring finger; same rails and rhombus row in every cut; band ratio on the hand within the reference listing's range"
+ },
+ "creditsSpent": {
+  "images": 24,
+  "video": 70,
+  "total": 94,
+  "note": "hero 2 + nine frames 18 + two retakes 4; video 70"
+ }
+}
