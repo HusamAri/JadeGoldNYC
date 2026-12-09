@@ -1,0 +1,42 @@
+{
+ "listing_id": "4591189111",
+ "title": "Figaro Chain Bracelet, 2.5mm Flat Link, 10K 14K Solid Gold",
+ "date": "2026-12-09",
+ "round": 2,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/736d/5b567f73-0a22-4ede-bda3-8e4a72aecc25/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "9db4ef07a9cd136aadcdc8d1ccdd6acb",
+  "shows": "5 s slideshow of the listing's own gallery stills with slow push-ins/pans: loop flat-lay on warm grey, worn on wrist over pale blue blanket, clasp/link macro on slate block, loop on slate with cord, three-colour trio on pale blue."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8644179364",
+   "media_id": "4a4b2e1c-d57d-4593-8296-bb308f18d152",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8644180110",
+   "media_id": "66e68754-ccfc-4f8d-9e64-65a4697bbff1",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8644179640",
+   "media_id": "0ba64888-0bdb-44bf-abbe-7cdee21f185c",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this men's bracelet from the reference images: a 2.5 mm solid yellow gold figaro chain of flat polished oval links in a repeating rhythm of three short links then one long elongated link, closed with a gold lobster clasp and a flat oval end tag. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the links, from three short links to one long link, lying on matte slate blue linen (#4B5D78), a soft beam of light travels across the gold. Cut 2 (2.5 to 5 s): the bracelet lies open in one long gentle wave on the same slate blue linen with the clasp unfastened, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's wrist with light skin and a pale blue cotton shirt cuff; his other hand lays the chain over the wrist and closes the lobster clasp in one natural movement. Cut 4 (7.5 to 10 s): worn, his forearm rests on a slate blue wool throw, the wrist turns slightly so the long and short links catch the light, a gentle rack focus from the cuff to the chain, then hold. Clean straight cuts, no transition effects. Only this one bracelet, never redesigned, the same three-short-one-long figaro rhythm in every cut (a figaro chain, not a plain curb chain, not a paperclip chain); no other jewelry, no watch, five fingers, natural skin texture. Colour world slate blue and its tints and shades only, with the warm gold only in the chain; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "fd719b64-fc0f-444b-a0c2-f904ad36024b",
+ "credits": 70,
+ "qa": "pass: 4 cuts (figaro link macro on slate blue, loop on slate blue linen with half orbit, hand putting it on over a pale blue shirt cuff, worn hold on slate blue wool); same 3-short-1-long yellow gold figaro every cut, hands natural, no text. Minor: cut 2 shows the bracelet closed in a loop rather than an open wave.",
+ "public_media_id": "28be4b13-fd5e-410a-90e0-2f85a3c135ed",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/28be4b13-fd5e-410a-90e0-2f85a3c135ed.mp4",
+ "md5": "8d7f0dccaaffbaef763e71591c55f9ab"
+}

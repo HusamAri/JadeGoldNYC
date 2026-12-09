@@ -1,0 +1,42 @@
+{
+ "listing_id": "4590700626",
+ "title": "Curb Chain Bracelet, 3mm, 10K 14K Solid Gold, Lobster Clasp",
+ "date": "2026-12-09",
+ "round": 2,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/06ab/82b6f7c1-480b-4380-a163-fdf391cbb670/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "8ab39be204480ddd1966fdb60eef1d30",
+  "shows": "5 s slideshow of the listing's own gallery stills with slow push-ins/pans: loop flat-lay on warm grey, worn on wrist on brown wool, hand on walnut table with leather, finger touching wrist chain, three-colour trio on beige."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8688040907",
+   "media_id": "9a04792a-e800-414a-b611-c58fd09ae23c",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8640226102",
+   "media_id": "1831b2a3-dce4-4160-96f1-c84c120f7637",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8640225714",
+   "media_id": "6d38a42d-8de2-4a86-bff4-cde2487cfdf8",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this men's bracelet from the reference images: a 3 mm solid yellow gold curb chain of flat interlocking oval links twisted to lie flat, each link face bright-cut so it flashes, closed with a gold lobster clasp. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the flat curb links lying on matte cognac brown leather (#8A5A3B), a soft beam of light travels across the bright-cut gold faces. Cut 2 (2.5 to 5 s): the bracelet lies open in one gentle curve on the same cognac leather with the clasp unfastened, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's wrist with light skin and a camel wool sweater cuff; his other hand brings the chain around the wrist and closes the lobster clasp in one natural movement. Cut 4 (7.5 to 10 s): worn, his hand rests on a dark walnut table edge, the wrist turns slightly so the flat curb links catch the light, a gentle rack focus from the sleeve to the chain, then hold. Clean straight cuts, no transition effects. Only this one bracelet, never redesigned, the same flat bright-cut curb links in every cut (a flat curb chain, not a rope chain, not a figaro chain, not a box chain); no other jewelry, no watch, five fingers, natural skin texture. Colour world cognac brown and its tints and shades only, with the warm gold only in the chain; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "bd571f13-331f-42fc-b40c-e17125222e66",
+ "credits": 70,
+ "qa": "pass: 4 cuts (curb-link and clasp macro on cognac leather, loop on cognac leather with half orbit, hands closing the clasp over a camel sweater cuff, worn hold on a walnut table edge); same flat yellow gold curb chain every cut, hands natural, no text.",
+ "public_media_id": "50a35ee6-8500-450f-a5ae-e3a09cdb511c",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/50a35ee6-8500-450f-a5ae-e3a09cdb511c.mp4",
+ "md5": "e5f2c52232b0a6aad952540f752dbab4"
+}

@@ -1,0 +1,42 @@
+{
+ "listing_id": "4604362474",
+ "title": "Cuban Curb Necklace in 925 Sterling Silver, Faceted Links 3.3 to 10.2mm",
+ "date": "2026-12-09",
+ "round": 2,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/249e/7b23dc6a-58b5-4c1f-b273-6a0bc7a598ec/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "9bc69fcd673e898ac3d27432e16db0bf",
+  "shows": "5 s slideshow of the listing's own gallery stills with slow push-ins/pans: S-coil flat-lay on black marble, worn on neck with black shirt, diagonal macro on black fabric, clasp close-up on black, chain draped by a black cup on slate."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8800158057",
+   "media_id": "abaea675-451b-4449-ae3f-2de1da3ea7bf",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8752338122",
+   "media_id": "da066635-2526-4ce5-95bb-da19c1905faa",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8800158161",
+   "media_id": "282573da-42e9-41c8-b82a-f733b1fd0ce7",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this men's necklace from the reference images: a bright 925 sterling silver cuban curb chain about 6.5 mm wide, made of flat interlocking oval links that are twisted to lie flat, each link with diamond-cut flat facets that flash white, a silver lobster clasp and a small oval tag plate stamped 925. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the faceted links lying on matte black slate (#1A1B1D), a soft beam of light travels across the flat silver facets. Cut 2 (2.5 to 5 s): the whole necklace lies in one loose open oval on the same black slate, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): a man in an open-collared black shirt, seen from the chin down, lifts the chain with both hands behind his neck and lets it settle onto his collarbones in one natural movement. Cut 4 (7.5 to 10 s): worn on his bare neck above the open black collar, he turns his shoulders slightly so the flat faceted links catch the light, a gentle rack focus from the collar to the chain, then hold. Clean straight cuts, no transition effects. Only this one necklace, never redesigned, the same flat faceted curb links in every cut (a flat cuban curb chain, not a rope chain, not a franco chain, not a figaro chain); sterling silver only, never gold; no other jewelry, five fingers, natural skin texture, no face shown. Colour world black slate and charcoal and their tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "72de73e0-3681-4ca2-bfe0-81e790d9b8b8",
+ "credits": 70,
+ "qa": "pass: 4 cuts (diagonal faceted-link macro on black, S-coil on black slate with half orbit, hands settling the chain at the neck, worn hold with open black collar); same flat faceted silver curb chain every cut, silver only, hands natural, no text. Note: cuts 1-2 follow the reference compositions (diagonal macro, S-coil) which the old video also showed as stills; cuts 3-4 are new.",
+ "public_media_id": "a4ad39cd-bcf8-42e3-a4e2-9ae886021696",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/a4ad39cd-bcf8-42e3-a4e2-9ae886021696.mp4",
+ "md5": "b2b4bdf28e8e5e44ef48b0036d92512d"
+}

@@ -1,0 +1,42 @@
+{
+ "listing_id": "4590687777",
+ "title": "Box Chain Bracelet, 2mm Solid Gold Link in 10k or 14k",
+ "date": "2026-12-09",
+ "round": 2,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/441f/2aada960-ac1f-49f4-9926-5495779962e9/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "8eb31f0a0fabbb7f263be64aaf82b94b",
+  "shows": "5 s slideshow of the listing's own gallery stills with slow push-ins/pans: loop flat-lay on warm grey, box links over the edge of a navy block, bracelet over a navy fabric fold, three-colour trio on pale blue, worn on wrist with navy suit sleeve."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8688039667",
+   "media_id": "ab421066-21ba-4991-8812-fc866817fb55",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8640224910",
+   "media_id": "bcb1647e-1167-4c8c-ae84-ce13274e9c98",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8640224572",
+   "media_id": "42c9b0e7-11a9-4f62-a9f3-6c7add770946",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this men's bracelet from the reference images: a fine 2 mm solid yellow gold box chain made of small hollow square links joined edge to edge so the chain looks like a row of tiny open gold cubes with crisp square corners, closed with a small gold lobster clasp. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the square links lying straight on matte deep navy wool felt (#1F2B42), a soft beam of light travels across the gold edges. Cut 2 (2.5 to 5 s): the bracelet lies open in a loose figure of one soft curve on the same navy felt with the clasp unfastened, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's wrist with light warm skin and a navy suit sleeve; his other hand draws the chain around the wrist and closes the lobster clasp in one natural movement. Cut 4 (7.5 to 10 s): worn, his hand rests flat on navy felt, the wrist turns slightly so the tiny square links catch the light, a gentle rack focus from the sleeve to the chain, then hold. Clean straight cuts, no transition effects. Only this one thin bracelet, never redesigned, the same tiny square box links in every cut (a box chain, not a curb chain, not a rope chain, not a snake chain); no other jewelry, no watch, five fingers, natural skin texture. Colour world deep navy and its tints and shades only, with the warm gold only in the chain; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "dc2e74c7-8254-428d-865b-4cdb059e476b",
+ "credits": 70,
+ "qa": "pass: 4 cuts (square box-link macro on navy felt, closed loop on navy felt with half orbit, hands closing the lobster clasp on a wrist with navy suit sleeve, hand resting on navy with wrist turn); same yellow gold box chain every cut, hands natural, no text. Minor: on the wrist the chain reads slightly wider than 2 mm.",
+ "public_media_id": "eba25768-2d8e-43c2-a3d0-ff067c9a54ed",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/eba25768-2d8e-43c2-a3d0-ff067c9a54ed.mp4",
+ "md5": "cce4ea0e123e5f3592f5377138889b40"
+}
