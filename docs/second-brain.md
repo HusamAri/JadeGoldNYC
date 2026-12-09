@@ -2245,6 +2245,11 @@ repodaki hedefidir.
   geri okumayla doğrulandı). Panelin `listing_images` satırları eski id'yi taşır; alt metin değiştirmeden önce buna göre planla.
   Üçüncü: video ekleme (`video_changes.add`) satıcı onayı istemeden geçti; işçi yeniden başlayınca aynı `request_id` ile
   tekrar gönderim çift video üretmedi (`list_my_changes` listing başına tek değişiklik gösterdi).
+  **Güçlendirme (aynı gün, 2. tur, 14 eski video değişimi):** 28 üretimin 3'ünde tek bir kesim ürünü bozdu (başka zincir,
+  iki kilit) ve üçü de kırpılarak 0 krediyle kurtarıldı; yani seri video işinde yeniden üretim bütçesi ayırmak yerine
+  kesim sınırlarını kayda geç ve önce kırp. Etsy tek video alır: değiştirmeden önce eskisini `old.mp4` olarak arşivle,
+  yazım tek çağrıda `remove` + `add`. Eski videoların 14'ü de 5 sn'lik fotoğraf slaytıydı; "en iyi satanın videosu
+  dokunulmaz" varsayımı yerine önce eski videoyu izlemek değişimi kolay karar yaptı.
 
 ## Ürün/UX dersleri
 
