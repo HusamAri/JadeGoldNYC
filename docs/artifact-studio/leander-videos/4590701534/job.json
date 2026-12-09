@@ -1,0 +1,42 @@
+{
+ "listing_id": "4590701534",
+ "title": "Mariner Chain Bracelet, 3mm, 10K 14K Solid Gold",
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8640232954",
+   "media_id": "520da555-a418-41c5-9233-6d8e4f552507",
+   "role": "01 hero"
+  },
+  {
+   "etsy_image_id": "8640233432",
+   "media_id": "3fc380cc-cd11-4550-8ef6-93c4a1441a2b",
+   "role": "06 macro"
+  },
+  {
+   "etsy_image_id": "8688048191",
+   "media_id": "7ac9b87f-ffd8-47e5-8cf2-ef75beea94df",
+   "role": "02 worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this bracelet from the reference images: a 3 mm solid yellow gold mariner chain of flat oval links lying flat, each link crossed in its middle by one small straight bar like a ship's anchor chain, closed by a small gold lobster clasp; every link has exactly one crossbar, not a curb chain, not a plain cable chain. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the chain lying on matte deep teal (#2A5459) stone and wool, a soft beam of light travels across the gold links. Cut 2 (2.5 to 5 s): the bracelet lies closed in a loose oval on the same surface, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's left wrist with light skin and a deep teal linen sleeve rolled back; his right fingers close the small lobster clasp on the inside of his left wrist and let the chain settle in one natural movement. Cut 4 (7.5 to 10 s): his left hand rests on the same fabric, the wrist turns slightly so the gold catches the light, a gentle rack focus from the fabric to the bracelet, then hold. Clean straight cuts, no transition effects. Only this one bracelet, never redesigned, same flat oval links with one crossbar each in every cut; no other jewelry, five fingers, natural skin texture. Colour world deep teal (#2A5459) and its tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "725497a8-7e69-4290-a1ab-288e9b63e06f",
+ "credits": 70,
+ "qa": "FAIL: cut 4 (7.5-10 s) shows a different, thinner plain curb chain with no crossbars on the wrist; cuts 1-3 are the 3mm mariner. Stopped per brief, not uploaded, no retry.",
+ "public_url": null,
+ "md5": null,
+ "raw_result": "https://d8j0ntlcm91z4.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/hf_20261209_164754_725497a8-7e69-4290-a1ab-288e9b63e06f.mp4",
+ "salvage": {
+  "date": "2026-12-09",
+  "action": "trimmed to cuts 1-3 (0 to 7.3 s); cut 4 showed a different thin curb chain",
+  "duration_s": 7.33,
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/b8a1891e-b8fe-44a8-bedb-053f7f66ddfe.mp4",
+  "md5": "e8b87602acfae21d30351d67b04eee71",
+  "extra_credits": 0
+ }
+}

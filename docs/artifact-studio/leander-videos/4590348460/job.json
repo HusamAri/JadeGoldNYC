@@ -1,0 +1,35 @@
+{
+ "listing_id": "4590348460",
+ "title": "Christmas Bell Necklace, Polished Bow Pendant, 10K 14K Solid Gold",
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "count": 1,
+ "references": [
+  {
+   "role": "hero",
+   "etsy_image_id": "8685326465",
+   "media_id": "e63d6356-9dff-4712-91f9-f927aec3d4fe"
+  },
+  {
+   "role": "macro",
+   "etsy_image_id": "8637506446",
+   "media_id": "529d3b0e-ab5f-4835-85fd-766acc36c83b"
+  },
+  {
+   "role": "worn",
+   "etsy_image_id": "8637506178",
+   "media_id": "fd6e4145-9ee6-490b-9483-0b4ce32165bc"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this pendant from the reference images: a small Christmas bell pendant, 10 x 12 mm, in plain polished yellow gold: a smooth rounded bell flaring out to a gently wavy rim, a small round gold ball clapper showing under the rim, and on top a small gold ribbon bow with two loops and two short tails that serves as the bail, on a fine 1.2 mm yellow gold cable chain. Cut 1 (0 to 2.5 s): extreme macro gliding slowly from the bow down the polished bell lying on matte deep pine green (#1E463F) paper, a soft beam of light travels across the mirror gold. Cut 2 (2.5 to 5 s): the pendant lies on the same pine green paper with its chain in a loose curve, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): seen from the front, a woman with warm medium-brown skin in a deep green velvet camisole; her hands bring the chain around her neck and close it behind, and the bell drops into place just below her collarbone. Cut 4 (7.5 to 10 s): worn, she turns slightly so the polished bell catches the light, a gentle rack focus from her skin to the bell, then hold. Clean straight cuts, no transition effects. Only this one pendant, never redesigned, same bow on top and ball clapper under the rim in every cut; plain polished gold only, no enamel, no stones, no red, not a round sleigh bell; no other jewelry, five fingers, natural skin texture. Colour world deep pine green and its tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "b92e49b0-2485-48f0-b468-ace7ed75f241",
+ "credits": 70,
+ "qa": "pass: 4 cuts present (bell macro, bell on pine green paper with chain, hands at neck closing chain, worn hold); same bow bail and ball clapper in every cut; worn at collarbone; hands natural; no text. Cut 1 shows the bell hanging, not lying",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/a5e33e6c-078e-441e-bb17-abdba5ac64b8.mp4",
+ "md5": "cd603c331d2943357dcba6554cea4352",
+ "date": "2026-12-09"
+}

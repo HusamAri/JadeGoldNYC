@@ -1,0 +1,92 @@
+{
+ "listing_id": "4586563683",
+ "title": "Strawberry Anklet, Pink Enamel Charm, 10K 14K Solid Gold Chain",
+ "date": "2026-12-09",
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8645473394",
+   "media_id": "0176bb49-727d-43aa-bb19-2057d0f2ac25",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8693296845",
+   "media_id": "d8b87c5e-6698-4f16-bd09-b99bd6134811",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8645473738",
+   "media_id": "d6926c04-70d5-48c5-a72d-3295ccc1d866",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, a playful summer fashion campaign, natural and unhurried, for exactly this anklet from the reference images: a fine 1 mm solid yellow gold cable chain with a small spring ring clasp, and at its centre one single strawberry charm about 7 mm tall hanging from a small round gold jump ring: a plump strawberry shape filled with glossy bright pink enamel dotted with tiny raised gold seeds, a green enamel leaf cap at the top, all inside a thin polished gold rim. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the chain to the strawberry charm lying on matte powder blue (#A9C8E4) paper among soft rolling cut-paper hills, a soft beam of light travels across the gold and the pink enamel. Cut 2 (2.5 to 5 s): the whole anklet lies in a loose oval on the same powder blue paper in front of a tall curling paper sheet, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a woman's ankle with deep brown skin and red painted toenails, her foot in a red satin slide sandal against a powder blue paper backdrop; her hand with red nails closes the small spring ring clasp just above the ankle bone and lets the strawberry fall to the front in one natural movement. Cut 4 (7.5 to 10 s): worn on her ankle, she lifts her heel and turns her foot slightly so the gold and the strawberry catch the light, a gentle rack focus from a curling powder blue paper ribbon to the charm, then hold. Clean straight cuts, no transition effects. Only this one anklet, never redesigned, one single pink strawberry with a green cap in every cut (a strawberry, not a heart, not a raspberry); no other jewelry, five fingers and five toes, natural skin texture. Colour world powder blue matte paper only, curls, ribbons and cut-out hills, its tints and shades, with the red sandal as the only other colour; keep the enamel exactly bright pink and leaf green; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "df22155b-fc17-4071-9c9a-bae9b11c3839",
+ "credits": 70,
+ "qa": "pass: 4 cuts (macro on blue paper hills, anklet before paper curl, hand fastening at ankle, worn in red satin slide); same pink strawberry with green cap and gold seeds; ankle; hand natural; no text",
+ "public_media_id": "6f932fb5-d14e-48a5-9631-2c37017e6982",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/6f932fb5-d14e-48a5-9631-2c37017e6982.mp4",
+ "md5": "953f325a78dc308e3c765531b867b770",
+ "images_alt": [
+  {
+   "image_id": "8645473394",
+   "current_alt": "Strawberry Anklet, sales photo 01 of 10. [ss27-anklets/A29/01 384aa04b808e]",
+   "proposed_alt": "Solid gold anklet with a pink enamel strawberry charm, gold seeds and a green leaf cap, lying on powder blue paper beside a curling paper sheet."
+  },
+  {
+   "image_id": "8693296241",
+   "current_alt": "Strawberry Anklet, sales photo 02 of 10. [ss27-anklets/A29/02 8eee46b80604]",
+   "proposed_alt": "Gold strawberry anklet worn on a crossed ankle with a red satin heeled mule, legs resting against a powder blue backdrop."
+  },
+  {
+   "image_id": "8645473562",
+   "current_alt": "Strawberry Anklet, sales photo 03 of 10. [ss27-anklets/A29/03 b260d0175f9a]",
+   "proposed_alt": "Foot standing upright on a powder blue pedestal, wearing the fine gold anklet with the pink strawberry charm at the front of the ankle."
+  },
+  {
+   "image_id": "8693296393",
+   "current_alt": "Strawberry Anklet, sales photo 04 of 10. [ss27-anklets/A29/04 49cf43937304]",
+   "proposed_alt": "Woman seated on a soft powder blue chair, the gold strawberry anklet on her bare ankle and a red satin sandal beside her foot."
+  },
+  {
+   "image_id": "8645473738",
+   "current_alt": "Strawberry Anklet, sales photo 05 of 10. [ss27-anklets/A29/05 6d2b0573510b]",
+   "proposed_alt": "Hand adjusting the gold strawberry anklet just above the ankle bone, foot in a red satin slide sandal on powder blue."
+  },
+  {
+   "image_id": "8693296845",
+   "current_alt": "Strawberry Anklet, sales photo 06 of 10. [ss27-anklets/A29/06 d6ff6899559c]",
+   "proposed_alt": "Close-up of the pink enamel strawberry charm with tiny gold seeds and a green leaf cap, hanging from a gold jump ring on the cable chain."
+  },
+  {
+   "image_id": "8693296935",
+   "current_alt": "Strawberry Anklet, sales photo 07 of 10. [ss27-anklets/A29/07 6e9f0159b40c]",
+   "proposed_alt": "Strawberry anklet draped over an arch of powder blue paper, with fresh cherries and a fig on the paper below."
+  },
+  {
+   "image_id": "8645474304",
+   "current_alt": "Strawberry Anklet, sales photo 08 of 10. [ss27-anklets/A29/08 f1379ab0eff7]",
+   "proposed_alt": "Strawberry anklet on a white gift card beside an open linen-lined gift box with a red ribbon."
+  },
+  {
+   "image_id": "8645474420",
+   "current_alt": "Strawberry Anklet, sales photo 09 of 10. [ss27-anklets/A29/09 50fc0d8ea108]",
+   "proposed_alt": "The strawberry anklet in yellow, white and rose gold side by side on powder blue paper."
+  },
+  {
+   "image_id": "8645474522",
+   "current_alt": "Strawberry Anklet, sales photo 10 of 10. [ss27-anklets/A29/10 60ca167ea0c9]",
+   "proposed_alt": "Legs in red satin slide sandals, one foot lifted, the gold strawberry anklet on the ankle against a powder blue wall."
+  },
+  {
+   "image_id": "8656356855",
+   "current_alt": "Strawberry Anklet, Pink Enamel Strawberry Charm with Gold Seeds, Solid Gold Anklet",
+   "proposed_alt": "Solid gold anklet with a pink enamel strawberry charm lying on soft ivory linen."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "listing_id": "4585856835",
+ "title": "Ginkgo Leaf Lariat Necklace, Solid Gold with Moss Green Enamel",
+ "date": "2026-12-09",
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8603011222",
+   "media_id": "29802a1f-190f-40b3-a72b-f3ddcfe6cd54",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8603011512",
+   "media_id": "3e9ea223-0394-4fea-9aad-5fef0435d174",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8650850357",
+   "media_id": "0e17a143-c6ef-44e4-a38c-1afd62a17fbe",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this necklace from the reference images: a fine solid yellow gold cable chain worn as a Y lariat, a tiny polished gold V-shaped slide where the chain meets one single 30 mm drop of the same chain, and at the end of the drop one flat ginkgo leaf charm about 10 mm wide: a fan-shaped leaf with a softly scalloped top edge, split down the middle by a thin gold line into two halves, both filled with smooth flat moss green enamel inside a thin polished gold rim, a short gold stem at its point. Cut 1 (0 to 2.5 s): extreme macro gliding slowly up the drop to the ginkgo leaf lying on matte warm ivory (#EDE6DA) textured paper, a soft beam of light travels across the gold rim and the moss green enamel. Cut 2 (2.5 to 5 s): the whole necklace lies in its Y shape on the same ivory paper, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a woman's neck and collarbones with light warm skin and bare shoulders above a soft ivory linen sheet; her fingertips lift the drop and let the leaf fall gently onto her breastbone in one natural movement. Cut 4 (7.5 to 10 s): worn, she turns her shoulders slightly so the gold chain and the leaf catch the light, a gentle rack focus from the linen to the leaf, then hold. Clean straight cuts, no transition effects. Only this one necklace, never redesigned, one single moss green ginkgo leaf on one drop in every cut (a ginkgo fan leaf, not a heart, not a maple leaf); no other jewelry, five fingers, natural skin texture. Colour world warm ivory and its tints and shades only, with the moss green only in the enamel; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "387d8eb9-e9ff-4270-8ca3-b04fb1796dbe",
+ "credits": 70,
+ "qa": "pass: 4 cuts (leaf macro, Y lariat on ivory paper, hands placing the leaf on the breastbone, worn hold); same single moss green ginkgo leaf on one drop with V slide in every cut; hands natural; no text",
+ "public_media_id": "57f43f58-0b5d-4ccb-874c-53d28dd31c0b",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/57f43f58-0b5d-4ccb-874c-53d28dd31c0b.mp4",
+ "md5": "f0926df1160f9f116202bca9b8446535"
+}

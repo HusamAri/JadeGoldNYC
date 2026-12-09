@@ -1,0 +1,35 @@
+{
+ "listing_id": "4585880432",
+ "title": "Cocoa Enamel Acorn Ring, 10K 14K 18K Solid Gold, Autumn Nature Design",
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "count": 1,
+ "references": [
+  {
+   "role": "hero",
+   "etsy_image_id": "8650992383",
+   "media_id": "74ddf247-c9a9-45c7-aa96-2274a9ebc1ce"
+  },
+  {
+   "role": "macro",
+   "etsy_image_id": "8603152972",
+   "media_id": "c2b19f8c-9f1e-4bf6-ab46-87bdae00db07"
+  },
+  {
+   "role": "worn",
+   "etsy_image_id": "8650992453",
+   "media_id": "e1d3f3db-6db4-4083-a2be-2106ad63e26e"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this ring from the reference images: a thin round polished yellow gold band with one small upright acorn, 6 x 8 mm, standing on top of it; the acorn body is smooth flat glossy cocoa-brown enamel, rounded to a soft point at the bottom and framed by a thin polished gold rim, under a domed gold cap with a fine crosshatch texture and a short curved gold stem pointing up. Cut 1 (0 to 2.5 s): extreme macro gliding slowly over the textured cap and down the brown enamel body of the ring lying on matte warm oatmeal (#E8DFD2) linen, a soft beam of light travels across the gold. Cut 2 (2.5 to 5 s): the ring stands upright on the same oatmeal linen, the camera makes a slow half orbit around it, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a woman's left hand with light warm skin and short natural nails resting on oatmeal linen; her right fingertips slide the ring down onto her left ring finger in one natural movement. Cut 4 (7.5 to 10 s): worn, the hand turns slightly so the gold cap catches the light, a gentle rack focus from the linen to the acorn, then hold. Clean straight cuts, no transition effects. Only this one ring, never redesigned, same cocoa-brown enamel body and crosshatched gold cap in every cut; the body is smooth brown enamel, not wood, not a stone, not a real acorn; the acorn stands upright on the band, never lying sideways; no other jewelry, five fingers, natural skin texture. Colour world warm oatmeal and its tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "2e03e066-207e-4c9a-a1ab-056d1f0d3f7e",
+ "credits": 70,
+ "qa": "pass: 4 cuts present (cap/enamel macro, upright half orbit on oatmeal linen, ring slid onto finger, worn hold); same cocoa enamel body and crosshatched cap in every cut; worn orientation matches listing photo 2 (cap toward knuckle); hands natural; no text",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/c2692493-1a21-410c-8087-3d23ec36dacf.mp4",
+ "md5": "39309e5488d96286cf09a08b486cdfd4",
+ "date": "2026-12-09"
+}

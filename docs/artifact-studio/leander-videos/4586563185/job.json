@@ -1,0 +1,92 @@
+{
+ "listing_id": "4586563185",
+ "title": "Ladybug Anklet, Red Enamel Charm, 10K 14K Solid Gold Chain",
+ "date": "2026-12-09",
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8693277339",
+   "media_id": "7ba6a4b5-d958-4bd1-896b-7cc248c577ea",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8693277889",
+   "media_id": "8e765d43-47e2-49ee-802c-4885c0da96dc",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8645454888",
+   "media_id": "0c3badb3-64ec-40ef-8316-8cd0c4d89228",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, a playful summer fashion campaign, natural and unhurried, for exactly this anklet from the reference images: a fine 1 mm solid yellow gold cable chain with a small spring ring clasp, and at its centre one single ladybird charm about 6 mm across hanging from a small round gold jump ring: a round domed ladybird filled with glossy bright red enamel, a thin gold line down the middle between the two wing cases, six small raised gold dots, a small gold head, all inside a thin polished gold rim. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the chain to the ladybird charm lying on matte sage green (#7FA36B) paper among soft rolling cut-paper hills in layered greens, a soft beam of light travels across the gold and the red enamel. Cut 2 (2.5 to 5 s): the whole anklet lies in a loose oval on pale sage paper in front of a tall curling green paper sheet, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a woman's ankle with light warm skin and red painted toenails, her foot in a red satin heeled mule against a sage green paper backdrop; her hand with red nails closes the small spring ring clasp just above the ankle bone and lets the ladybird fall to the front in one natural movement. Cut 4 (7.5 to 10 s): worn on her ankle, she lifts her heel and turns her foot slightly so the gold and the red ladybird catch the light, a gentle rack focus from a curling green paper ribbon to the charm, then hold. Clean straight cuts, no transition effects. Only this one anklet, never redesigned, one single red ladybird with gold dots in every cut (a ladybird with gold dots, not black dots, not a strawberry, not a heart); no other jewelry, five fingers and five toes, natural skin texture. Colour world sage green matte paper only, curls, ribbons and cut-out hills, its tints and shades, with the red mule as the only other colour; keep the enamel exactly bright red; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "8479523f-7a0d-40c9-aaa8-cced05cba195",
+ "credits": 70,
+ "qa": "pass: 4 cuts (macro on green paper hills, anklet on pale sage before green curl, hand fastening at ankle, worn in red heeled mule); same red ladybird with gold dots; ankle; hand natural; no text",
+ "public_media_id": "a90ab901-f9cb-452e-be21-d237fabbb8bc",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/a90ab901-f9cb-452e-be21-d237fabbb8bc.mp4",
+ "md5": "bf52bb08627cfca00aeb141557cd2c45",
+ "images_alt": [
+  {
+   "image_id": "8693277339",
+   "current_alt": "Ladybird Anklet, sales photo 01 of 10. [ss27-anklets/A38/01 6c7b9f476e42]",
+   "proposed_alt": "Solid gold anklet with a red enamel ladybug charm with gold dots, lying on pale sage paper beside a curling green paper sheet."
+  },
+  {
+   "image_id": "8693277447",
+   "current_alt": "Ladybird Anklet, sales photo 02 of 10. [ss27-anklets/A38/02 292f574f7aac]",
+   "proposed_alt": "Crossed legs in red satin heeled mules against a green wall, the gold ladybug anklet on one ankle."
+  },
+  {
+   "image_id": "8645454626",
+   "current_alt": "Ladybird Anklet, sales photo 03 of 10. [ss27-anklets/A38/03 ba09e613caa9]",
+   "proposed_alt": "Foot standing upright on a green pedestal, wearing the fine gold anklet with the red ladybug charm at the front."
+  },
+  {
+   "image_id": "8693277679",
+   "current_alt": "Ladybird Anklet, sales photo 04 of 10. [ss27-anklets/A38/04 696ef6867ec0]",
+   "proposed_alt": "Woman seated on a soft green chair with crossed legs, one foot in a red satin mule, the gold ladybug anklet on her ankle."
+  },
+  {
+   "image_id": "8645454888",
+   "current_alt": "Ladybird Anklet, sales photo 05 of 10. [ss27-anklets/A38/05 97f814a3d51d]",
+   "proposed_alt": "Hand adjusting the gold ladybug anklet just above the ankle bone, foot in a red satin heeled mule on sage green."
+  },
+  {
+   "image_id": "8693277889",
+   "current_alt": "Ladybird Anklet, sales photo 06 of 10. [ss27-anklets/A38/06 981867b666f7]",
+   "proposed_alt": "Close-up of the red enamel ladybug charm with raised gold dots and a gold rim, hanging from a gold jump ring among green paper hills."
+  },
+  {
+   "image_id": "8645455104",
+   "current_alt": "Ladybird Anklet, sales photo 07 of 10. [ss27-anklets/A38/07 9c1ceaaf6052]",
+   "proposed_alt": "Ladybug anklet hanging inside curls of green paper ribbon, with a sprig of rosemary below."
+  },
+  {
+   "image_id": "8693278127",
+   "current_alt": "Ladybird Anklet, sales photo 08 of 10. [ss27-anklets/A38/08 b9514608e73f]",
+   "proposed_alt": "Ladybug anklet on a white gift card beside an open linen gift box with a red ribbon on green."
+  },
+  {
+   "image_id": "8693278215",
+   "current_alt": "Ladybird Anklet, sales photo 09 of 10. [ss27-anklets/A38/09 df33528f58f3]",
+   "proposed_alt": "The ladybug anklet in yellow, white and rose gold side by side on pale green paper."
+  },
+  {
+   "image_id": "8645455392",
+   "current_alt": "Ladybird Anklet, sales photo 10 of 10. [ss27-anklets/A38/10 101f85104d05]",
+   "proposed_alt": "Legs in red satin slide sandals, one knee bent, the gold ladybug anklet on the ankle against a green backdrop."
+  },
+  {
+   "image_id": "8608520720",
+   "current_alt": "Ladybug Anklet, Red Enamel Ladybird Charm on a Solid Gold Chain, Lucky Anklet",
+   "proposed_alt": "Solid gold anklet with a red enamel ladybug charm lying on soft ivory linen."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "listing_id": "4590690655",
+ "title": "Polished Huggie Hoop Earrings, 10mm, 10K 14K 18K Solid Gold, Minimalist",
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8688060217",
+   "media_id": "be43e4c9-330b-4a29-a7d9-26eeb2380e54",
+   "role": "01 hero"
+  },
+  {
+   "etsy_image_id": "8688060777",
+   "media_id": "b6b08107-60ff-4b0a-b5e0-4dcce5afe80b",
+   "role": "06 macro"
+  },
+  {
+   "etsy_image_id": "8640245052",
+   "media_id": "41098ca1-e85d-406e-8fa9-3d9e774e4f59",
+   "role": "02 worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this pair of earrings from the reference images: two small 10 mm polished solid yellow gold huggie hoops, a smooth plain round tube 2 mm thick with a mirror finish, a hinged click closure with a fine seam, no stones, no texture, no dangle. Cut 1 (0 to 2.5 s): extreme macro gliding slowly around one hoop lying flat on matte warm taupe grey (#7A6C63) stone, a soft beam of light travels across the polished gold. Cut 2 (2.5 to 5 s): one hoop lies flat and the other stands upright beside it on the same stone, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on the left ear of a man with deep brown skin, short cropped hair and a taupe knit turtleneck; his fingers close the hoop through his earlobe with one small natural click, the hoop hugging the lobe. Cut 4 (7.5 to 10 s): his head turns slightly in profile so the hoop catches the light, a gentle rack focus from his collar to the earring, then hold. Clean straight cuts, no transition effects. Only this one pair of earrings, never redesigned, same small smooth polished hoop in every cut; no other jewelry, five fingers, natural skin texture. Colour world warm taupe grey (#7A6C63) and its tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "aae37918-9a0b-4eb6-9be5-5d4f3d557d4e",
+ "credits": 70,
+ "qa": "pass: 4 cuts present (macro hoop with hinge seam, one flat one standing, fingers closing hoop on earlobe, worn profile hold); same polished 10mm huggie in every cut; man's ear; fingers natural; no text",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/1d41de54-ef65-4bb8-96cb-698eadbe6c3b.mp4",
+ "md5": "a12e68077da881d2be1a67d02506b8ed"
+}

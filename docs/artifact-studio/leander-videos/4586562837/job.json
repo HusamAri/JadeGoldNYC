@@ -1,0 +1,92 @@
+{
+ "listing_id": "4586562837",
+ "title": "Scarab Anklet, Egyptian Charm, 10K 14K Solid Gold Chain",
+ "date": "2026-12-09",
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8693145911",
+   "media_id": "f7850e1b-e7bc-40fa-8806-b11dba8630db",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8645322974",
+   "media_id": "4f9c5b8d-3406-4318-9c42-bea554e3d5f7",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8693146275",
+   "media_id": "1388c930-cb28-4a95-b85c-eac13580d4f4",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, a playful summer fashion campaign, natural and unhurried, for exactly this anklet from the reference images: a fine 1 mm solid yellow gold cable chain with a small spring ring clasp, and at its centre one single scarab beetle charm about 8 mm long hanging from a small round gold jump ring: a sculpted, highly polished solid gold beetle with a smooth domed back split down the middle into two wing cases, a small head and six short gold legs at its sides, no enamel and no stones, all gold. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the chain to the gold scarab lying on matte deep cobalt blue (#2F4FA8) paper beside a smooth curling paper edge, a soft beam of light travels across the polished domed back. Cut 2 (2.5 to 5 s): the whole anklet lies in a loose oval on lighter cornflower blue paper in front of a tall curling cobalt paper sheet, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a woman's ankle with deep brown skin, her foot in a nude patent slide sandal against a cobalt blue paper backdrop; her hand closes the small spring ring clasp just above the ankle bone and lets the scarab fall to the front in one natural movement. Cut 4 (7.5 to 10 s): worn on her ankle, she lifts her heel and turns her foot slightly so the gold scarab catches the light, a gentle rack focus from a curling blue paper ribbon to the charm, then hold. Clean straight cuts, no transition effects. Only this one anklet, never redesigned, one single all-gold scarab in every cut (a scarab beetle, not a ladybird, not a turtle, no coloured enamel); no other jewelry, five fingers and five toes, natural skin texture. Colour world cobalt blue matte paper only, curls, ribbons and cut-out shapes, its tints and shades, with the nude sandal as the only other colour; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "87fa4d1a-a049-4f54-bd40-89fab324770a",
+ "credits": 70,
+ "qa": "pass: 4 cuts (macro on cobalt paper, anklet on pale blue before cobalt curl, hand adjusting at ankle, worn with nude slide); same all-gold scarab; ankle; hand natural; no text",
+ "public_media_id": "2ad62f2c-cb9e-40bd-9ea0-3cf5004674c6",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/2ad62f2c-cb9e-40bd-9ea0-3cf5004674c6.mp4",
+ "md5": "8542c5d6935e3734f6bb6e4c524e2c65",
+ "images_alt": [
+  {
+   "image_id": "8693145911",
+   "current_alt": "Scarab Anklet, sales photo 01 of 10. [ss27-anklets/A40/01 fe60a1b343be]",
+   "proposed_alt": "Solid gold anklet with a polished gold scarab beetle charm lying on blue paper beside a curling cobalt paper sheet."
+  },
+  {
+   "image_id": "8645322622",
+   "current_alt": "Scarab Anklet, sales photo 02 of 10. [ss27-anklets/A40/02 b573b784fe33]",
+   "proposed_alt": "Crossed legs in nude patent heeled sandals against a cobalt blue wall, the gold scarab anklet on one ankle."
+  },
+  {
+   "image_id": "8645322710",
+   "current_alt": "Scarab Anklet, sales photo 03 of 10. [ss27-anklets/A40/03 eda2ab170a34]",
+   "proposed_alt": "Foot standing upright on a cobalt blue pedestal, wearing the fine gold anklet with the gold scarab charm at the front."
+  },
+  {
+   "image_id": "8693146197",
+   "current_alt": "Scarab Anklet, sales photo 04 of 10. [ss27-anklets/A40/04 85a37a2dffc7]",
+   "proposed_alt": "Woman seated on a cobalt blue chair with crossed ankles in nude slide sandals, the gold scarab anklet on her ankle."
+  },
+  {
+   "image_id": "8693146275",
+   "current_alt": "Scarab Anklet, sales photo 05 of 10. [ss27-anklets/A40/05 5ea073f54d7b]",
+   "proposed_alt": "Hand adjusting the gold scarab anklet just above the ankle bone, foot in a nude patent slide sandal on cobalt blue."
+  },
+  {
+   "image_id": "8645322974",
+   "current_alt": "Scarab Anklet, sales photo 06 of 10. [ss27-anklets/A40/06 67f475364c0f]",
+   "proposed_alt": "Close-up of the sculpted solid gold scarab beetle charm with polished domed wings, hanging from the fine cable chain."
+  },
+  {
+   "image_id": "8693146495",
+   "current_alt": "Scarab Anklet, sales photo 07 of 10. [ss27-anklets/A40/07 f1fc4f3f8749]",
+   "proposed_alt": "Scarab anklet hanging inside a loop of curled blue paper, with a sprig of rosemary below."
+  },
+  {
+   "image_id": "8645323174",
+   "current_alt": "Scarab Anklet, sales photo 08 of 10. [ss27-anklets/A40/08 fc4e371de26e]",
+   "proposed_alt": "Scarab anklet on a white gift card beside an open linen gift box on cobalt blue."
+  },
+  {
+   "image_id": "8693146697",
+   "current_alt": "Scarab Anklet, sales photo 09 of 10. [ss27-anklets/A40/09 7ca2b40ff831]",
+   "proposed_alt": "The scarab anklet in yellow, white and rose gold side by side on pale blue paper."
+  },
+  {
+   "image_id": "8693146839",
+   "current_alt": "Scarab Anklet, sales photo 10 of 10. [ss27-anklets/A40/10 842a992ac38f]",
+   "proposed_alt": "Legs crossed while standing in a nude slide sandal, the gold scarab anklet on the ankle against a cobalt blue backdrop."
+  },
+  {
+   "image_id": "8656350057",
+   "current_alt": "Scarab Anklet, Solid Gold Scarab Beetle Charm, Egyptian Good Luck Anklet",
+   "proposed_alt": "Solid gold anklet with a polished gold scarab beetle charm lying on soft ivory linen."
+  }
+ ]
+}

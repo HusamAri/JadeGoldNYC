@@ -1,0 +1,33 @@
+{
+ "listing_id": "4590689501",
+ "title": "Elongated Cable Chain Bracelet, 3mm Links, 10K 14K Solid Gold",
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8688052015",
+   "media_id": "bd733a42-a160-4652-a13d-d1323307fd6b",
+   "role": "01 hero"
+  },
+  {
+   "etsy_image_id": "8688052487",
+   "media_id": "08180372-e932-48a2-ac43-070a45c36eff",
+   "role": "06 macro"
+  },
+  {
+   "etsy_image_id": "8688052135",
+   "media_id": "b89e18aa-3b0a-40c0-8e4d-ade2cb41b125",
+   "role": "02 worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this bracelet from the reference images: a 3 mm solid yellow gold elongated cable chain of smooth round-wire oval links, each link about twice as long as it is wide and turned at right angles to its neighbour, with open air inside every link, closed by a small gold lobster clasp; plain open oval links, not a curb chain, not a mariner chain, no crossbars. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the chain lying on matte deep burgundy wine (#6A2A34) stone, a soft beam of light travels across the gold links. Cut 2 (2.5 to 5 s): the bracelet lies closed in a loose oval on the same surface, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's left wrist with light skin and a burgundy wool knit sleeve pushed back; his right fingers close the small lobster clasp on the inside of his left wrist and let the chain settle in one natural movement. Cut 4 (7.5 to 10 s): his left hand rests on the same fabric, the wrist turns slightly so the gold catches the light, a gentle rack focus from the fabric to the bracelet, then hold. Clean straight cuts, no transition effects. Only this one bracelet, never redesigned, same long open oval links in every cut; no other jewelry, five fingers, natural skin texture. Colour world deep burgundy wine (#6A2A34) and its tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "fb477116-6d10-4dc4-8f42-c6f1370161e3",
+ "credits": 70,
+ "qa": "pass: 4 cuts present (macro links, closed oval with clasp, right hand fastening on left wrist, worn wrist hold); same elongated cable chain in every cut; man's wrist; hands natural, five fingers; no text",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/eee88052-894d-4af4-b8de-0142237e49a0.mp4",
+ "md5": "d14b02d8d6f8ec0dc9c7d0314c14692f"
+}

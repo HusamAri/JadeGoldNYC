@@ -1,0 +1,35 @@
+{
+ "listing_id": "4585874097",
+ "title": "Domino Pendant Necklace, Black Cream Enamel Tile, 10K 14K Solid Gold",
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "count": 1,
+ "references": [
+  {
+   "role": "hero",
+   "etsy_image_id": "8650977807",
+   "media_id": "24ba66af-5ed8-489b-b956-45de2dd96e9a"
+  },
+  {
+   "role": "macro",
+   "etsy_image_id": "8650978075",
+   "media_id": "9749d5f6-6edd-4f04-bbbe-7297387b18df"
+  },
+  {
+   "role": "worn",
+   "etsy_image_id": "8603138392",
+   "media_id": "fef33f97-9edc-42a7-84bd-cdbe62f31629"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this pendant from the reference images: a small vertical domino tile pendant, 7 x 14 mm, framed by a polished yellow gold rim and split across the middle by a thin polished gold line; the upper half is flat glossy ink-black enamel with three small domed gold dots in a diagonal line from upper left to lower right, the lower half is flat warm cream enamel with five domed gold dots placed like the five on a die, four corners and one centre; a small oval gold bail on top, on a fine 1.2 mm yellow gold cable chain. Cut 1 (0 to 2.5 s): extreme macro gliding slowly down the tile lying on matte warm ivory (#EDE6DA) linen, a soft beam of light travels across the gold rim and the domed dots. Cut 2 (2.5 to 5 s): the pendant lies on the same ivory linen with its chain in a loose curve, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): seen from the front, a woman with fair skin and bare collarbones by a soft window; her hands bring the chain around her neck and close it behind, and the domino drops into place just below her collarbone. Cut 4 (7.5 to 10 s): worn, she turns slightly so the gold rim catches the light, a gentle rack focus from her skin to the tile, then hold. Clean straight cuts, no transition effects. Only this one pendant, never redesigned, black half always on top and cream half below with three and five raised gold dots in every cut; the dots are raised gold, not holes; not a dice cube, not a playing card; no other jewelry, five fingers, natural skin texture. Colour world warm ivory and its tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "861e915d-7670-44e9-b74b-9697d6545d79",
+ "credits": 70,
+ "qa": "pass: 4 cuts present (macro, linen half orbit, clasping at neck, worn hold); same tile in every cut, black half on top with 3 raised dots, cream half below with 5; worn at collarbone; hands natural; no text",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/da3d9423-56e5-4187-ae29-2af4cd3faefc.mp4",
+ "md5": "66e8fcb8d96169b2a4010da768975860",
+ "date": "2026-12-09"
+}

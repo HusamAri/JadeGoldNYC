@@ -1,0 +1,33 @@
+{
+ "listing_id": "4590701168",
+ "title": "Rope Chain Bracelet, 2mm Twisted Link, 10K 14K Solid Gold",
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8640229696",
+   "media_id": "c7333261-9282-43bb-88fc-3b58e60743ab",
+   "role": "01 hero"
+  },
+  {
+   "etsy_image_id": "8688045503",
+   "media_id": "ff869780-c28a-4c7b-b7ec-f8916a6ebbde",
+   "role": "06 macro"
+  },
+  {
+   "etsy_image_id": "8688045121",
+   "media_id": "f8f39ee2-6b60-4358-bfe1-80a01f40ddb9",
+   "role": "02 worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this bracelet from the reference images: a slim 2 mm solid yellow gold rope chain, small links twisted into one continuous diagonal spiral so it reads as a single twisted gold cord, every twist at the same angle, closed by a small gold lobster clasp; not a braided wheat chain, not a cable chain. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the chain lying on matte warm terracotta rust (#94503A) stone, a soft beam of light travels across the gold links. Cut 2 (2.5 to 5 s): the bracelet lies closed in a loose oval on the same surface, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's left wrist with light olive skin and a rust linen sleeve rolled back; his right fingers close the small lobster clasp on the inside of his left wrist and let the chain settle in one natural movement. Cut 4 (7.5 to 10 s): his left hand rests on the same fabric, the wrist turns slightly so the gold catches the light, a gentle rack focus from the fabric to the bracelet, then hold. Clean straight cuts, no transition effects. Only this one bracelet, never redesigned, same even diagonal rope twist in every cut; no other jewelry, five fingers, natural skin texture. Colour world warm terracotta rust (#94503A) and its tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "edf7ba3a-cdd8-4822-890a-c386b0ec7a7c",
+ "credits": 70,
+ "qa": "pass: 4 cuts present (macro rope twist, closed oval with lobster clasp, right hand fastening on left wrist, hand resting on terracotta stone); same 2mm rope chain in every cut; man's wrist; hands natural; no text",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/f5744184-1cd0-4860-80b0-fb563e9aa399.mp4",
+ "md5": "5296d8c4d5feecbf53e314fba0ec5e68"
+}

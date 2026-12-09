@@ -1,0 +1,35 @@
+{
+ "listing_id": "4590702246",
+ "title": "Brushed Square Stud Earrings, 4mm, 10K 14K 18K Solid Gold, Minimalist",
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "count": 1,
+ "references": [
+  {
+   "role": "hero",
+   "etsy_image_id": "8688053601",
+   "media_id": "eb1f1d0c-f147-42c1-adc9-0faa81e21a6a"
+  },
+  {
+   "role": "macro",
+   "etsy_image_id": "8640239062",
+   "media_id": "8200bfb7-40cc-4613-8c36-ba547a69c895"
+  },
+  {
+   "role": "worn",
+   "etsy_image_id": "8688053733",
+   "media_id": "fff5d9dc-c655-4a41-b894-d2e3c30e5fd9"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this pair of earrings from the reference images: two flat 4 mm square stud earrings in solid yellow gold, each a thin flat square plate with a brushed satin face of fine straight brush lines and crisp, very slightly softened corners, on a straight gold post with a small gold butterfly back. Cut 1 (0 to 2.5 s): extreme macro gliding slowly across the brushed face of one stud lying on matte warm grey concrete (#7F7C78), a soft beam of light travels across the satin gold and the fine brush lines. Cut 2 (2.5 to 5 s): the pair stands on its posts on the same grey concrete, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's left ear in profile, short dark hair, light stubble, a grey ribbed wool roll-neck sweater; his fingertips push the stud post through his earlobe and fasten the butterfly back behind it in one natural movement. Cut 4 (7.5 to 10 s): worn, he turns his head slightly so the satin square catches the light, a gentle rack focus from the wool to the stud, then hold. Clean straight cuts, no transition effects. Only this one pair, never redesigned, same small flat brushed square sitting flush on the earlobe in every cut; a flat square, not a cube, not a diamond shape, not round; brushed satin, not mirror polish; no stone; no other jewelry, five fingers, natural skin texture. Colour world warm grey concrete, grey wool and grey leather, their tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "3e01f15e-c603-42a9-8a06-0ef2078b406d",
+ "credits": 70,
+ "qa": "pass with notes: 4 cuts present (brushed macro, pair on grey concrete, fingertips at lobe, worn hold); same brushed flat square; man's ear; hands natural; no text. Notes: cut 1 macro makes the plate read thicker than the listing photos; in cut 3 the fingers hide the stud",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/566bd960-d0df-4031-b9f1-ed3540c55925.mp4",
+ "md5": "d4c527415d108bd8d823a33e9ffc5c58",
+ "date": "2026-12-09"
+}

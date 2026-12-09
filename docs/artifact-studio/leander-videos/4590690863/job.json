@@ -1,0 +1,35 @@
+{
+ "listing_id": "4590690863",
+ "title": "Ribbed Huggie Hoop Earrings, 12mm, 10K 14K 18K Solid Gold",
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "count": 1,
+ "references": [
+  {
+   "role": "hero",
+   "etsy_image_id": "8688062209",
+   "media_id": "a79d2dcd-aa2b-4dc5-b5cd-4117d849fea5"
+  },
+  {
+   "role": "macro",
+   "etsy_image_id": "8688062719",
+   "media_id": "928416a8-0d7e-4117-a960-8353805bc98b"
+  },
+  {
+   "role": "worn",
+   "etsy_image_id": "8640247026",
+   "media_id": "1ae13fd0-186d-4a99-892d-b826a8e2bc0f"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this pair of earrings from the reference images: two 12 mm solid yellow gold huggie hoops, each a band 2.5 mm wide whose outer face is cut with fine straight parallel ridges running across the band's width all the way round, like the milled edge of a coin, with a smooth inner side and a hinged click closure. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the ridges of one hoop lying on matte deep navy slate (#2C3546) stone, a soft beam of light travels across the gold so each ridge flashes in turn. Cut 2 (2.5 to 5 s): the pair stands upright side by side on the same navy slate, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's left ear in profile, short dark hair, light stubble, a navy wool roll-neck sweater; his fingertips open the hinge, pass the hoop through the lower earlobe and click it shut in one natural movement. Cut 4 (7.5 to 10 s): worn, he turns his head slightly so the ridged gold catches the light, a gentle rack focus from the wool to the hoop, then hold. Clean straight cuts, no transition effects. Only this one pair, never redesigned, same small ridged hoop hugging the earlobe in every cut; the ridges run across the band, not around it; not a twisted rope, not a smooth hoop, not a large hoop; no other jewelry, no stud, five fingers, natural skin texture. Colour world deep navy slate, navy wool and dark leather, their tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "935a7787-ba72-420a-8daf-f31ef79158c2",
+ "credits": 70,
+ "qa": "pass: 4 cuts present (ridge macro, pair upright on navy slate, fingertips fit hoop to lobe, worn hold); ridges across the band in every cut; man's ear; hands natural; no text",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/5443c05c-cf02-44b7-9400-441edf483b47.mp4",
+ "md5": "b21b0a8f01febb78a552ece208978c6e",
+ "date": "2026-12-09"
+}

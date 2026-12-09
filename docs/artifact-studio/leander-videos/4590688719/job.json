@@ -1,0 +1,33 @@
+{
+ "listing_id": "4590688719",
+ "title": "Wheat Chain Bracelet, 2mm, 10K 14K Solid Gold, Minimalist",
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8640231390",
+   "media_id": "e8860642-ec5e-4701-a5b9-47db6a1c3d58",
+   "role": "01 hero"
+  },
+  {
+   "etsy_image_id": "8688047297",
+   "media_id": "1bd8fc7b-debe-4355-8c41-e6882a735a9a",
+   "role": "06 macro"
+  },
+  {
+   "etsy_image_id": "8688046939",
+   "media_id": "70f1350c-0a6a-4eed-ae89-0bf6175f174b",
+   "role": "02 worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this bracelet from the reference images: a slim 2 mm solid yellow gold wheat chain, small links woven in a tight four-sided braid like an ear of wheat so the chain reads as one firm rounded cord with a fine herringbone pattern, closed by a small gold lobster clasp; not a rope chain twist, not a flat herringbone, not a cable chain. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the chain lying on matte muted olive green (#5F6B4E) felt and stone, a soft beam of light travels across the gold links. Cut 2 (2.5 to 5 s): the bracelet lies closed in a loose oval on the same surface, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's left wrist with deep brown skin and a sage green linen sleeve rolled back; his right fingers close the small lobster clasp on the inside of his left wrist and let the chain settle in one natural movement. Cut 4 (7.5 to 10 s): his left hand rests on the same fabric, the wrist turns slightly so the gold catches the light, a gentle rack focus from the fabric to the bracelet, then hold. Clean straight cuts, no transition effects. Only this one bracelet, never redesigned, same tight braided wheat pattern in every cut; no other jewelry, five fingers, natural skin texture. Colour world muted olive green (#5F6B4E) and its tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "81999f1a-5499-4319-b0ed-f981bd93bf9c",
+ "credits": 70,
+ "qa": "pass: 4 cuts present (macro braid, closed oval, right hand fastening clasp on left wrist, worn wrist hold); same 2mm wheat chain in every cut; man's wrist; hands natural; no text. Minor: in cut 2 the clasp is not visible, bracelet reads as a closed ring",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/bd75d307-9f38-48ce-ab2b-c607de6250d5.mp4",
+ "md5": "1d9fb476375fb3e4fb22377a464e2a69"
+}
