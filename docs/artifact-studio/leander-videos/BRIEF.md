@@ -35,3 +35,16 @@ No retries, no variants. If a generation fails or the result is bad, STOP for th
 - Write docs/artifact-studio/leander-videos/<listing_id>/job.json: listing id, title, references
   (etsy image ids + media ids), prompt, job id, credits, qa, public_url, md5.
 - Do NOT attach the video to Etsy and do NOT commit; the main session does both.
+
+## Round 2 (2026-12-09): replace OLD videos on the 14 highest-viewed Leander listings
+Owner approved another 980 credits to replace videos older than today (today's 14 untouched).
+Same recipe as above, plus:
+- First download the CURRENT Etsy video (url given per listing) to
+  docs/artifact-studio/leander-videos/<listing_id>/old.mp4 (archive before replacing; Etsy deletes it).
+  Watch it (contact sheet) and note in job.json what it shows, so the new one does NOT repeat it:
+  new scenes, new camera moves, same piece.
+- Silver listings (title says silver / sterling): metal is sterling silver, not gold; Leander silver
+  grounds are dark and cool (black slate, black marble, olive waxed canvas, indigo denim). Write
+  "sterling silver" in the prompt, never gold.
+- Wedding bands / signets: worn cut on a man's or woman's finger as the listing photos show.
+- Do NOT touch Etsy; the main session swaps the video.
