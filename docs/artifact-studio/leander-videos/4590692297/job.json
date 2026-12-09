@@ -1,0 +1,39 @@
+{
+ "listing_id": "4590692297",
+ "title": "Brushed Wedding Band, 5mm Polished Groove, 10K 14K 18K Solid Gold",
+ "round": 2,
+ "old_video": {
+  "file": "old.mp4",
+  "shows": "5 s slideshow of the listing photos on forest green: hand flat on dark green wood (03), band standing beside a gold sprig (07), band in an open green box (08), three metal colours (09), hand on chest of a green suit (10). New video avoids the box, sprig, three-colour line-up and hand-on-chest: ring sliding onto the finger, half orbit, macro of the groove."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8688074547",
+   "media_id": "768e5bce-a390-46cc-81f8-80d9f1e5561e",
+   "role": "07 hero"
+  },
+  {
+   "etsy_image_id": "8688074421",
+   "media_id": "da35cd50-4737-480b-a23d-4a85af901195",
+   "role": "06 detail"
+  },
+  {
+   "etsy_image_id": "8688074013",
+   "media_id": "833fdd14-4953-4b54-a4a3-803026bb93fc",
+   "role": "02 worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this ring from the reference images: a 5 mm wide solid yellow gold flat wedding band with a brushed satin outer surface and one fine bright polished groove running all the way around the middle, polished inside; exactly one groove, not two grooves, not a domed band, no stones. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the brushed outer surface and the bright groove of the band lying on matte deep forest green suede, a soft beam of light travels across the gold. Cut 2 (2.5 to 5 s): the band stands upright on its edge on the same surface, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's left hand with dark brown skin and a deep green shirt cuff; his right fingers slide the band over the knuckle onto his left ring finger, the fourth finger, in one natural movement. Cut 4 (7.5 to 10 s): his left hand rests flat on the green suede, fingers relaxed, the hand turns slightly so the brushed gold and the bright groove catch the light, a gentle rack focus from the suede to the ring, then hold. Clean straight cuts, no transition effects. Only this one band, never redesigned, same brushed face with one bright centre groove in every cut; no other jewelry, five fingers, natural skin texture. Colour world deep forest green (#1F3B2E) and its tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "408b0c8e-9b7b-4676-969d-3e01dec80a5f",
+ "credits": 70,
+ "qa": "PASS: 4 cuts: macro of the brushed band with one bright centre groove on green felt, band standing on edge with turning shadow, man's dark-skinned hands sliding it onto the left ring finger, hand resting flat on green with the ring on the ring finger. One groove in every cut, five fingers, no text, no other jewelry.",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/6ca16c74-5071-4afd-bbf7-0036c3d21c21.mp4",
+ "md5": "62f84cd6d4841ffe614f2c6ea6e4768e",
+ "raw_result": "https://d8j0ntlcm91z4.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/hf_20261209_174132_408b0c8e-9b7b-4676-969d-3e01dec80a5f.mp4"
+}

@@ -1,0 +1,39 @@
+{
+ "listing_id": "4579034421",
+ "title": "14K Gold Evil Eye Bracelet, Blue Stone, Dainty Cable Chain",
+ "round": 2,
+ "old_video": {
+  "file": "old.mp4",
+  "shows": "5 s slideshow of the listing photos on cream: bracelet laid in an oval on beige (05), eye macro (10), worn on a woman's wrist against a white knit sleeve (02/07), wavy bracelet on white knit fabric (01). New video avoids cream fabric and the static worn pose: warm travertine stone, clasp-closing and wrist-turn moves."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8600473153",
+   "media_id": "59cbebda-813a-43c6-b4da-0a3db0842fb1",
+   "role": "05 hero"
+  },
+  {
+   "etsy_image_id": "8552605736",
+   "media_id": "f372114c-a9a5-481d-80b5-d7bcecded73d",
+   "role": "10 macro"
+  },
+  {
+   "etsy_image_id": "8552605828",
+   "media_id": "27bd9891-b101-45f4-9bfe-9a632749d3ab",
+   "role": "02 worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this bracelet from the reference images: a fine 14K yellow gold cable chain with one small open almond-shaped eye at its centre, the two tips of the eye joined to the chain, and one small round dark navy blue stone set in a low gold bezel in the middle of the eye; the eye is an open gold outline with empty space around the stone, not a solid enamel disc, not a flat coin charm, and there is only one eye; closed by a small round gold spring ring clasp. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the chain to the eye, lying on matte warm ivory travertine stone with tiny natural pores, a soft beam of light travels across the gold and wakes the blue stone. Cut 2 (2.5 to 5 s): the bracelet lies in a soft open curve on the same travertine, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a woman's left wrist with light skin and an ivory knit sleeve; her right fingers close the small round spring ring clasp under her wrist and the chain settles with the eye on top in one natural movement. Cut 4 (7.5 to 10 s): her left hand rests on the travertine, the wrist turns slightly so the gold eye catches the light, a gentle rack focus from the stone surface to the eye, then hold. Clean straight cuts, no transition effects. Only this one bracelet, never redesigned, same open gold eye with one dark blue stone in every cut; no other jewelry, five fingers, natural skin texture. Colour world warm ivory travertine (#E8DCC8) and its tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "06717ec8-d1e4-4c85-a60b-8195564c0a68",
+ "credits": 70,
+ "qa": "PASS: 4 cuts (2.67/5.25/7.71 s): macro of the open gold eye with one navy stone on porous travertine, bracelet in a curve with the spring ring clasp, woman's fingers closing the clasp at the wrist over an ivory knit sleeve, wrist resting with the eye on top. Same open eye and cable chain in every cut, five fingers, no text, no other jewelry.",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/de0c1510-ca01-47c4-8d01-2a9a47b11de5.mp4",
+ "md5": "6acfe3231ecefa8d54a53ce397c48bfe",
+ "raw_result": "https://d8j0ntlcm91z4.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/hf_20261209_174127_06717ec8-d1e4-4c85-a60b-8195564c0a68.mp4"
+}

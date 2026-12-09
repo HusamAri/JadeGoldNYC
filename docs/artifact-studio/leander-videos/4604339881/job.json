@@ -1,0 +1,49 @@
+{
+ "listing_id": "4604339881",
+ "title": "Mens Figaro Bracelet, 925 Sterling Silver Links, 3.4 to 10.3mm, 7 to 9 Inches",
+ "round": 2,
+ "old_video": {
+  "file": "old.mp4",
+  "shows": "5 s slideshow of the listing photos: open bracelet on dark brown cloth (01), worn on a man's wrist at a wooden desk (02), link macro (03), clasp with 925 tag on dark wood (04), bracelet beside a coffee cup and leather wallet (05). New video avoids the warm brown wood/coffee desk: black slate, new camera moves."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8752340780",
+   "media_id": "649f2602-bf29-4774-9c91-64ee6ab18500",
+   "role": "01 hero"
+  },
+  {
+   "etsy_image_id": "8752340958",
+   "media_id": "bdf50aba-83a1-40eb-9b9b-5362b02f2c39",
+   "role": "03 macro"
+  },
+  {
+   "etsy_image_id": "8800161169",
+   "media_id": "317b108d-b8ff-4658-be0f-df9da7f0ad65",
+   "role": "02 worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this bracelet from the reference images: a men's 925 sterling silver figaro chain bracelet of flat faceted links in a repeating pattern of three short oval links followed by one long oval link, closed by a sterling silver lobster clasp beside a small oval tag plate; always three short links between the long links, not a curb chain, not a plain cable chain. The metal is bright cool sterling silver, never gold. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the flat links lying on matte black slate, a soft beam of light travels across the silver facets. Cut 2 (2.5 to 5 s): the bracelet lies open in a loose C shape on the same slate, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's left wrist with light skin and a charcoal wool sleeve; his right fingers close the lobster clasp on the inside of his left wrist and the chain settles in one natural movement. Cut 4 (7.5 to 10 s): his left hand rests on the black slate, the wrist turns slightly so the silver catches the light, a gentle rack focus from the stone to the bracelet, then hold. Clean straight cuts, no transition effects. Only this one bracelet, never redesigned, same flat three-short-one-long links in every cut; no other jewelry, no watch, five fingers, natural skin texture. Colour world black slate (#1E2124) and its cool grey tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "f9fa5a1b-4aed-4f95-9805-4012573ccedf",
+ "credits": 70,
+ "qa": "FAIL: cuts 1 and 2 (0 to 4.96 s: macro and half orbit on black slate) show a flat faceted CURB chain of identical links, not the figaro 3+1 pattern; cuts 3 and 4 (4.96 to 10.04 s, clasp closing on a man's wrist, wrist turn) show the correct figaro. Sterling silver, no text, hands natural. Stopped per brief, not uploaded, no retry; result kept as rejected.mp4. Salvage option for the main session: trim to cuts 3-4 (4.96 to 10.04 s = 5.08 s, just over Etsy's 5 s minimum).",
+ "public_url": null,
+ "md5": null,
+ "raw_result": "https://d8j0ntlcm91z4.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/hf_20261209_174122_f9fa5a1b-4aed-4f95-9805-4012573ccedf.mp4",
+ "salvage": {
+  "date": "2026-12-09",
+  "action": "trimmed to cuts 3-4 (from 4.98 s); cuts 1-2 showed a curb chain, not Figaro",
+  "duration_s": 5.04,
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/dbce7ae7-8519-4ac5-8a16-cb2f564cb021.mp4",
+  "md5": "03820934f617bb52203bee997ea938b0",
+  "extra_credits": 0,
+  "etsy_video_id": "859357713",
+  "replaced_video_id": "850470809"
+ }
+}

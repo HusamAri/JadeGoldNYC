@@ -1,0 +1,39 @@
+{
+ "listing_id": "4590704340",
+ "title": "Pinky Signet Ring, Solid Gold Square Face in 10k, 14k or 18k",
+ "round": 2,
+ "old_video": {
+  "file": "old.mp4",
+  "shows": "5 s slideshow of the listing photos on burgundy: face macro on a burgundy block (06), ring on a block beside a burgundy cloth (07), ring in an open box (08), three metal colours (09), hand on chest of a burgundy suit (10). New video avoids box, line-up and hand-on-chest: ring sliding onto the little finger, half orbit, macro across the face."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8640253978",
+   "media_id": "a6f14d18-a27a-4931-b29d-fecf8c27215f",
+   "role": "01 hero"
+  },
+  {
+   "etsy_image_id": "8640254472",
+   "media_id": "f4c0fc06-ab8f-4d86-9787-a2aecef74a45",
+   "role": "06 macro"
+  },
+  {
+   "etsy_image_id": "8640254084",
+   "media_id": "ecc5169a-1ebc-4fd0-869c-b36f9cec8c62",
+   "role": "02 worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this ring from the reference images: a solid yellow gold signet ring with a flat, smooth, highly polished 9 x 9 mm square face with softly rounded corners and a shank that tapers from the face to a thin band at the back; the face is blank, no engraving, no stone, not a round or oval face. Cut 1 (0 to 2.5 s): extreme macro gliding slowly across the mirror-polished square face of the ring lying on matte deep burgundy wool, a soft beam of light travels across the gold. Cut 2 (2.5 to 5 s): the ring stands upright, face toward the camera, on the same surface, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's left hand with dark brown skin and a burgundy jacket cuff; his right fingers slide the signet onto his little finger, the smallest and outermost finger at the edge of the hand next to the ring finger, in one natural movement; his ring, middle and index fingers and thumb stay completely bare. The worn reference shows the ring on another finger; in this video it is only ever on the little finger. Cut 4 (7.5 to 10 s): his left hand rests on the burgundy wool with the little finger nearest the camera, the hand turns slightly so the square face catches the light, a gentle rack focus from the wool to the ring, then hold. Clean straight cuts, no transition effects. Only this one ring, never redesigned, same blank square face in every cut; no other jewelry, five fingers, natural skin texture. Colour world deep burgundy (#5A1F25) and its tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "bba913b5-dc68-4f6f-8f43-9fb756d5bdb8",
+ "credits": 70,
+ "qa": "PASS: 4 cuts: macro across the blank polished square face on burgundy wool, ring standing with face up and turning shadow, man's dark-skinned fingers sliding the signet onto the little finger (outermost finger, farthest from the thumb), hand resting on burgundy with the ring on the little finger, other fingers bare. Blank square face in every cut, no text. Minor: in cut 4 the little finger reads slightly thick.",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/85ef4a04-835a-4146-8f21-bbd2d3129bf6.mp4",
+ "md5": "0a1d39480005aa5c9cb651705d04c81c",
+ "raw_result": "https://d8j0ntlcm91z4.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/hf_20261209_174143_bba913b5-dc68-4f6f-8f43-9fb756d5bdb8.mp4"
+}
