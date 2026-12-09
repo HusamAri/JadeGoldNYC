@@ -2237,6 +2237,15 @@ repodaki hedefidir.
   Kural: yeni bir yazma aracında kuralı delmeden önce aracın sınırını sahibe göster; 60 KB'lık yükü elle iki kez göndermemek için önce
   `dry_run: true` ile şemayı sına.
 
+- **Seri video işinde kusurlu kareyi yeniden üretmeden önce KESİMİ kırp; ve Alura'da alt metin değişikliği görseli yeniden yükler (2026-12-09, Leander 14 video):**
+  14 videonun biri (Mariner) son kesimde başka bir zincir gösterdi. Yeni üretim 70 kredi ve aynı riski taşırdı; ilk üç kesim
+  doğruydu, video 7,3 sn'ye kırpıldı (Etsy 5 sn altını almaz, o yüzden 5 sn'lik iki kesim yetmezdi) ve sıfır krediyle eklendi.
+  Kural: dört kesimli videoda kusur tek kesimdeyse önce kalan kesimlerin süresini Etsy sınırına karşı ölç, yeterliyse kırp.
+  İkinci bulgu: Alura `image_changes.alt_text` görseli Etsy'de silip yeniden yükler; 33 görselin id'si değişti (sıra korundu,
+  geri okumayla doğrulandı). Panelin `listing_images` satırları eski id'yi taşır; alt metin değiştirmeden önce buna göre planla.
+  Üçüncü: video ekleme (`video_changes.add`) satıcı onayı istemeden geçti; işçi yeniden başlayınca aynı `request_id` ile
+  tekrar gönderim çift video üretmedi (`list_my_changes` listing başına tek değişiklik gösterdi).
+
 ## Ürün/UX dersleri
 
 - **Aksiyon sinyali ana sayfada flaglenir (2026-07):** Kullanıcının aksiyon alması
