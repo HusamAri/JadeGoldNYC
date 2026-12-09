@@ -1,0 +1,40 @@
+{
+ "listing_id": "4604339049",
+ "title": "Franco Chain Necklace, Rhodium Plated 925 Sterling Silver, 2.2 to 5.2mm, 18 to 26in",
+ "round": 2,
+ "old_video": {
+  "source_url": "https://v.etsystatic.com/e/videos/e37d/712c93f2-4cc9-4bac-90d6-b548c0d69e51/vid_v1.mp4",
+  "saved_as": "old.mp4",
+  "shows": "5 s slideshow of stills: chain looped on black slate by a window, man in grey sweater wearing it, diagonal macro of chevron links on grey felt, lobster clasp with 925 tag over coils, shorter loop on charcoal felt beside a black lighter.",
+  "duration_s": 5
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8752333536",
+   "media_id": "ca7905c0-be1e-4a92-93a0-becb590bff11",
+   "role": "01 hero"
+  },
+  {
+   "etsy_image_id": "8752333770",
+   "media_id": "8dbc0f8b-6f3d-467e-be16-7da6198e071b",
+   "role": "03 macro"
+  },
+  {
+   "etsy_image_id": "8752417640",
+   "media_id": "69478e02-3cc5-4f47-9b13-bd4a30c5afcf",
+   "role": "08 worn black shirt"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this necklace from the reference images: a solid rhodium plated 925 sterling silver franco chain, bright cool white metal, tightly interlocking V-shaped links in a square profile so every side shows a chevron herringbone pattern, about 4 mm thick, closed by a silver lobster clasp with a small oval tag plate; not gold, not a rope chain, not a wheat chain, not a curb chain, not a box chain. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the chain lying straight across polished black marble with soft grey veins, a soft beam of light travels across the silver chevrons. Cut 2 (2.5 to 5 s): the chain hangs in a deep U over the sharp edge of a black slate block, the clasp end resting on top, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): a man in an open-collar black button-down shirt, framed from mouth to chest, raises both hands behind his neck and closes the lobster clasp, then lets the chain drop onto his collarbone in one natural movement. Cut 4 (7.5 to 10 s): worn, he turns his shoulders slightly so the silver chain catches the light at the open collar, gentle rack focus from the shirt to the chain, then hold. Clean straight cuts, no transition effects. Only this one necklace, never redesigned, same square franco link with chevron V pattern in every cut; no other jewelry, five fingers, natural skin texture. Colour world black marble and charcoal slate (#2B2E31) and its tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "d7ef0e72-0189-4acf-ac47-34fadbb166ee",
+ "credits": 70,
+ "qa": "pass: 4 cuts (macro along chevron links on black marble, chain hanging over black slate block with clasp and tag on top, man in open black shirt fastening clasp behind neck, worn hold at collar); same silver franco chain in every cut, sterling silver colour throughout; hands natural; no text",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/37601982-eadd-4fb2-890a-c7220b90f3e4.mp4",
+ "md5": "ae0c40d5273f0964aa5d643cd5dcdbc9"
+}

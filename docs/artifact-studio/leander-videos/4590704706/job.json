@@ -1,0 +1,40 @@
+{
+ "listing_id": "4590704706",
+ "title": "14k Gold Band Mens Hammered Wedding 4mm, 10K 14K 18K Solid Made to Order",
+ "round": 2,
+ "old_video": {
+  "source_url": "https://v.etsystatic.com/e/videos/9156/3d567e56-27ae-4383-af2a-28ec120418ee/vid_v1.mp4",
+  "saved_as": "old.mp4",
+  "shows": "5 s slideshow of stills: macro of the band on a brown block, band beside a coil of twine on concrete, band in an open brown gift box, three metal colours on concrete, man's hand on chest of a camel coat wearing the ring.",
+  "duration_s": 5
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8640257048",
+   "media_id": "10226b2a-5ce5-4056-8fc3-de884b8e6003",
+   "role": "01 hero"
+  },
+  {
+   "etsy_image_id": "8688073057",
+   "media_id": "81cf994f-7bd7-4b25-a145-b83af9540df3",
+   "role": "07 macro"
+  },
+  {
+   "etsy_image_id": "8688072797",
+   "media_id": "5458bc6e-2801-43fb-8fa1-75c3e1ca1870",
+   "role": "06 worn on table"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this ring from the reference images: a solid yellow gold wedding band, flat comfort profile, the outer face covered in hand-hammered faceted dents like small polished planes, framed by a narrow smooth polished rim along each edge, smooth polished inside; not a pebbled sand texture, not a smooth plain band, not a diamond-cut pattern, no stones. Cut 1 (0 to 2.5 s): extreme macro gliding slowly around the outside of the ring lying on matte warm cocoa brown suede, a soft beam of light travels across the hammered facets so each one flashes in turn. Cut 2 (2.5 to 5 s): the ring stands upright on its edge on a rough warm brown clay tile, the camera makes a slow half orbit around it, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's left hand with a rolled-up rust brown linen sleeve; his right thumb and index finger slide the ring over the knuckle onto his left ring finger in one natural movement. Cut 4 (7.5 to 10 s): his left hand rests flat on a dark walnut table edge, the fingers spread slightly so the hammered band catches the light, gentle rack focus from the wood to the ring, then hold. Clean straight cuts, no transition effects. Only this one ring, never redesigned, same hand-hammered faceted centre between two smooth polished rims in every cut; no other jewelry, five fingers, natural skin texture. Colour world warm cocoa brown (#5A4032) and its tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "9cdf86f5-aa80-468e-9e0a-eaa3a06ecd4e",
+ "credits": 70,
+ "qa": "pass: 4 cuts (macro around hammered facets on cocoa suede, ring standing on brown clay tile with half orbit, right fingers sliding ring onto left hand, left hand resting on walnut table edge); same hammered band with polished rims in every cut; man's hand, natural; no text. Minor: cut 1 gold reads paler (greenish-champagne) than the rich yellow in cuts 3-4",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/85421a5a-a912-4c26-b59e-30ff7f040ddd.mp4",
+ "md5": "09e07397d441b64507b1495ed4bb1fa3"
+}

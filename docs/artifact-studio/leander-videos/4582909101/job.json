@@ -1,0 +1,40 @@
+{
+ "listing_id": "4582909101",
+ "title": "10K 14K 18K Solid Gold Reeded Cuff Bracelet, Hidden Engraving",
+ "round": 2,
+ "old_video": {
+  "source_url": "https://v.etsystatic.com/e/videos/a0d2/eb5269a6-a9ad-499d-9c22-bf44c9e76d41/vid_v1.mp4",
+  "saved_as": "old.mp4",
+  "shows": "5 s slideshow of stills: cuff standing on a pale stone plinth (hero), vertical macro of the reeding, woman's wrist wearing it on grey knit, three metal colours on the plinth, cuff in an ivory gift box with ribbon.",
+  "duration_s": 5
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8580549696",
+   "media_id": "a6a14244-f194-4cf8-8f11-2e7140bb9364",
+   "role": "01 hero"
+  },
+  {
+   "etsy_image_id": "8628390879",
+   "media_id": "314253f6-6a13-4b33-8f65-76ac94dcc861",
+   "role": "07 detail inside"
+  },
+  {
+   "etsy_image_id": "8628392219",
+   "media_id": "bcae461c-85c2-4f6a-aec5-d5e75b54a6fc",
+   "role": "14 putting on"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this cuff bracelet from the reference images: a solid yellow gold open cuff about 8 mm wide and 1.5 mm thick, its outer face covered by about a dozen fine parallel grooves running around the cuff like reeding, rounded open ends with a gap at the back, the inside smooth and plain polished gold; no hinge, no clasp, no stones, not a ribbed rope pattern, not a plain smooth band. Cut 1 (0 to 2.5 s): extreme macro gliding slowly across the reeded outer face of the cuff lying on matte warm ivory linen, a soft beam of light travels across the fine gold grooves. Cut 2 (2.5 to 5 s): the cuff lies on its side on ivory linen with the open gap toward the camera, the camera makes a slow half orbit so the smooth plain inside comes into view, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a woman's left wrist with light skin and an ivory knit sleeve; her right fingers slip the open cuff on sideways through the gap at the narrow side of the wrist and settle it. Cut 4 (7.5 to 10 s): her left forearm rests on a pale limestone ledge beside a linen cloth, the wrist turns slightly so the reeded gold catches the light, gentle rack focus from the stone to the cuff, then hold. Clean straight cuts, no transition effects. Only this one cuff bracelet, never redesigned, same fine parallel reeded lines on the outer face in every cut; no other jewelry, five fingers, natural skin texture. Colour world warm ivory linen and pale limestone (#E6DED2) and its tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "8fa2de93-518e-40e3-9468-24a2842fcd01",
+ "credits": 70,
+ "qa": "pass with flaw: 4 cuts (macro across reeded face on ivory linen, cuff standing on linen with half orbit, woman's hands settling the cuff on her left wrist, forearm resting on limestone block); same reeded cuff in every cut; hands natural; no added text, logo or watermark. Flaw: cut 2 shows engraved letters inside the cuff (reads '...VER', copied from the EVER engraving reference photo) although the prompt asked for a plain interior; it matches the listing's own hidden-engraving photo, but it is lettering on screen",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/10151e3c-d017-4c8f-9787-5fa5a9e39406.mp4",
+ "md5": "f47db59f550ad728a132d3b2671c895b"
+}

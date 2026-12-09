@@ -1,0 +1,40 @@
+{
+ "listing_id": "4590688355",
+ "title": "Solid Gold Cuff Bracelet, 2.5mm Open Bangle in 10k, 14k or 18k",
+ "round": 2,
+ "old_video": {
+  "source_url": "https://v.etsystatic.com/e/videos/f44c/ed084f5f-5669-4c97-8822-81ccaf101cce/vid_v1.mp4",
+  "saved_as": "old.mp4",
+  "shows": "5 s slideshow of listing stills: cuff lying on taupe paper (hero), man seated with cuff on wrist over navy blanket, macro of cuff on black block edge, cuff in open gift box, three metal colours on pale blue.",
+  "duration_s": 5
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8688043627",
+   "media_id": "3a2daaad-5a7e-4ddf-87aa-86b7bca325a2",
+   "role": "03 hero"
+  },
+  {
+   "etsy_image_id": "8688044139",
+   "media_id": "8ce63819-02ea-4828-946b-52bc7bba4b2d",
+   "role": "07 macro"
+  },
+  {
+   "etsy_image_id": "8640228586",
+   "media_id": "cbd7fe91-7c22-4d3c-af03-86f3d1f7f164",
+   "role": "01 worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this cuff bracelet from the reference images: a slim open cuff in polished yellow gold, a flat band 2.5 mm wide and 1.3 mm thick with sharp flat edges, open at the back with two flat squared ends and no clasp, no hinge, no stones; not a round wire bangle, not a closed bangle, not a chain. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the flat polished top of the band, the cuff lying on matte deep ink navy (#1E2633) felt, a soft beam of light travels across the gold and slides off the squared end. Cut 2 (2.5 to 5 s): the cuff stands upright on its curved back on a rough dark navy slate slab, open gap facing the camera, the camera makes a slow half orbit around it, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's left wrist in a dark navy knit sleeve; his right hand holds the open cuff and slides it on sideways through the gap at the narrow side of the wrist, then gently squeezes it to sit. Cut 4 (7.5 to 10 s): his left hand rests on the edge of a dark navy wooden table, the wrist turns slightly so the flat gold band catches the light, gentle rack focus from the table to the cuff, then hold. Clean straight cuts, no transition effects. Only this one cuff bracelet, never redesigned, same slim flat polished band with two flat squared ends in every cut; no other jewelry, five fingers, natural skin texture. Colour world deep ink navy (#1E2633) and its tints and shades only; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "6ca96592-05c2-4671-acb8-6e4cde8b3ad2",
+ "credits": 70,
+ "qa": "pass: 4 cuts (macro along band on navy felt, cuff standing on navy slate with half orbit, man's right hand settling cuff on left wrist, left hand on navy table edge); same slim flat open cuff in every cut; man's wrist, hands natural; no text. Minor: cut 1 macro reads wider and slightly paler than the 2.5 mm band; cut 3 shows the cuff already on and being squeezed, not slid on through the gap",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/58e951ac-5e7b-4283-b60b-86fcc9b8f6ef.mp4",
+ "md5": "01a31f7322709c8254f012cfa19fbb9f"
+}
