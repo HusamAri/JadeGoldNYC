@@ -17,6 +17,7 @@ import { Label } from "@/components/ui/label";
 
 const KINDS = [
   { key: "gold", label: "Altın" },
+  { key: "silver", label: "Gümüş" },
   { key: "labor", label: "İşçilik" },
   { key: "gem", label: "Taş / Gem" },
   { key: "packaging", label: "Paketleme" },
@@ -27,10 +28,11 @@ type Kind = (typeof KINDS)[number]["key"];
 function initialFor(it: SaleItemPnlRow, k: Kind): string {
   const map: Record<Kind, [number, boolean]> = {
     gold: [it.gold_cents, it.has_gold],
+    silver: [it.silver_cents ?? 0, it.has_silver ?? false],
     labor: [it.labor_cents, it.has_labor],
     gem: [it.gem_cents, it.has_gem],
     packaging: [it.packaging_cents, it.has_packaging],
-    other: [0, false],
+    other: [it.other_item_cents ?? 0, (it.other_item_cents ?? 0) !== 0],
   };
   const [cents, present] = map[k];
   return present && cents !== 0 ? centsToDecimal(cents).toFixed(2) : "";
@@ -55,6 +57,7 @@ export function SaleItemCostForm({
   const [pending, startTransition] = useTransition();
   const [vals, setVals] = useState<Record<Kind, string>>({
     gold: initialFor(item, "gold"),
+    silver: initialFor(item, "silver"),
     labor: initialFor(item, "labor"),
     gem: initialFor(item, "gem"),
     packaging: initialFor(item, "packaging"),

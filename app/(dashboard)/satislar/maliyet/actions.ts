@@ -190,7 +190,7 @@ export async function upsertSaleItemCosts(
   if (!item) return { error: "Satış kalemi bulunamadı." };
   const costDate = item.order_date.slice(0, 10);
   const note = parsed.data.note || null;
-  const kinds: ItemCostKind[] = ["gold", "labor", "gem", "packaging", "other"];
+  const kinds: ItemCostKind[] = ["gold", "silver", "labor", "gem", "packaging", "other"];
   for (const kind of kinds) {
     const raw = parsed.data[kind];
     // undefined = bu alana dokunulmadı; "" veya "0" = sil.

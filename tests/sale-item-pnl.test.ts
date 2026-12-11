@@ -184,3 +184,49 @@ describe("variationLabel", () => {
     );
   });
 });
+
+describe("0205: gümüş ve aylık reklam payı", () => {
+  it("gümüş parçada altın yokluğu künyeyi eksik saymaz", () => {
+    assert.equal(
+      isCostIncomplete(row({ has_gold: false, has_silver: true, has_labor: true })),
+      false,
+    );
+    assert.equal(
+      isCostIncomplete(row({ has_gold: false, has_silver: false, has_labor: true })),
+      true,
+    );
+    assert.equal(
+      isCostIncomplete(row({ has_gold: false, has_silver: true, has_labor: false })),
+      true,
+    );
+  });
+
+  it("toplamlar reklam payını ve reklam sonrası kârı taşır", () => {
+    const t = summarizePnl([
+      row({
+        net_revenue_cents: 90000,
+        net_profit_cents: 49000,
+        ads_alloc_cents: 12206,
+        net_profit_after_ads_cents: 36794,
+      }),
+      row({
+        net_revenue_cents: 9625,
+        net_profit_cents: 5250,
+        silver_cents: 3000,
+        ads_alloc_cents: 1305,
+        net_profit_after_ads_cents: 3945,
+      }),
+    ]);
+    assert.equal(t.silver_cents, 3000);
+    assert.equal(t.ads_cents, 13511);
+    assert.equal(t.net_profit_cents, 54250);
+    assert.equal(t.net_profit_after_ads_cents, 40739);
+    assert.equal(t.net_profit_cents - t.ads_cents, t.net_profit_after_ads_cents);
+  });
+
+  it("0205 öncesi görünümde (kolon yok) reklam sonrası kâr reklam öncesine düşer", () => {
+    const t = summarizePnl([row({ net_profit_cents: 5000 })]);
+    assert.equal(t.ads_cents, 0);
+    assert.equal(t.net_profit_after_ads_cents, 5000);
+  });
+});

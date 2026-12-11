@@ -18,6 +18,7 @@ import { formatDate } from "@/lib/format";
 import {
   isCostIncomplete,
   marginRatio,
+  netAfterAds,
   variationLabel,
   type SaleItemPnlRow,
 } from "@/lib/pnl";
@@ -26,16 +27,18 @@ import type { SaleStatus } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { Badge } from "@/components/ui/badge";
 
-type EditableKind = "gold" | "labor" | "gem" | "packaging";
+type EditableKind = "gold" | "silver" | "labor" | "gem" | "packaging" | "other";
 const EDITABLE: { kind: EditableKind; label: string }[] = [
   { kind: "gold", label: "Altın" },
+  { kind: "silver", label: "Gümüş" },
   { kind: "labor", label: "İşçilik" },
   { kind: "gem", label: "Taş" },
   { kind: "packaging", label: "Paket" },
+  { kind: "other", label: "Diğer" },
 ];
 
 /** Özet görünümde gizlenen kolon sayısı — "Kolonlar (N gizli)" etiketi. */
-const HIDDEN_IN_SUMMARY = 10;
+const HIDDEN_IN_SUMMARY = 11;
 const DETAIL_KEY = "amuletta.salecost.detail";
 
 function toInput(cents: number, present: boolean): string {
@@ -62,17 +65,21 @@ function CostCells({
   const [pending, startTransition] = useTransition();
   const initial: Record<EditableKind, string> = {
     gold: toInput(row.gold_cents, row.has_gold),
+    silver: toInput(row.silver_cents ?? 0, row.has_silver ?? false),
     labor: toInput(row.labor_cents, row.has_labor),
     gem: toInput(row.gem_cents, row.has_gem),
     packaging: toInput(row.packaging_cents, row.has_packaging),
+    other: toInput(row.other_item_cents ?? 0, (row.other_item_cents ?? 0) !== 0),
   };
   const [vals, setVals] = useState(initial);
   const [saved, setSaved] = useState<EditableKind | null>(null);
   const manual: Record<EditableKind, boolean> = {
     gold: row.gold_manual,
+    silver: row.silver_manual ?? false,
     labor: row.labor_manual,
     gem: row.gem_manual,
     packaging: row.packaging_manual,
+    other: row.other_manual ?? false,
   };
 
   function commit(kind: EditableKind) {
@@ -209,9 +216,9 @@ function DetailItem({
 /**
  * Excel "satış & maliyet takip" ızgarası — her satır bir satılan kalem.
  *
- * Odaklanması kolay tablo (Amuletta 2.0): varsayılan 9 kolon (tarih, ürün,
- * adet, net gelir, altın, işçilik, taş, net kâr, marj); kalan 10 dağıtım
- * kolonu "Kolonlar (10 gizli)" ile açılır ya da satır başındaki okla tek
+ * Odaklanması kolay tablo: varsayılan 11 kolon (tarih, ürün, adet, net gelir,
+ * altın, gümüş, işçilik, taş, reklam payı, reklam sonrası net kâr, marj);
+ * kalan 11 dağıtım kolonu "Kolonlar (11 gizli)" ile açılır ya da satır başındaki okla tek
  * satır için genişletilir. Tablo düz inset kuyuda durur, ilk iki sütun
  * yapışık, sayılar sağda, tek ince ayraç. Seçim localStorage'da hatırlanır
  * (yalnız rahatlık; okunamazsa özet görünüm).
@@ -259,9 +266,9 @@ export function SaleCostGrid({
     });
   }
   const kinds: EditableKind[] = detail
-    ? ["gold", "labor", "gem", "packaging"]
-    : ["gold", "labor", "gem"];
-  const colCount = detail ? 19 : 9;
+    ? ["gold", "silver", "labor", "gem", "packaging", "other"]
+    : ["gold", "silver", "labor", "gem"];
+  const colCount = detail ? 22 : 11;
 
   return (
     <div className="space-y-3">
@@ -288,7 +295,7 @@ export function SaleCostGrid({
           <table
             className={cn(
               "w-full border-separate border-spacing-0 text-sm",
-              detail ? "min-w-[1480px]" : "min-w-[920px]",
+              detail ? "min-w-[1760px]" : "min-w-[1100px]",
             )}
           >
             <thead>
@@ -317,23 +324,29 @@ export function SaleCostGrid({
                   </>
                 )}
                 <th className={cn(TH, "text-neon-ink")}>Altın</th>
+                <th className={cn(TH, "text-neon-ink")}>Gümüş</th>
                 <th className={cn(TH, "text-neon-ink")}>İşçilik</th>
                 <th className={cn(TH, "text-neon-ink")}>Taş</th>
                 {detail && (
                   <>
                     <th className={cn(TH, "text-neon-ink")}>Paket</th>
+                    <th className={cn(TH, "text-neon-ink")}>Diğer</th>
                     <th className={TH}>COGS</th>
                     <th className={TH}>Toplam maliyet</th>
                   </>
                 )}
-                <th className={TH}>Net kâr</th>
+                <th className={TH} title="Ayın reklam harcamasından bu kaleme düşen pay (brüt gelir oranıyla)">
+                  Reklam
+                </th>
+                <th className={TH} title="Reklam payı düşüldükten sonra">Net kâr</th>
                 <th className={TH}>Marj</th>
               </tr>
             </thead>
             <tbody>
               {rows.map((r) => {
                 const incomplete = isCostIncomplete(r);
-                const margin = marginRatio(r.net_profit_cents, r.net_revenue_cents);
+                const net = netAfterAds(r);
+                const margin = marginRatio(net, r.net_revenue_cents);
                 const variation = variationLabel(r.variations);
                 const status = SALE_STATUS_LABELS[r.status as SaleStatus] ?? r.status;
                 const expanded = !detail && open.has(r.sale_item_id);
@@ -420,7 +433,7 @@ export function SaleCostGrid({
                             </div>
                           </div>
                           {incomplete && (
-                            <span title="Altın veya işçilik girilmemiş — net kâr eksik.">
+                            <span title="Metal (altın ya da gümüş) veya işçilik girilmemiş: net kâr eksik.">
                               <AlertTriangle className="mt-0.5 size-3.5 shrink-0 text-neon-ink" />
                             </span>
                           )}
@@ -477,16 +490,17 @@ export function SaleCostGrid({
                         </>
                       )}
                       <td className="px-2 py-2 text-right">
+                        <Num cents={r.ads_alloc_cents ?? 0} currency={r.currency} neg muted />
+                      </td>
+                      <td className="px-2 py-2 text-right">
                         <span
                           className={cn(
                             "font-mono text-xs font-semibold tabular-nums",
-                            r.net_profit_cents < 0
-                              ? "text-[var(--negative)]"
-                              : "text-[var(--positive)]",
+                            net < 0 ? "text-[var(--negative)]" : "text-[var(--positive)]",
                           )}
                         >
-                          {r.net_profit_cents < 0 ? "−" : ""}
-                          {formatMoney(Math.abs(r.net_profit_cents), r.currency)}
+                          {net < 0 ? "−" : ""}
+                          {formatMoney(Math.abs(net), r.currency)}
                         </span>
                       </td>
                       <td className="text-muted-foreground px-2 py-2 text-right font-mono text-xs tabular-nums">
@@ -537,6 +551,8 @@ function RowGroup({
               <DetailItem label="Etiket" cents={row.shipping_label_cents} currency={row.currency} neg />
               <DetailItem label="İade etiketi" cents={row.return_label_cents} currency={row.currency} neg />
               <DetailItem label="Paket" cents={row.packaging_cents} currency={row.currency} neg />
+              <DetailItem label="Diğer" cents={row.other_cost_cents} currency={row.currency} neg />
+              <DetailItem label="Reklam öncesi kâr" cents={row.net_profit_cents} currency={row.currency} />
               <DetailItem label="COGS" cents={row.cogs_cents} currency={row.currency} />
               <DetailItem label="Toplam maliyet" cents={row.total_cost_cents} currency={row.currency} neg />
             </div>

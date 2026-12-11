@@ -149,6 +149,7 @@ export interface SaleShipment {
  */
 export type CostKind =
   | "gold"
+  | "silver"
   | "labor"
   | "gem"
   | "packaging"
@@ -583,4 +584,43 @@ export interface ReportListItem {
   created_at: string;
   taskTotal: number;
   taskDone: number;
+}
+
+// ── Sipariş takibi (0205) ──────────────────────────────────────────────────
+
+export type ProducerRole = "maker" | "shipper" | "both";
+
+/** Üretici: yalnız isimdir, panele giriş yapmaz. */
+export interface Producer {
+  id: string;
+  org_id: string;
+  name: string;
+  role: ProducerRole;
+  phone: string | null;
+  note: string | null;
+  active: boolean;
+  sort_order: number;
+}
+
+export type StageKind = "todo" | "doing" | "done" | "cancelled";
+
+export interface ProductionStage {
+  id: string;
+  org_id: string;
+  key: string;
+  label: string;
+  kind: StageKind;
+  sort_order: number;
+  color: string | null;
+}
+
+export interface ProductGroup {
+  id: string;
+  org_id: string;
+  name: string;
+  color: string | null;
+  include_keywords: string[];
+  exclude_keywords: string[];
+  is_fallback: boolean;
+  sort_order: number;
 }

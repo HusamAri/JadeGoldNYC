@@ -5,12 +5,15 @@ import type { CostKind } from "@/lib/types";
  *
  * Kurallar (docs/satis-maliyet-takip.md):
  *  - Gelir = ürün + alıcı kargosu − indirim; VERGİ GELİR DEĞİL (Etsy toplar/öder).
- *  - İade = kontra gelir. COGS = altın + işçilik + taş + paketleme − geri kazanım.
+ *  - İade = kontra gelir. COGS = altın + gümüş + işçilik + taş + paketleme − geri kazanım.
+ *  - Aylık reklam (Etsy Ads + elle girilen) o ayın satışlarına brüt gelir payıyla
+ *    bölünür (0205): `ads_alloc_cents`. `net_profit_cents` reklam ÖNCESİdir;
+ *    reklam sonrası `net_profit_after_ads_cents`.
  *  - Etsy ücretleri + kargo/iade etiketleri = satış gideri (COGS değil).
  *  - Marj = net kâr / net gelir; net gelir 0 ise tanımsız (null) — "%0" değil.
  */
 
-export const ITEM_COST_KINDS = ["gold", "labor", "gem", "packaging", "other"] as const;
+export const ITEM_COST_KINDS = ["gold", "silver", "labor", "gem", "packaging", "other"] as const;
 export type ItemCostKind = (typeof ITEM_COST_KINDS)[number];
 
 export const COST_KIND_META: Record<
@@ -18,6 +21,7 @@ export const COST_KIND_META: Record<
   { label: string; short: string; categoryKey: string; cogs: boolean }
 > = {
   gold: { label: "Altın", short: "Altın", categoryKey: "malzeme", cogs: true },
+  silver: { label: "Gümüş", short: "Gümüş", categoryKey: "malzeme", cogs: true },
   labor: { label: "İşçilik", short: "İşçilik", categoryKey: "iscilik", cogs: true },
   gem: { label: "Taş / Gem", short: "Taş", categoryKey: "tas", cogs: true },
   packaging: { label: "Paketleme", short: "Paket", categoryKey: "paketleme", cogs: true },
@@ -83,6 +87,24 @@ export interface SaleItemPnlRow {
   gem_manual: boolean;
   packaging_manual: boolean;
   refund_unknown: boolean;
+  // 0205 kolonları. Migration uygulanmadan önce görünümde yokturlar; bu yüzden
+  // isteğe bağlıdır ve okuyan her yer `?? 0` / `?? false` ile düşer.
+  silver_cents?: number;
+  has_silver?: boolean;
+  silver_manual?: boolean;
+  /** Kalem seviyesinde "diğer" (elle girilebilir); other_cost_cents'in parçası. */
+  other_item_cents?: number;
+  other_manual?: boolean;
+  /** Ayın reklam havuzundan bu kaleme düşen pay (brüt gelir oranıyla). */
+  ads_alloc_cents?: number;
+  net_profit_after_ads_cents?: number;
+}
+
+/** Reklam sonrası net kâr; 0205 öncesi görünümde reklam öncesine düşer. */
+export function netAfterAds(
+  r: Pick<SaleItemPnlRow, "net_profit_cents" | "net_profit_after_ads_cents">,
+): number {
+  return r.net_profit_after_ads_cents ?? r.net_profit_cents;
 }
 
 /** Marj oranı (0..1); net gelir ≤ 0 ise null (sıfıra bölme / anlamsız). */
@@ -91,12 +113,17 @@ export function marginRatio(netProfitCents: number, netRevenueCents: number): nu
   return netProfitCents / netRevenueCents;
 }
 
-/** Kalem için "maliyet künyesi eksik" mi — altın VEYA işçilik hiç yoksa. */
+/**
+ * Kalem için "maliyet künyesi eksik" mi: metal (altın YA DA gümüş) hiç yoksa
+ * ya da işçilik hiç yoksa. Gümüş parçada "altın eksik" denmez.
+ */
 export function isCostIncomplete(
-  r: Pick<SaleItemPnlRow, "has_gold" | "has_labor" | "status">,
+  r: Pick<SaleItemPnlRow, "has_gold" | "has_labor" | "status"> & {
+    has_silver?: boolean;
+  },
 ): boolean {
   if (r.status === "cancelled") return false;
-  return !r.has_gold || !r.has_labor;
+  return (!r.has_gold && !r.has_silver) || !r.has_labor;
 }
 
 export interface PnlTotals {
@@ -111,16 +138,23 @@ export interface PnlTotals {
   return_label_cents: number;
   other_cost_cents: number;
   gold_cents: number;
+  silver_cents: number;
   labor_cents: number;
   gem_cents: number;
   packaging_cents: number;
   recovered_cents: number;
   cogs_cents: number;
   total_cost_cents: number;
+  /** Reklam ÖNCESİ net kâr (katkı). */
   net_profit_cents: number;
+  /** Satışlara paylaştırılan aylık reklam. */
+  ads_cents: number;
+  net_profit_after_ads_cents: number;
   /** net kâr / net gelir; net gelir ≤ 0 ise null. */
   margin: number | null;
-  /** Altın veya işçilik girilmemiş kalem sayısı (iptal hariç). */
+  /** Reklam sonrası marj. */
+  margin_after_ads: number | null;
+  /** Metal (altın ya da gümüş) veya işçilik girilmemiş kalem sayısı (iptal hariç). */
   incomplete_items: number;
   /** Durumu iade olup Etsy iade tutarı henüz okunmamış kalem sayısı. */
   refund_unknown_items: number;
@@ -149,7 +183,13 @@ type TotalsInput = Pick<
   | "has_gold"
   | "has_labor"
   | "refund_unknown"
->;
+> &
+  Partial<
+    Pick<
+      SaleItemPnlRow,
+      "silver_cents" | "has_silver" | "ads_alloc_cents" | "net_profit_after_ads_cents"
+    >
+  >;
 
 /** Satır kümesinin toplamları — TEK para birimi varsayar (çağıran filtreler). */
 export function summarizePnl(rows: TotalsInput[]): PnlTotals {
@@ -165,6 +205,7 @@ export function summarizePnl(rows: TotalsInput[]): PnlTotals {
     return_label_cents: 0,
     other_cost_cents: 0,
     gold_cents: 0,
+    silver_cents: 0,
     labor_cents: 0,
     gem_cents: 0,
     packaging_cents: 0,
@@ -172,7 +213,10 @@ export function summarizePnl(rows: TotalsInput[]): PnlTotals {
     cogs_cents: 0,
     total_cost_cents: 0,
     net_profit_cents: 0,
+    ads_cents: 0,
+    net_profit_after_ads_cents: 0,
     margin: null,
+    margin_after_ads: null,
     incomplete_items: 0,
     refund_unknown_items: 0,
   };
@@ -189,6 +233,7 @@ export function summarizePnl(rows: TotalsInput[]): PnlTotals {
     t.return_label_cents += r.return_label_cents;
     t.other_cost_cents += r.other_cost_cents;
     t.gold_cents += r.gold_cents;
+    t.silver_cents += r.silver_cents ?? 0;
     t.labor_cents += r.labor_cents;
     t.gem_cents += r.gem_cents;
     t.packaging_cents += r.packaging_cents;
@@ -196,11 +241,14 @@ export function summarizePnl(rows: TotalsInput[]): PnlTotals {
     t.cogs_cents += r.cogs_cents;
     t.total_cost_cents += r.total_cost_cents;
     t.net_profit_cents += r.net_profit_cents;
+    t.ads_cents += r.ads_alloc_cents ?? 0;
+    t.net_profit_after_ads_cents += netAfterAds(r);
     if (isCostIncomplete(r)) t.incomplete_items += 1;
     if (r.refund_unknown) t.refund_unknown_items += 1;
   }
   t.orders = orders.size;
   t.margin = marginRatio(t.net_profit_cents, t.net_revenue_cents);
+  t.margin_after_ads = marginRatio(t.net_profit_after_ads_cents, t.net_revenue_cents);
   return t;
 }
 

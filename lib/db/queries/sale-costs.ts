@@ -84,6 +84,10 @@ export async function listSaleItemPnl(orgId: string, opts: PnlListOptions = {}) 
 const TOTAL_COLS =
   "sale_id, quantity, status, currency, gross_revenue_cents, refund_alloc_cents, net_revenue_cents, etsy_fees_alloc_cents, shipping_label_cents, return_label_cents, other_cost_cents, gold_cents, labor_cents, gem_cents, packaging_cents, recovered_cents, cogs_cents, total_cost_cents, net_profit_cents, has_gold, has_labor, refund_unknown";
 
+/** 0205 ile gelen kolonlar (gümüş, reklam payı). */
+const TOTAL_COLS_0205 =
+  "silver_cents, has_silver, ads_alloc_cents, net_profit_after_ads_cents";
+
 export interface PnlTotalsByCurrency {
   currency: string;
   totals: PnlTotals;
@@ -96,15 +100,25 @@ export async function getSaleItemPnlTotals(
 ): Promise<PnlTotalsByCurrency[]> {
   const supabase = await createClient();
   type Row = Parameters<typeof summarizePnl>[0][number] & { currency: string };
-  const rows = await fetchAllPages<Row>((from, to) =>
-    applyFilters(supabase.from("sale_item_pnl").select(TOTAL_COLS), orgId, opts)
-      .order("order_date", { ascending: false })
-      .order("sale_item_id", { ascending: true })
-      .range(from, to) as unknown as PromiseLike<{
-      data: Row[] | null;
-      error: { message: string } | null;
-    }>,
-  );
+  const read = (cols: string) =>
+    fetchAllPages<Row>((from, to) =>
+      applyFilters(supabase.from("sale_item_pnl").select(cols), orgId, opts)
+        .order("order_date", { ascending: false })
+        .order("sale_item_id", { ascending: true })
+        .range(from, to) as unknown as PromiseLike<{
+        data: Row[] | null;
+        error: { message: string } | null;
+      }>,
+    );
+  let rows: Row[];
+  try {
+    rows = await read(`${TOTAL_COLS}, ${TOTAL_COLS_0205}`);
+  } catch (e) {
+    // 0205 uygulanmadan önce yeni kolonlar yoktur: eski kolonlarla oku ve
+    // SEBEBİ logla (reklam ve gümüş toplamları o zaman 0 görünür).
+    console.error("[sale-costs] 0205 kolonları okunamadı, eski kolonlara düşüldü:", e);
+    rows = await read(TOTAL_COLS);
+  }
   const byCur = new Map<string, Row[]>();
   for (const r of rows) {
     const c = r.currency ?? "USD";

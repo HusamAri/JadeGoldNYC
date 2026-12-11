@@ -65,13 +65,14 @@ export async function GET(request: Request) {
     "Tarih", "Sipariş", "Durum", "Ürün", "SKU", "Varyasyon", "Adet", "Para",
     "Satış", "İndirim", "Kargo geliri", "İade", "Net gelir",
     "Etsy ücreti", "Kargo etiketi", "İade etiketi",
-    "Altın", "İşçilik", "Taş", "Paketleme", "Geri kazanım", "COGS",
-    "Toplam maliyet", "Net kâr", "Marj", "Künye eksik", "İade tutarı bilinmiyor",
+    "Altın", "Gümüş", "İşçilik", "Taş", "Paketleme", "Diğer", "Geri kazanım", "COGS",
+    "Toplam maliyet", "Reklam öncesi kâr", "Reklam payı", "Net kâr", "Marj", "Künye eksik", "İade tutarı bilinmiyor",
     "Altın kaynak", "İşçilik kaynak",
   ];
   const lines = [header.join(",")];
   for (const r of rows) {
-    const margin = marginRatio(r.net_profit_cents, r.net_revenue_cents);
+    const net = r.net_profit_after_ads_cents ?? r.net_profit_cents;
+    const margin = marginRatio(net, r.net_revenue_cents);
     lines.push(
       [
         cell(formatDate(r.order_date)),
@@ -91,13 +92,17 @@ export async function GET(request: Request) {
         cell(money(r.shipping_label_cents)),
         cell(money(r.return_label_cents)),
         cell(r.has_gold ? money(r.gold_cents) : ""),
+        cell(r.has_silver ? money(r.silver_cents ?? 0) : ""),
         cell(r.has_labor ? money(r.labor_cents) : ""),
         cell(r.has_gem ? money(r.gem_cents) : ""),
         cell(r.has_packaging ? money(r.packaging_cents) : ""),
+        cell(money(r.other_cost_cents)),
         cell(money(r.recovered_cents)),
         cell(money(r.cogs_cents)),
         cell(money(r.total_cost_cents)),
         cell(money(r.net_profit_cents)),
+        cell(money(r.ads_alloc_cents ?? 0)),
+        cell(money(net)),
         cell(margin == null ? "" : (margin * 100).toFixed(1)),
         cell(isCostIncomplete(r) ? "evet" : ""),
         cell(r.refund_unknown ? "evet" : ""),
