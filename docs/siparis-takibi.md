@@ -61,6 +61,14 @@ _2026-12-11 · migration `0205_order_tracking_groups_ads.sql` · plan: sahip ona
 - `/satislar/maliyet` "eksik" süzgeci hâlâ `has_gold = false or has_labor = false` okuyor; 0205
   uygulanınca `and(has_gold.eq.false,has_silver.eq.false),has_labor.eq.false` olmalı (liste ve
   export). Önce yapılırsa eski görünümde sorgu hata verir.
-- Sahibin 2026-12-11'de yapıştırdığı Supabase MCP komutu başka bir proje ref'i taşıyor
-  (`utbygklmtfhbywcimmkc`); panelin veritabanı `sewbrqflcrlgczilrusw`. Hangisinin hedef olduğu
-  sahibe soruldu.
+- **Sahip kararı (2026-12-11): panel yeni Supabase projesine taşınır** (`utbygklmtfhbywcimmkc`),
+  free plan sınırları aşılmadan, yalnız gerekli parçalarla. Eski proje `sewbrqflcrlgczilrusw`
+  arşiv olarak kalır. Bütçe (2026-12-06 ölçümüyle):
+  - Veritabanı sınırı 500 MB. Bugün 801 MB; `audit_log` 576 MB taşınmaz (en çok son 30 gün),
+    kalan yaklaşık 225 MB taşınır (`product_variants` 107 MB dahil).
+  - Dosya sınırı 1 GB. `listing-images` 4.944 MB taşınmaz. Eski projede Storage API 402 döndüğü
+    için dosyalar zaten kopyalanamıyor; yeni projede depolama boş başlar. Etsy'de yayında olan
+    listing'lerin görselleri Etsy'de durur; panel galerisi gerekirse repodaki özgün dosyalardan
+    (`public/`) ya da Etsy'den yeniden bağlanır. Yalnız panelde duran 32 taslağın görselleri
+    (1.175 MB) eski proje açılmadan alınamaz.
+  - Taşıma başlamadı: Supabase bağlayıcısı iki projeyi de göstermiyor (yeniden yetkilendirme bekliyor).
