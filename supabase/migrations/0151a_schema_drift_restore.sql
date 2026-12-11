@@ -1,4 +1,4 @@
--- 0206: Şema kayması onarımı (2026-12-11 yeniden kurulum)
+-- 0151a: Şema kayması onarımı (2026-12-11 yeniden kurulum; 0152 ve sonrası bu kolonlara yazar, o yüzden sırası burada)
 -- ---------------------------------------------------------------------------
 -- Eski Supabase projesi (sewbrqflcrlgczilrusw) 2026-12-11'de silindi. Panel yeni
 -- projede (nbbsqbummfzlkpwsdtct, us-east-1) repodaki migration'lardan yeniden
