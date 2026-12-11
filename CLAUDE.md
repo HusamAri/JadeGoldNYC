@@ -80,6 +80,10 @@ Jade Gold NYC Etsy mağazası için uçtan uca yönetim/raporlama paneli. Tüm s
   `etsy_ledger_type_classes`'a migration ile ekle; tahminle sınıflama. Muhasebe
   işinde önce `docs/muhasebe/senaryo-matrisi.md`. `REFUND_GROSS` siparişe payment
   id ile DEĞİL aynı saniyedeki `sales_tax_refund` (receipt) ile bağlanır.
+- **Veritabanı 2026-12-11'de yeniden kuruldu:** eski Supabase projesi silindi; panel artık
+  `amuletta-panel` (`nbbsqbummfzlkpwsdtct`, us-east-1, free: 500 MB veritabanı, 1 GB dosya) üzerinde.
+  Durum, kayıplar ve sipariş takibi kuralları: `docs/siparis-takibi.md`. Bu tarihten eski notlardaki
+  canlı ölçümler (satır sayıları, mühürler, `sewbrqflcrlgczilrusw`) geçmişe aittir.
 - **Prod adresi: `https://amuletta.artifactstudio.info`** (custom domain). Panel
   linki verirken bunu kullan — `jade-gold-nyc.vercel.app` diye bir alias YOK,
   uydurulmuş adres `DEPLOYMENT_NOT_FOUND` verir (vaka 2026-08-20). Vercel

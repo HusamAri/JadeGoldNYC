@@ -19,5 +19,5 @@ Expected on the synthetic data (run 2026-12-11, all held):
 silver, item level other, appended columns and ads allocation points (`0205_head.sql`,
 `0205_tail.sql` are the hand written parts). Run it from the repo root.
 
-NOT YET APPLIED to the live database as of 2026-12-11: the Supabase connector lost project
-access mid session. Before applying, take the seal in `docs/siparis-takibi.md`.
+Applied 2026-12-11 to the rebuilt database (project nbbsqbummfzlkpwsdtct) as part of the full
+migration replay; see `docs/siparis-takibi.md`.

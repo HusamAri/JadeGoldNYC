@@ -2,14 +2,28 @@
 
 _2026-12-11 · migration `0205_order_tracking_groups_ads.sql` · plan: sahip onayı aynı gün._
 
-## Durum (2026-12-11)
+## Durum (2026-12-11 akşam): veritabanı yeniden kuruldu
+
+Eski Supabase projesi (`sewbrqflcrlgczilrusw`) sahip tarafından SİLİNDİ. Veri taşınamadı. Panel
+yeni projede sıfırdan kuruldu: **`amuletta-panel` · `nbbsqbummfzlkpwsdtct` · us-east-1 · free**.
 
 | Parça | Durum |
 |---|---|
-| Migration 0205 | Yazıldı, yerel Postgres 16'da sentetik veriyle sınandı (`supabase/tests/0205`). **Canlıya UYGULANMADI**: Supabase bağlayıcısı oturum ortasında proje erişimini kaybetti. |
-| Gümüş + Diğer hücreleri, Reklam kolonu, reklam sonrası net kâr (`/satislar/maliyet`) | Kod hazır; 0205 uygulanana kadar yeni kolonlar boş okunur (kod eski görünümle de çalışır). |
-| Üretici, aşama, grup ayar ekranı; Sipariş Takibi sayfası; elle satış girişi; CSV sağlamlaştırma; metrikler | Yapılmadı (plan fazları 1b, 2, 3, 4). |
-| Panel | Kapalı: Supabase `exceed_storage_size_quota`, REST ve auth 402. Son Etsy senkronu 2026-11-30. |
+| Şema | Repodaki 207 migration'dan 205'i uygulandı (0205 dahil). Tüm tablolarda RLS açık, uygulamanın okuduğu 52 tablo ve 24 RPC mevcut, kolon taraması temiz. Boyut 110 MB. |
+| Uygulanamayan 2 dosya | `0143` (ES marka kuyruğu) ve `0151` (Jade/EON top10 taslakları): Etsy'den senkronlanmış satırlara dayanıyor, boş veritabanında önkoşulları tutmaz. Şema içermezler. |
+| Şema kayması | `products.product_type` ve `products.listing_metadata` eski veritabanında vardı, repoda yoktu: `0151a_schema_drift_restore.sql`. Eski `product_type` check kısıtının değer listesi kayıp, geri konmadı. |
+| Mağazalar | Beş `organizations` satırı ESKİ kimlikleriyle geri kondu (Jade f155b853, EON 9d0336c0, Ophir b7658ac4, Artifact 2c254edf; Seselka yeni kimlik). 254 taslak ürün ve 33.462 varyant migration tohumlarından geri geldi. Maliyet kategorileri beş mağazada tam (45). |
+| Kaybolan (geri getirilemez) | Elle girilen kalem maliyetleri, mağaza altın/işçilik ayarları, ekip girişleri ve üyelikler, audit_log, ShipStation ve Etsy bağlantı token'ları, depolamadaki görseller. |
+| Etsy'den yeniden gelecek | Siparişler, kalemler, ledger, iadeler, listing'ler: her mağaza yeniden bağlanıp senkron koşunca. |
+| Vercel | Ortam değişkenleri hâlâ SİLİNEN projeyi gösteriyor. Bağlayıcının değişken yazma yetkisi yok (403); sahip elle girecek: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, sonra redeploy. |
+| Sipariş takibi ekranları | Yapılmadı: üretici/aşama/grup ayarları, Sipariş Takibi sayfası, elle satış girişi, CSV sağlamlaştırma, metrikler. |
+| Deneme projesi | `utbygklmtfhbywcimmkc` (Singapur) prova için kullanıldı, yarım şema taşıyor; sahip silebilir. |
+
+Yeniden kurulum yöntemi (tekrar gerekirse): migration dosyaları geçici, tahmin edilemez bir
+`public/api/ops/mig-…/` yolundan yayınlandı, veritabanı `pg_net` ile çekip dosya başına atomik
+`execute` etti (yama tablosu: 0058 olmayan fonksiyon, 0108 `e.org_id`, 0013 mağaza kimlikleri;
+dosya içi `begin;`/`commit;` satırları ayıklandı; geçici tablo çakışan beş dosya ayrı koşuldu).
+Yol sonra repodan silindi.
 
 ## Kurallar
 
@@ -33,42 +47,16 @@ _2026-12-11 · migration `0205_order_tracking_groups_ads.sql` · plan: sahip ona
   kalem tam bir gruptadır; grup toplamları mağaza toplamına eşittir.
 - Üreticiler yalnız isimdir, giriş yapmazlar.
 
-## Canlıya uygulama sırası (erişim gelince)
+## Senkrondan sonra doğrulanacaklar
 
-1. Önce mühür (uygulamadan ÖNCE koş, sonucu sakla):
-   ```sql
-   select o.name, count(*) n, sum(cogs_cents) cogs, sum(total_cost_cents) total_cost,
-          sum(net_profit_cents) np,
-          md5(string_agg(v.sale_item_id::text || ':' || v.net_profit_cents || ':' || v.cogs_cents,
-                         ',' order by v.sale_item_id)) seal
-   from sale_item_pnl v join organizations o on o.id = v.org_id group by o.name order by 1;
-   ```
-2. 0205'i uygula. Aynı sorguyu yeniden koş: her mağazada dört sayı ve mühür birebir aynı olmalı
-   (gümüş satırı yok, `net_profit_cents` anlamı değişmedi).
-3. `select count(*) from sale_item_ops` = `select count(*) from sale_item_pnl` (mağaza başına).
-4. Reklam: `select * from ads_month_summary where items > 0 and unallocated_cents <> 0` boş dönmeli.
-   Eylül, Ekim, Kasım 2026 için `etsy_ads_cents` şu ledger toplamlarına eşit olmalı (2026-12-11
-   ölçümü, cent): Jade 74850 / 77441 / 69601 · EON 32245 / 24705 / 45392 · Artifact 806 / 23402 /
-   23205 · Ophir 7197 / 15269 / 8538.
-5. Grup kalibrasyonu (2026-12-11 regex ölçümü, beklenen yaklaşık dağılım): Jade altın 11.392,
-   gümüş 214, diğer 19; EON altın 53, diğer 1; Ophir'de başlığında metal geçmeyen 6 kalem "Diğer"e
-   düşer (Ophir için yedek grup Altın yapılabilir). Her gruptan 20 ham başlık oku.
-6. RLS: görünümü `authenticated` rolüyle ve JWT claim'leriyle bir kez koş; yeni beş tablonun
-   politikalarını `pg_policies`'ten say.
+Veri Etsy'den gelince: `sale_item_ops` satır sayısı = `sale_item_pnl`; `ads_month_summary`'de
+`items > 0 and unallocated_cents <> 0` boş; Eylül, Ekim, Kasım 2026 `etsy_ads_cents` eski ölçüme
+eşit (cent): Jade 74850 / 77441 / 69601 · EON 32245 / 24705 / 45392 · Artifact 806 / 23402 / 23205 ·
+Ophir 7197 / 15269 / 8538. Grup dağılımı beklenen (eski regex ölçümü): Jade altın 11.392, gümüş 214,
+diğer 19. Her gruptan 20 ham başlık oku.
 
 ## Açık noktalar
 
 - `/satislar/maliyet` "eksik" süzgeci hâlâ `has_gold = false or has_labor = false` okuyor; 0205
   uygulanınca `and(has_gold.eq.false,has_silver.eq.false),has_labor.eq.false` olmalı (liste ve
   export). Önce yapılırsa eski görünümde sorgu hata verir.
-- **Sahip kararı (2026-12-11): panel yeni Supabase projesine taşınır** (`utbygklmtfhbywcimmkc`),
-  free plan sınırları aşılmadan, yalnız gerekli parçalarla. Eski proje `sewbrqflcrlgczilrusw`
-  arşiv olarak kalır. Bütçe (2026-12-06 ölçümüyle):
-  - Veritabanı sınırı 500 MB. Bugün 801 MB; `audit_log` 576 MB taşınmaz (en çok son 30 gün),
-    kalan yaklaşık 225 MB taşınır (`product_variants` 107 MB dahil).
-  - Dosya sınırı 1 GB. `listing-images` 4.944 MB taşınmaz. Eski projede Storage API 402 döndüğü
-    için dosyalar zaten kopyalanamıyor; yeni projede depolama boş başlar. Etsy'de yayında olan
-    listing'lerin görselleri Etsy'de durur; panel galerisi gerekirse repodaki özgün dosyalardan
-    (`public/`) ya da Etsy'den yeniden bağlanır. Yalnız panelde duran 32 taslağın görselleri
-    (1.175 MB) eski proje açılmadan alınamaz.
-  - Taşıma başlamadı: Supabase bağlayıcısı iki projeyi de göstermiyor (yeniden yetkilendirme bekliyor).
