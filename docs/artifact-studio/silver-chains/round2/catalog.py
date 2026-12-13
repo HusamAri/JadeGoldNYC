@@ -123,7 +123,7 @@ MODELS = {
                "even edges, lying completely flat (not a single curb, not a solid bangle, not a herringbone)"),
         copy=("Eleven millimeters of woven metal: rows of Bismarck links set side by side into a flat, fluid band "
               "that moves like fabric."),
-        clasp="Box clasp",
+        clasp="Secure clasp",  # Shopify text says box clasp, its photos show a lobster clasp: not claimed either way
         clasp_img="a sterling silver lobster clasp between two wide flat triangular end caps stamped 925",
         hero_w={"N": "11", "B": "11"},
         tags_n=["bismarck chain", "wide silver chain", "mens silver chain", "silver mesh chain", "925 silver necklace",
@@ -259,6 +259,10 @@ def video_prompt(piece, m, w, world):
             f"no watermark, no music, no sound.")
 
 
+def many_pre(vs):
+    return len(vs) > 1
+
+
 def fnum(x):
     return f"{float(x):g}"
 
@@ -279,7 +283,7 @@ def build():
                 w = v["width"].replace(" mm", "")
                 L = int(v["size"].split(" in")[0])
                 g = Decimal(str(v["grams"]))
-                vs.append(dict(sku=f"BAS-SLV-{lid}-{v['sku'].split('925-')[1]}", shopify_sku=v["sku"], width_mm=w,
+                vs.append(dict(sku=f"BAS-SLV-{lid}-{w.replace('.', '_')}MM-{L}IN", shopify_sku=v["sku"], width_mm=w,
                                length_in=L, grams=float(g), list_usd=list_usd(g)))
             assert len({v["sku"] for v in vs}) == len(vs) and all(len(v["sku"]) <= 32 for v in vs)
             ws = sorted({v["width_mm"] for v in vs}, key=float)
@@ -301,7 +305,11 @@ def build():
                            for w in ws)
             metal = ("925 sterling silver, rhodium plated for a bright white finish" if m["rhodium"] else "solid 925 sterling silver")
             many = len(vs) > 1
-            desc = (f"{m['name']} chain {pw.lower()} for men in {metal}"
+            first = min(vs, key=lambda v: (float(v["width_mm"]), v["length_in"]))
+            note = (f"Pricing note: the lowest price shown is for the thinnest width ({first['width_mm']} mm) in the shortest "
+                    f"length ({first['length_in']} in). The photos may show a wider chain. Choose your width and length above "
+                    "to see the exact price for that size.\n\n") if many_pre(vs) else ""
+            desc = (note + f"{m['name']} chain {pw.lower()} for men in {metal}"
                     + (f", made to order in your width and length: {wr.replace('mm', ' mm')} wide, {lr.lower()}.\n\n" if many else
                        f": {ws[0]} mm wide, {Ls[0]} inches long.\n\n")
                     + m["copy"] + "\n\n"
@@ -311,7 +319,7 @@ def build():
                     + "- No stones.\n"
                     + ("- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n" if m["rhodium"] else "")
                     + "- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n"
-                    + "- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.")
+                    + "- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.")
             world = WORLDS[(key, piece)]
             hw = m["hero_w"][piece]
             assert hw in ws, (lid, hw, ws)

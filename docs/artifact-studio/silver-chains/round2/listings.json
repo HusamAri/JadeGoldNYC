@@ -20,7 +20,7 @@
    "cuban link chain",
    "silver chain men"
   ],
-  "description": "Miami Cuban chain necklace for men in 925 sterling silver, rhodium plated for a bright white finish, made to order in your width and length: 4 to 9.5 mm wide, 18 to 24 inches.\n\nMiami Cuban is the curb link pushed further: thicker rounded links set close together and pressed flat, so the chain lies heavy and moves like one piece.\n\nWidths and approximate weight (weight grows with length):\n- 4 mm: about 23 g at 22 inches\n- 4.9 mm: about 32 g at 22 inches\n- 6 mm: about 57 g at 22 inches\n- 7 mm: about 65 g at 22 inches\n- 8 mm: about 85 g at 22 inches\n- 9.5 mm: about 120 g at 22 inches\n\n- Lengths: 18, 20, 22, 24 inches, measured end to end with the clasp.\n- Lobster clasp on 4 and 4.9 mm, box clasp with a double safety lock on 6 to 9.5 mm, stamped 925.\n- No stones.\n- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Pricing note: the lowest price shown is for the thinnest width (4 mm) in the shortest length (18 in). The photos may show a wider chain. Choose your width and length above to see the exact price for that size.\n\nMiami Cuban chain necklace for men in 925 sterling silver, rhodium plated for a bright white finish, made to order in your width and length: 4 to 9.5 mm wide, 18 to 24 inches.\n\nMiami Cuban is the curb link pushed further: thicker rounded links set close together and pressed flat, so the chain lies heavy and moves like one piece.\n\nWidths and approximate weight (weight grows with length):\n- 4 mm: about 23 g at 22 inches\n- 4.9 mm: about 32 g at 22 inches\n- 6 mm: about 57 g at 22 inches\n- 7 mm: about 65 g at 22 inches\n- 8 mm: about 85 g at 22 inches\n- 9.5 mm: about 120 g at 22 inches\n\n- Lengths: 18, 20, 22, 24 inches, measured end to end with the clasp.\n- Lobster clasp on 4 and 4.9 mm, box clasp with a double safety lock on 6 to 9.5 mm, stamped 925.\n- No stones.\n- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "basalt black",
    "hex": "#1E1F22"
@@ -29,7 +29,7 @@
   "taxonomy_id": 1221,
   "variants": [
    {
-    "sku": "BAS-SLV-S07-120-18",
+    "sku": "BAS-SLV-S07-4MM-18IN",
     "shopify_sku": "B32-MCUB-925-120-18",
     "width_mm": "4",
     "length_in": 18,
@@ -37,7 +37,7 @@
     "list_usd": 146
    },
    {
-    "sku": "BAS-SLV-S07-120-20",
+    "sku": "BAS-SLV-S07-4MM-20IN",
     "shopify_sku": "B32-MCUB-925-120-20",
     "width_mm": "4",
     "length_in": 20,
@@ -45,7 +45,7 @@
     "list_usd": 168
    },
    {
-    "sku": "BAS-SLV-S07-120-22",
+    "sku": "BAS-SLV-S07-4MM-22IN",
     "shopify_sku": "B32-MCUB-925-120-22",
     "width_mm": "4",
     "length_in": 22,
@@ -53,7 +53,7 @@
     "list_usd": 183
    },
    {
-    "sku": "BAS-SLV-S07-120-24",
+    "sku": "BAS-SLV-S07-4MM-24IN",
     "shopify_sku": "B32-MCUB-925-120-24",
     "width_mm": "4",
     "length_in": 24,
@@ -61,7 +61,7 @@
     "list_usd": 198
    },
    {
-    "sku": "BAS-SLV-S07-150-18",
+    "sku": "BAS-SLV-S07-4_9MM-18IN",
     "shopify_sku": "B32-MCUB-925-150-18",
     "width_mm": "4.9",
     "length_in": 18,
@@ -69,7 +69,7 @@
     "list_usd": 205
    },
    {
-    "sku": "BAS-SLV-S07-150-20",
+    "sku": "BAS-SLV-S07-4_9MM-20IN",
     "shopify_sku": "B32-MCUB-925-150-20",
     "width_mm": "4.9",
     "length_in": 20,
@@ -77,7 +77,7 @@
     "list_usd": 227
    },
    {
-    "sku": "BAS-SLV-S07-150-22",
+    "sku": "BAS-SLV-S07-4_9MM-22IN",
     "shopify_sku": "B32-MCUB-925-150-22",
     "width_mm": "4.9",
     "length_in": 22,
@@ -85,7 +85,7 @@
     "list_usd": 249
    },
    {
-    "sku": "BAS-SLV-S07-150-24",
+    "sku": "BAS-SLV-S07-4_9MM-24IN",
     "shopify_sku": "B32-MCUB-925-150-24",
     "width_mm": "4.9",
     "length_in": 24,
@@ -93,7 +93,7 @@
     "list_usd": 264
    },
    {
-    "sku": "BAS-SLV-S07-180-18",
+    "sku": "BAS-SLV-S07-6MM-18IN",
     "shopify_sku": "B32-MCUB-925-180-18",
     "width_mm": "6",
     "length_in": 18,
@@ -101,7 +101,7 @@
     "list_usd": 360
    },
    {
-    "sku": "BAS-SLV-S07-180-20",
+    "sku": "BAS-SLV-S07-6MM-20IN",
     "shopify_sku": "B32-MCUB-925-180-20",
     "width_mm": "6",
     "length_in": 20,
@@ -109,7 +109,7 @@
     "list_usd": 397
    },
    {
-    "sku": "BAS-SLV-S07-180-22",
+    "sku": "BAS-SLV-S07-6MM-22IN",
     "shopify_sku": "B32-MCUB-925-180-22",
     "width_mm": "6",
     "length_in": 22,
@@ -117,7 +117,7 @@
     "list_usd": 434
    },
    {
-    "sku": "BAS-SLV-S07-180-24",
+    "sku": "BAS-SLV-S07-6MM-24IN",
     "shopify_sku": "B32-MCUB-925-180-24",
     "width_mm": "6",
     "length_in": 24,
@@ -125,7 +125,7 @@
     "list_usd": 478
    },
    {
-    "sku": "BAS-SLV-S07-200-18",
+    "sku": "BAS-SLV-S07-7MM-18IN",
     "shopify_sku": "B32-MCUB-925-200-18",
     "width_mm": "7",
     "length_in": 18,
@@ -133,7 +133,7 @@
     "list_usd": 404
    },
    {
-    "sku": "BAS-SLV-S07-200-20",
+    "sku": "BAS-SLV-S07-7MM-20IN",
     "shopify_sku": "B32-MCUB-925-200-20",
     "width_mm": "7",
     "length_in": 20,
@@ -141,7 +141,7 @@
     "list_usd": 448
    },
    {
-    "sku": "BAS-SLV-S07-200-22",
+    "sku": "BAS-SLV-S07-7MM-22IN",
     "shopify_sku": "B32-MCUB-925-200-22",
     "width_mm": "7",
     "length_in": 22,
@@ -149,7 +149,7 @@
     "list_usd": 493
    },
    {
-    "sku": "BAS-SLV-S07-200-24",
+    "sku": "BAS-SLV-S07-7MM-24IN",
     "shopify_sku": "B32-MCUB-925-200-24",
     "width_mm": "7",
     "length_in": 24,
@@ -157,7 +157,7 @@
     "list_usd": 537
    },
    {
-    "sku": "BAS-SLV-S07-250-18",
+    "sku": "BAS-SLV-S07-8MM-18IN",
     "shopify_sku": "B32-MCUB-925-250-18",
     "width_mm": "8",
     "length_in": 18,
@@ -165,7 +165,7 @@
     "list_usd": 529
    },
    {
-    "sku": "BAS-SLV-S07-250-20",
+    "sku": "BAS-SLV-S07-8MM-20IN",
     "shopify_sku": "B32-MCUB-925-250-20",
     "width_mm": "8",
     "length_in": 20,
@@ -173,7 +173,7 @@
     "list_usd": 581
    },
    {
-    "sku": "BAS-SLV-S07-250-22",
+    "sku": "BAS-SLV-S07-8MM-22IN",
     "shopify_sku": "B32-MCUB-925-250-22",
     "width_mm": "8",
     "length_in": 22,
@@ -181,7 +181,7 @@
     "list_usd": 640
    },
    {
-    "sku": "BAS-SLV-S07-250-24",
+    "sku": "BAS-SLV-S07-8MM-24IN",
     "shopify_sku": "B32-MCUB-925-250-24",
     "width_mm": "8",
     "length_in": 24,
@@ -189,7 +189,7 @@
     "list_usd": 699
    },
    {
-    "sku": "BAS-SLV-S07-300-18",
+    "sku": "BAS-SLV-S07-9_5MM-18IN",
     "shopify_sku": "B32-MCUB-925-300-18",
     "width_mm": "9.5",
     "length_in": 18,
@@ -197,7 +197,7 @@
     "list_usd": 736
    },
    {
-    "sku": "BAS-SLV-S07-300-20",
+    "sku": "BAS-SLV-S07-9_5MM-20IN",
     "shopify_sku": "B32-MCUB-925-300-20",
     "width_mm": "9.5",
     "length_in": 20,
@@ -205,7 +205,7 @@
     "list_usd": 817
    },
    {
-    "sku": "BAS-SLV-S07-300-22",
+    "sku": "BAS-SLV-S07-9_5MM-22IN",
     "shopify_sku": "B32-MCUB-925-300-22",
     "width_mm": "9.5",
     "length_in": 22,
@@ -213,7 +213,7 @@
     "list_usd": 898
    },
    {
-    "sku": "BAS-SLV-S07-300-24",
+    "sku": "BAS-SLV-S07-9_5MM-24IN",
     "shopify_sku": "B32-MCUB-925-300-24",
     "width_mm": "9.5",
     "length_in": 24,
@@ -286,7 +286,7 @@
    "mens wrist chain",
    "cuban bracelet men"
   ],
-  "description": "Miami Cuban chain bracelet for men in 925 sterling silver, rhodium plated for a bright white finish, made to order in your width and length: 4 to 9.5 mm wide, 7 to 9 inches.\n\nMiami Cuban is the curb link pushed further: thicker rounded links set close together and pressed flat, so the chain lies heavy and moves like one piece.\n\nWidths and approximate weight (weight grows with length):\n- 4 mm: about 8 g at 8 inches\n- 4.9 mm: about 11 g at 8 inches\n- 6 mm: about 21 g at 8 inches\n- 7 mm: about 24 g at 8 inches\n- 8 mm: about 31 g at 8 inches\n- 9.5 mm: about 44 g at 8 inches\n\n- Lengths: 7, 8, 9 inches, measured end to end with the clasp.\n- Lobster clasp on 4 and 4.9 mm, box clasp with a double safety lock on 6 to 9.5 mm, stamped 925.\n- No stones.\n- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Pricing note: the lowest price shown is for the thinnest width (4 mm) in the shortest length (7 in). The photos may show a wider chain. Choose your width and length above to see the exact price for that size.\n\nMiami Cuban chain bracelet for men in 925 sterling silver, rhodium plated for a bright white finish, made to order in your width and length: 4 to 9.5 mm wide, 7 to 9 inches.\n\nMiami Cuban is the curb link pushed further: thicker rounded links set close together and pressed flat, so the chain lies heavy and moves like one piece.\n\nWidths and approximate weight (weight grows with length):\n- 4 mm: about 8 g at 8 inches\n- 4.9 mm: about 11 g at 8 inches\n- 6 mm: about 21 g at 8 inches\n- 7 mm: about 24 g at 8 inches\n- 8 mm: about 31 g at 8 inches\n- 9.5 mm: about 44 g at 8 inches\n\n- Lengths: 7, 8, 9 inches, measured end to end with the clasp.\n- Lobster clasp on 4 and 4.9 mm, box clasp with a double safety lock on 6 to 9.5 mm, stamped 925.\n- No stones.\n- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "petrol blue",
    "hex": "#1F3A44"
@@ -295,7 +295,7 @@
   "taxonomy_id": 1196,
   "variants": [
    {
-    "sku": "BAS-SLV-S08-120-07",
+    "sku": "BAS-SLV-S08-4MM-7IN",
     "shopify_sku": "B32-MCUB-925-120-07",
     "width_mm": "4",
     "length_in": 7,
@@ -303,7 +303,7 @@
     "list_usd": 65
    },
    {
-    "sku": "BAS-SLV-S08-120-08",
+    "sku": "BAS-SLV-S08-4MM-8IN",
     "shopify_sku": "B32-MCUB-925-120-08",
     "width_mm": "4",
     "length_in": 8,
@@ -311,7 +311,7 @@
     "list_usd": 73
    },
    {
-    "sku": "BAS-SLV-S08-120-09",
+    "sku": "BAS-SLV-S08-4MM-9IN",
     "shopify_sku": "B32-MCUB-925-120-09",
     "width_mm": "4",
     "length_in": 9,
@@ -319,7 +319,7 @@
     "list_usd": 80
    },
    {
-    "sku": "BAS-SLV-S08-150-07",
+    "sku": "BAS-SLV-S08-4_9MM-7IN",
     "shopify_sku": "B32-MCUB-925-150-07",
     "width_mm": "4.9",
     "length_in": 7,
@@ -327,7 +327,7 @@
     "list_usd": 87
    },
    {
-    "sku": "BAS-SLV-S08-150-08",
+    "sku": "BAS-SLV-S08-4_9MM-8IN",
     "shopify_sku": "B32-MCUB-925-150-08",
     "width_mm": "4.9",
     "length_in": 8,
@@ -335,7 +335,7 @@
     "list_usd": 95
    },
    {
-    "sku": "BAS-SLV-S08-150-09",
+    "sku": "BAS-SLV-S08-4_9MM-9IN",
     "shopify_sku": "B32-MCUB-925-150-09",
     "width_mm": "4.9",
     "length_in": 9,
@@ -343,7 +343,7 @@
     "list_usd": 109
    },
    {
-    "sku": "BAS-SLV-S08-180-07",
+    "sku": "BAS-SLV-S08-6MM-7IN",
     "shopify_sku": "B32-MCUB-925-180-07",
     "width_mm": "6",
     "length_in": 7,
@@ -351,7 +351,7 @@
     "list_usd": 146
    },
    {
-    "sku": "BAS-SLV-S08-180-08",
+    "sku": "BAS-SLV-S08-6MM-8IN",
     "shopify_sku": "B32-MCUB-925-180-08",
     "width_mm": "6",
     "length_in": 8,
@@ -359,7 +359,7 @@
     "list_usd": 168
    },
    {
-    "sku": "BAS-SLV-S08-180-09",
+    "sku": "BAS-SLV-S08-6MM-9IN",
     "shopify_sku": "B32-MCUB-925-180-09",
     "width_mm": "6",
     "length_in": 9,
@@ -367,7 +367,7 @@
     "list_usd": 190
    },
    {
-    "sku": "BAS-SLV-S08-200-07",
+    "sku": "BAS-SLV-S08-7MM-7IN",
     "shopify_sku": "B32-MCUB-925-200-07",
     "width_mm": "7",
     "length_in": 7,
@@ -375,7 +375,7 @@
     "list_usd": 168
    },
    {
-    "sku": "BAS-SLV-S08-200-08",
+    "sku": "BAS-SLV-S08-7MM-8IN",
     "shopify_sku": "B32-MCUB-925-200-08",
     "width_mm": "7",
     "length_in": 8,
@@ -383,7 +383,7 @@
     "list_usd": 190
    },
    {
-    "sku": "BAS-SLV-S08-200-09",
+    "sku": "BAS-SLV-S08-7MM-9IN",
     "shopify_sku": "B32-MCUB-925-200-09",
     "width_mm": "7",
     "length_in": 9,
@@ -391,7 +391,7 @@
     "list_usd": 205
    },
    {
-    "sku": "BAS-SLV-S08-250-07",
+    "sku": "BAS-SLV-S08-8MM-7IN",
     "shopify_sku": "B32-MCUB-925-250-07",
     "width_mm": "8",
     "length_in": 7,
@@ -399,7 +399,7 @@
     "list_usd": 213
    },
    {
-    "sku": "BAS-SLV-S08-250-08",
+    "sku": "BAS-SLV-S08-8MM-8IN",
     "shopify_sku": "B32-MCUB-925-250-08",
     "width_mm": "8",
     "length_in": 8,
@@ -407,7 +407,7 @@
     "list_usd": 242
    },
    {
-    "sku": "BAS-SLV-S08-250-09",
+    "sku": "BAS-SLV-S08-8MM-9IN",
     "shopify_sku": "B32-MCUB-925-250-09",
     "width_mm": "8",
     "length_in": 9,
@@ -415,7 +415,7 @@
     "list_usd": 272
    },
    {
-    "sku": "BAS-SLV-S08-300-07",
+    "sku": "BAS-SLV-S08-9_5MM-7IN",
     "shopify_sku": "B32-MCUB-925-300-07",
     "width_mm": "9.5",
     "length_in": 7,
@@ -423,7 +423,7 @@
     "list_usd": 294
    },
    {
-    "sku": "BAS-SLV-S08-300-08",
+    "sku": "BAS-SLV-S08-9_5MM-8IN",
     "shopify_sku": "B32-MCUB-925-300-08",
     "width_mm": "9.5",
     "length_in": 8,
@@ -431,7 +431,7 @@
     "list_usd": 338
    },
    {
-    "sku": "BAS-SLV-S08-300-09",
+    "sku": "BAS-SLV-S08-9_5MM-9IN",
     "shopify_sku": "B32-MCUB-925-300-09",
     "width_mm": "9.5",
     "length_in": 9,
@@ -504,7 +504,7 @@
    "pendant chain silver",
    "silver chain men"
   ],
-  "description": "Diamond Cut Bead chain necklace for men in solid 925 sterling silver, made to order in your width and length: 1.7 to 2.8 mm wide, 18 to 24 inches.\n\nA ball chain with every bead cut flat on all sides, so it throws light from every angle without a single stone.\n\nWidths and approximate weight (weight grows with length):\n- 1.7 mm: about 5 g at 22 inches\n- 2.1 mm: about 8 g at 22 inches\n- 2.8 mm: about 13 g at 22 inches\n\n- Lengths: 18, 20, 22, 24 inches, measured end to end with the clasp.\n- Spring ring or lobster clasp, depending on width, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Pricing note: the lowest price shown is for the thinnest width (1.7 mm) in the shortest length (18 in). The photos may show a wider chain. Choose your width and length above to see the exact price for that size.\n\nDiamond Cut Bead chain necklace for men in solid 925 sterling silver, made to order in your width and length: 1.7 to 2.8 mm wide, 18 to 24 inches.\n\nA ball chain with every bead cut flat on all sides, so it throws light from every angle without a single stone.\n\nWidths and approximate weight (weight grows with length):\n- 1.7 mm: about 5 g at 22 inches\n- 2.1 mm: about 8 g at 22 inches\n- 2.8 mm: about 13 g at 22 inches\n\n- Lengths: 18, 20, 22, 24 inches, measured end to end with the clasp.\n- Spring ring or lobster clasp, depending on width, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "storm grey",
    "hex": "#4A5058"
@@ -513,7 +513,7 @@
   "taxonomy_id": 1221,
   "variants": [
    {
-    "sku": "BAS-SLV-S09-180-18",
+    "sku": "BAS-SLV-S09-1_7MM-18IN",
     "shopify_sku": "B32-DCBD-925-180-18",
     "width_mm": "1.7",
     "length_in": 18,
@@ -521,7 +521,7 @@
     "list_usd": 43
    },
    {
-    "sku": "BAS-SLV-S09-180-20",
+    "sku": "BAS-SLV-S09-1_7MM-20IN",
     "shopify_sku": "B32-DCBD-925-180-20",
     "width_mm": "1.7",
     "length_in": 20,
@@ -529,7 +529,7 @@
     "list_usd": 51
    },
    {
-    "sku": "BAS-SLV-S09-180-22",
+    "sku": "BAS-SLV-S09-1_7MM-22IN",
     "shopify_sku": "B32-DCBD-925-180-22",
     "width_mm": "1.7",
     "length_in": 22,
@@ -537,7 +537,7 @@
     "list_usd": 51
    },
    {
-    "sku": "BAS-SLV-S09-180-24",
+    "sku": "BAS-SLV-S09-1_7MM-24IN",
     "shopify_sku": "B32-DCBD-925-180-24",
     "width_mm": "1.7",
     "length_in": 24,
@@ -545,7 +545,7 @@
     "list_usd": 58
    },
    {
-    "sku": "BAS-SLV-S09-220-18",
+    "sku": "BAS-SLV-S09-2_1MM-18IN",
     "shopify_sku": "B32-DCBD-925-220-18",
     "width_mm": "2.1",
     "length_in": 18,
@@ -553,7 +553,7 @@
     "list_usd": 65
    },
    {
-    "sku": "BAS-SLV-S09-220-20",
+    "sku": "BAS-SLV-S09-2_1MM-20IN",
     "shopify_sku": "B32-DCBD-925-220-20",
     "width_mm": "2.1",
     "length_in": 20,
@@ -561,7 +561,7 @@
     "list_usd": 65
    },
    {
-    "sku": "BAS-SLV-S09-220-22",
+    "sku": "BAS-SLV-S09-2_1MM-22IN",
     "shopify_sku": "B32-DCBD-925-220-22",
     "width_mm": "2.1",
     "length_in": 22,
@@ -569,7 +569,7 @@
     "list_usd": 73
    },
    {
-    "sku": "BAS-SLV-S09-220-24",
+    "sku": "BAS-SLV-S09-2_1MM-24IN",
     "shopify_sku": "B32-DCBD-925-220-24",
     "width_mm": "2.1",
     "length_in": 24,
@@ -577,7 +577,7 @@
     "list_usd": 80
    },
    {
-    "sku": "BAS-SLV-S09-300-18",
+    "sku": "BAS-SLV-S09-2_8MM-18IN",
     "shopify_sku": "B32-DCBD-925-300-18",
     "width_mm": "2.8",
     "length_in": 18,
@@ -585,7 +585,7 @@
     "list_usd": 87
    },
    {
-    "sku": "BAS-SLV-S09-300-20",
+    "sku": "BAS-SLV-S09-2_8MM-20IN",
     "shopify_sku": "B32-DCBD-925-300-20",
     "width_mm": "2.8",
     "length_in": 20,
@@ -593,7 +593,7 @@
     "list_usd": 102
    },
    {
-    "sku": "BAS-SLV-S09-300-22",
+    "sku": "BAS-SLV-S09-2_8MM-22IN",
     "shopify_sku": "B32-DCBD-925-300-22",
     "width_mm": "2.8",
     "length_in": 22,
@@ -601,7 +601,7 @@
     "list_usd": 109
    },
    {
-    "sku": "BAS-SLV-S09-300-24",
+    "sku": "BAS-SLV-S09-2_8MM-24IN",
     "shopify_sku": "B32-DCBD-925-300-24",
     "width_mm": "2.8",
     "length_in": 24,
@@ -674,7 +674,7 @@
    "mens wrist chain",
    "silver ball chain"
   ],
-  "description": "Diamond Cut Bead chain bracelet for men in solid 925 sterling silver, made to order in your width and length: 1.7 to 2.8 mm wide, 7 to 9 inches.\n\nA ball chain with every bead cut flat on all sides, so it throws light from every angle without a single stone.\n\nWidths and approximate weight (weight grows with length):\n- 1.7 mm: about 2 g at 8 inches\n- 2.1 mm: about 3 g at 8 inches\n- 2.8 mm: about 5 g at 8 inches\n\n- Lengths: 7, 8, 9 inches, measured end to end with the clasp.\n- Spring ring or lobster clasp, depending on width, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Pricing note: the lowest price shown is for the thinnest width (1.7 mm) in the shortest length (7 in). The photos may show a wider chain. Choose your width and length above to see the exact price for that size.\n\nDiamond Cut Bead chain bracelet for men in solid 925 sterling silver, made to order in your width and length: 1.7 to 2.8 mm wide, 7 to 9 inches.\n\nA ball chain with every bead cut flat on all sides, so it throws light from every angle without a single stone.\n\nWidths and approximate weight (weight grows with length):\n- 1.7 mm: about 2 g at 8 inches\n- 2.1 mm: about 3 g at 8 inches\n- 2.8 mm: about 5 g at 8 inches\n\n- Lengths: 7, 8, 9 inches, measured end to end with the clasp.\n- Spring ring or lobster clasp, depending on width, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "deep teal",
    "hex": "#17474A"
@@ -683,7 +683,7 @@
   "taxonomy_id": 1196,
   "variants": [
    {
-    "sku": "BAS-SLV-S10-180-07",
+    "sku": "BAS-SLV-S10-1_7MM-7IN",
     "shopify_sku": "B32-DCBD-925-180-07",
     "width_mm": "1.7",
     "length_in": 7,
@@ -691,7 +691,7 @@
     "list_usd": 28
    },
    {
-    "sku": "BAS-SLV-S10-180-08",
+    "sku": "BAS-SLV-S10-1_7MM-8IN",
     "shopify_sku": "B32-DCBD-925-180-08",
     "width_mm": "1.7",
     "length_in": 8,
@@ -699,7 +699,7 @@
     "list_usd": 28
    },
    {
-    "sku": "BAS-SLV-S10-180-09",
+    "sku": "BAS-SLV-S10-1_7MM-9IN",
     "shopify_sku": "B32-DCBD-925-180-09",
     "width_mm": "1.7",
     "length_in": 9,
@@ -707,7 +707,7 @@
     "list_usd": 28
    },
    {
-    "sku": "BAS-SLV-S10-220-07",
+    "sku": "BAS-SLV-S10-2_1MM-7IN",
     "shopify_sku": "B32-DCBD-925-220-07",
     "width_mm": "2.1",
     "length_in": 7,
@@ -715,7 +715,7 @@
     "list_usd": 36
    },
    {
-    "sku": "BAS-SLV-S10-220-08",
+    "sku": "BAS-SLV-S10-2_1MM-8IN",
     "shopify_sku": "B32-DCBD-925-220-08",
     "width_mm": "2.1",
     "length_in": 8,
@@ -723,7 +723,7 @@
     "list_usd": 36
    },
    {
-    "sku": "BAS-SLV-S10-220-09",
+    "sku": "BAS-SLV-S10-2_1MM-9IN",
     "shopify_sku": "B32-DCBD-925-220-09",
     "width_mm": "2.1",
     "length_in": 9,
@@ -731,7 +731,7 @@
     "list_usd": 36
    },
    {
-    "sku": "BAS-SLV-S10-300-07",
+    "sku": "BAS-SLV-S10-2_8MM-7IN",
     "shopify_sku": "B32-DCBD-925-300-07",
     "width_mm": "2.8",
     "length_in": 7,
@@ -739,7 +739,7 @@
     "list_usd": 43
    },
    {
-    "sku": "BAS-SLV-S10-300-08",
+    "sku": "BAS-SLV-S10-2_8MM-8IN",
     "shopify_sku": "B32-DCBD-925-300-08",
     "width_mm": "2.8",
     "length_in": 8,
@@ -747,7 +747,7 @@
     "list_usd": 51
    },
    {
-    "sku": "BAS-SLV-S10-300-09",
+    "sku": "BAS-SLV-S10-2_8MM-9IN",
     "shopify_sku": "B32-DCBD-925-300-09",
     "width_mm": "2.8",
     "length_in": 9,
@@ -820,7 +820,7 @@
    "mens box chain",
    "silver chain men"
   ],
-  "description": "Box chain necklace for men in solid 925 sterling silver, made to order in your width and length: 1.4 to 2.7 mm wide, 18 to 24 inches.\n\nTight square links set edge to edge, so the chain holds its shape, lies clean and does not kink. Thin enough to carry a pendant, heavy enough to wear alone.\n\nWidths and approximate weight (weight grows with length):\n- 1.4 mm: about 7 g at 22 inches\n- 1.7 mm: about 9 g at 22 inches\n- 2 mm: about 12 g at 22 inches\n- 2.7 mm: about 24 g at 22 inches\n\n- Lengths: 18, 20, 22, 24 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Pricing note: the lowest price shown is for the thinnest width (1.4 mm) in the shortest length (18 in). The photos may show a wider chain. Choose your width and length above to see the exact price for that size.\n\nBox chain necklace for men in solid 925 sterling silver, made to order in your width and length: 1.4 to 2.7 mm wide, 18 to 24 inches.\n\nTight square links set edge to edge, so the chain holds its shape, lies clean and does not kink. Thin enough to carry a pendant, heavy enough to wear alone.\n\nWidths and approximate weight (weight grows with length):\n- 1.4 mm: about 7 g at 22 inches\n- 1.7 mm: about 9 g at 22 inches\n- 2 mm: about 12 g at 22 inches\n- 2.7 mm: about 24 g at 22 inches\n\n- Lengths: 18, 20, 22, 24 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "midnight navy",
    "hex": "#18233A"
@@ -829,7 +829,7 @@
   "taxonomy_id": 1221,
   "variants": [
    {
-    "sku": "BAS-SLV-S11-028-18",
+    "sku": "BAS-SLV-S11-1_4MM-18IN",
     "shopify_sku": "B32-BOXC-925-028-18",
     "width_mm": "1.4",
     "length_in": 18,
@@ -837,7 +837,7 @@
     "list_usd": 58
    },
    {
-    "sku": "BAS-SLV-S11-028-20",
+    "sku": "BAS-SLV-S11-1_4MM-20IN",
     "shopify_sku": "B32-BOXC-925-028-20",
     "width_mm": "1.4",
     "length_in": 20,
@@ -845,7 +845,7 @@
     "list_usd": 65
    },
    {
-    "sku": "BAS-SLV-S11-028-22",
+    "sku": "BAS-SLV-S11-1_4MM-22IN",
     "shopify_sku": "B32-BOXC-925-028-22",
     "width_mm": "1.4",
     "length_in": 22,
@@ -853,7 +853,7 @@
     "list_usd": 65
    },
    {
-    "sku": "BAS-SLV-S11-028-24",
+    "sku": "BAS-SLV-S11-1_4MM-24IN",
     "shopify_sku": "B32-BOXC-925-028-24",
     "width_mm": "1.4",
     "length_in": 24,
@@ -861,7 +861,7 @@
     "list_usd": 73
    },
    {
-    "sku": "BAS-SLV-S11-036-18",
+    "sku": "BAS-SLV-S11-1_7MM-18IN",
     "shopify_sku": "B32-BOXC-925-036-18",
     "width_mm": "1.7",
     "length_in": 18,
@@ -869,7 +869,7 @@
     "list_usd": 73
    },
    {
-    "sku": "BAS-SLV-S11-036-20",
+    "sku": "BAS-SLV-S11-1_7MM-20IN",
     "shopify_sku": "B32-BOXC-925-036-20",
     "width_mm": "1.7",
     "length_in": 20,
@@ -877,7 +877,7 @@
     "list_usd": 80
    },
    {
-    "sku": "BAS-SLV-S11-036-22",
+    "sku": "BAS-SLV-S11-1_7MM-22IN",
     "shopify_sku": "B32-BOXC-925-036-22",
     "width_mm": "1.7",
     "length_in": 22,
@@ -885,7 +885,7 @@
     "list_usd": 80
    },
    {
-    "sku": "BAS-SLV-S11-036-24",
+    "sku": "BAS-SLV-S11-1_7MM-24IN",
     "shopify_sku": "B32-BOXC-925-036-24",
     "width_mm": "1.7",
     "length_in": 24,
@@ -893,7 +893,7 @@
     "list_usd": 87
    },
    {
-    "sku": "BAS-SLV-S11-040-18",
+    "sku": "BAS-SLV-S11-2MM-18IN",
     "shopify_sku": "B32-BOXC-925-040-18",
     "width_mm": "2",
     "length_in": 18,
@@ -901,7 +901,7 @@
     "list_usd": 87
    },
    {
-    "sku": "BAS-SLV-S11-040-20",
+    "sku": "BAS-SLV-S11-2MM-20IN",
     "shopify_sku": "B32-BOXC-925-040-20",
     "width_mm": "2",
     "length_in": 20,
@@ -909,7 +909,7 @@
     "list_usd": 95
    },
    {
-    "sku": "BAS-SLV-S11-040-22",
+    "sku": "BAS-SLV-S11-2MM-22IN",
     "shopify_sku": "B32-BOXC-925-040-22",
     "width_mm": "2",
     "length_in": 22,
@@ -917,7 +917,7 @@
     "list_usd": 102
    },
    {
-    "sku": "BAS-SLV-S11-040-24",
+    "sku": "BAS-SLV-S11-2MM-24IN",
     "shopify_sku": "B32-BOXC-925-040-24",
     "width_mm": "2",
     "length_in": 24,
@@ -925,7 +925,7 @@
     "list_usd": 109
    },
    {
-    "sku": "BAS-SLV-S11-060-18",
+    "sku": "BAS-SLV-S11-2_7MM-18IN",
     "shopify_sku": "B32-BOXC-925-060-18",
     "width_mm": "2.7",
     "length_in": 18,
@@ -933,7 +933,7 @@
     "list_usd": 161
    },
    {
-    "sku": "BAS-SLV-S11-060-20",
+    "sku": "BAS-SLV-S11-2_7MM-20IN",
     "shopify_sku": "B32-BOXC-925-060-20",
     "width_mm": "2.7",
     "length_in": 20,
@@ -941,7 +941,7 @@
     "list_usd": 176
    },
    {
-    "sku": "BAS-SLV-S11-060-22",
+    "sku": "BAS-SLV-S11-2_7MM-22IN",
     "shopify_sku": "B32-BOXC-925-060-22",
     "width_mm": "2.7",
     "length_in": 22,
@@ -949,7 +949,7 @@
     "list_usd": 190
    },
    {
-    "sku": "BAS-SLV-S11-060-24",
+    "sku": "BAS-SLV-S11-2_7MM-24IN",
     "shopify_sku": "B32-BOXC-925-060-24",
     "width_mm": "2.7",
     "length_in": 24,
@@ -1022,7 +1022,7 @@
    "mens wrist chain",
    "minimal bracelet"
   ],
-  "description": "Box chain bracelet for men in solid 925 sterling silver, made to order in your width and length: 1.4 to 2.7 mm wide, 7 to 9 inches.\n\nTight square links set edge to edge, so the chain holds its shape, lies clean and does not kink. Thin enough to carry a pendant, heavy enough to wear alone.\n\nWidths and approximate weight (weight grows with length):\n- 1.4 mm: about 3 g at 8 inches\n- 1.7 mm: about 3 g at 8 inches\n- 2 mm: about 4 g at 8 inches\n- 2.7 mm: about 9 g at 8 inches\n\n- Lengths: 7, 8, 9 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Pricing note: the lowest price shown is for the thinnest width (1.4 mm) in the shortest length (7 in). The photos may show a wider chain. Choose your width and length above to see the exact price for that size.\n\nBox chain bracelet for men in solid 925 sterling silver, made to order in your width and length: 1.4 to 2.7 mm wide, 7 to 9 inches.\n\nTight square links set edge to edge, so the chain holds its shape, lies clean and does not kink. Thin enough to carry a pendant, heavy enough to wear alone.\n\nWidths and approximate weight (weight grows with length):\n- 1.4 mm: about 3 g at 8 inches\n- 1.7 mm: about 3 g at 8 inches\n- 2 mm: about 4 g at 8 inches\n- 2.7 mm: about 9 g at 8 inches\n\n- Lengths: 7, 8, 9 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "bottle green",
    "hex": "#1F3D2E"
@@ -1031,7 +1031,7 @@
   "taxonomy_id": 1196,
   "variants": [
    {
-    "sku": "BAS-SLV-S12-028-07",
+    "sku": "BAS-SLV-S12-1_4MM-7IN",
     "shopify_sku": "B32-BOXC-925-028-07",
     "width_mm": "1.4",
     "length_in": 7,
@@ -1039,7 +1039,7 @@
     "list_usd": 28
    },
    {
-    "sku": "BAS-SLV-S12-028-08",
+    "sku": "BAS-SLV-S12-1_4MM-8IN",
     "shopify_sku": "B32-BOXC-925-028-08",
     "width_mm": "1.4",
     "length_in": 8,
@@ -1047,7 +1047,7 @@
     "list_usd": 36
    },
    {
-    "sku": "BAS-SLV-S12-028-09",
+    "sku": "BAS-SLV-S12-1_4MM-9IN",
     "shopify_sku": "B32-BOXC-925-028-09",
     "width_mm": "1.4",
     "length_in": 9,
@@ -1055,7 +1055,7 @@
     "list_usd": 36
    },
    {
-    "sku": "BAS-SLV-S12-036-07",
+    "sku": "BAS-SLV-S12-1_7MM-7IN",
     "shopify_sku": "B32-BOXC-925-036-07",
     "width_mm": "1.7",
     "length_in": 7,
@@ -1063,7 +1063,7 @@
     "list_usd": 36
    },
    {
-    "sku": "BAS-SLV-S12-036-08",
+    "sku": "BAS-SLV-S12-1_7MM-8IN",
     "shopify_sku": "B32-BOXC-925-036-08",
     "width_mm": "1.7",
     "length_in": 8,
@@ -1071,7 +1071,7 @@
     "list_usd": 36
    },
    {
-    "sku": "BAS-SLV-S12-036-09",
+    "sku": "BAS-SLV-S12-1_7MM-9IN",
     "shopify_sku": "B32-BOXC-925-036-09",
     "width_mm": "1.7",
     "length_in": 9,
@@ -1079,7 +1079,7 @@
     "list_usd": 43
    },
    {
-    "sku": "BAS-SLV-S12-040-07",
+    "sku": "BAS-SLV-S12-2MM-7IN",
     "shopify_sku": "B32-BOXC-925-040-07",
     "width_mm": "2",
     "length_in": 7,
@@ -1087,7 +1087,7 @@
     "list_usd": 43
    },
    {
-    "sku": "BAS-SLV-S12-040-08",
+    "sku": "BAS-SLV-S12-2MM-8IN",
     "shopify_sku": "B32-BOXC-925-040-08",
     "width_mm": "2",
     "length_in": 8,
@@ -1095,7 +1095,7 @@
     "list_usd": 43
    },
    {
-    "sku": "BAS-SLV-S12-040-09",
+    "sku": "BAS-SLV-S12-2MM-9IN",
     "shopify_sku": "B32-BOXC-925-040-09",
     "width_mm": "2",
     "length_in": 9,
@@ -1103,7 +1103,7 @@
     "list_usd": 51
    },
    {
-    "sku": "BAS-SLV-S12-060-07",
+    "sku": "BAS-SLV-S12-2_7MM-7IN",
     "shopify_sku": "B32-BOXC-925-060-07",
     "width_mm": "2.7",
     "length_in": 7,
@@ -1111,7 +1111,7 @@
     "list_usd": 73
    },
    {
-    "sku": "BAS-SLV-S12-060-08",
+    "sku": "BAS-SLV-S12-2_7MM-8IN",
     "shopify_sku": "B32-BOXC-925-060-08",
     "width_mm": "2.7",
     "length_in": 8,
@@ -1119,7 +1119,7 @@
     "list_usd": 80
    },
    {
-    "sku": "BAS-SLV-S12-060-09",
+    "sku": "BAS-SLV-S12-2_7MM-9IN",
     "shopify_sku": "B32-BOXC-925-060-09",
     "width_mm": "2.7",
     "length_in": 9,
@@ -1192,7 +1192,7 @@
    "mens neck chain",
    "silver chain men"
   ],
-  "description": "Double Link chain necklace for men in solid 925 sterling silver, made to order in your width and length: 2.8 to 8 mm wide, 18 to 24 inches.\n\nTwo links where one would do: paired oval links, diamond cut and laid flat, so the chain sits close and catches the light along two rows.\n\nWidths and approximate weight (weight grows with length):\n- 2.8 mm: about 7 g at 22 inches\n- 4.5 mm: about 15 g at 22 inches\n- 6 mm: about 26 g at 22 inches\n- 7.5 mm: about 31 g at 22 inches\n- 8 mm: about 44 g at 22 inches\n\n- Lengths: 18, 20, 22, 24 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Pricing note: the lowest price shown is for the thinnest width (2.8 mm) in the shortest length (18 in). The photos may show a wider chain. Choose your width and length above to see the exact price for that size.\n\nDouble Link chain necklace for men in solid 925 sterling silver, made to order in your width and length: 2.8 to 8 mm wide, 18 to 24 inches.\n\nTwo links where one would do: paired oval links, diamond cut and laid flat, so the chain sits close and catches the light along two rows.\n\nWidths and approximate weight (weight grows with length):\n- 2.8 mm: about 7 g at 22 inches\n- 4.5 mm: about 15 g at 22 inches\n- 6 mm: about 26 g at 22 inches\n- 7.5 mm: about 31 g at 22 inches\n- 8 mm: about 44 g at 22 inches\n\n- Lengths: 18, 20, 22, 24 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "oxblood",
    "hex": "#4A1C22"
@@ -1201,7 +1201,7 @@
   "taxonomy_id": 1221,
   "variants": [
    {
-    "sku": "BAS-SLV-S13-040-18",
+    "sku": "BAS-SLV-S13-2_8MM-18IN",
     "shopify_sku": "B32-DBLK-925-040-18",
     "width_mm": "2.8",
     "length_in": 18,
@@ -1209,7 +1209,7 @@
     "list_usd": 58
    },
    {
-    "sku": "BAS-SLV-S13-040-20",
+    "sku": "BAS-SLV-S13-2_8MM-20IN",
     "shopify_sku": "B32-DBLK-925-040-20",
     "width_mm": "2.8",
     "length_in": 20,
@@ -1217,7 +1217,7 @@
     "list_usd": 65
    },
    {
-    "sku": "BAS-SLV-S13-040-22",
+    "sku": "BAS-SLV-S13-2_8MM-22IN",
     "shopify_sku": "B32-DBLK-925-040-22",
     "width_mm": "2.8",
     "length_in": 22,
@@ -1225,7 +1225,7 @@
     "list_usd": 65
    },
    {
-    "sku": "BAS-SLV-S13-040-24",
+    "sku": "BAS-SLV-S13-2_8MM-24IN",
     "shopify_sku": "B32-DBLK-925-040-24",
     "width_mm": "2.8",
     "length_in": 24,
@@ -1233,7 +1233,7 @@
     "list_usd": 73
    },
    {
-    "sku": "BAS-SLV-S13-080-18",
+    "sku": "BAS-SLV-S13-4_5MM-18IN",
     "shopify_sku": "B32-DBLK-925-080-18",
     "width_mm": "4.5",
     "length_in": 18,
@@ -1241,7 +1241,7 @@
     "list_usd": 109
    },
    {
-    "sku": "BAS-SLV-S13-080-20",
+    "sku": "BAS-SLV-S13-4_5MM-20IN",
     "shopify_sku": "B32-DBLK-925-080-20",
     "width_mm": "4.5",
     "length_in": 20,
@@ -1249,7 +1249,7 @@
     "list_usd": 117
    },
    {
-    "sku": "BAS-SLV-S13-080-22",
+    "sku": "BAS-SLV-S13-4_5MM-22IN",
     "shopify_sku": "B32-DBLK-925-080-22",
     "width_mm": "4.5",
     "length_in": 22,
@@ -1257,7 +1257,7 @@
     "list_usd": 124
    },
    {
-    "sku": "BAS-SLV-S13-080-24",
+    "sku": "BAS-SLV-S13-4_5MM-24IN",
     "shopify_sku": "B32-DBLK-925-080-24",
     "width_mm": "4.5",
     "length_in": 24,
@@ -1265,7 +1265,7 @@
     "list_usd": 139
    },
    {
-    "sku": "BAS-SLV-S13-100-18",
+    "sku": "BAS-SLV-S13-6MM-18IN",
     "shopify_sku": "B32-DBLK-925-100-18",
     "width_mm": "6",
     "length_in": 18,
@@ -1273,7 +1273,7 @@
     "list_usd": 168
    },
    {
-    "sku": "BAS-SLV-S13-100-20",
+    "sku": "BAS-SLV-S13-6MM-20IN",
     "shopify_sku": "B32-DBLK-925-100-20",
     "width_mm": "6",
     "length_in": 20,
@@ -1281,7 +1281,7 @@
     "list_usd": 183
    },
    {
-    "sku": "BAS-SLV-S13-100-22",
+    "sku": "BAS-SLV-S13-6MM-22IN",
     "shopify_sku": "B32-DBLK-925-100-22",
     "width_mm": "6",
     "length_in": 22,
@@ -1289,7 +1289,7 @@
     "list_usd": 205
    },
    {
-    "sku": "BAS-SLV-S13-100-24",
+    "sku": "BAS-SLV-S13-6MM-24IN",
     "shopify_sku": "B32-DBLK-925-100-24",
     "width_mm": "6",
     "length_in": 24,
@@ -1297,7 +1297,7 @@
     "list_usd": 220
    },
    {
-    "sku": "BAS-SLV-S13-120-18",
+    "sku": "BAS-SLV-S13-7_5MM-18IN",
     "shopify_sku": "B32-DBLK-925-120-18",
     "width_mm": "7.5",
     "length_in": 18,
@@ -1305,7 +1305,7 @@
     "list_usd": 198
    },
    {
-    "sku": "BAS-SLV-S13-120-20",
+    "sku": "BAS-SLV-S13-7_5MM-20IN",
     "shopify_sku": "B32-DBLK-925-120-20",
     "width_mm": "7.5",
     "length_in": 20,
@@ -1313,7 +1313,7 @@
     "list_usd": 220
    },
    {
-    "sku": "BAS-SLV-S13-120-22",
+    "sku": "BAS-SLV-S13-7_5MM-22IN",
     "shopify_sku": "B32-DBLK-925-120-22",
     "width_mm": "7.5",
     "length_in": 22,
@@ -1321,7 +1321,7 @@
     "list_usd": 242
    },
    {
-    "sku": "BAS-SLV-S13-120-24",
+    "sku": "BAS-SLV-S13-7_5MM-24IN",
     "shopify_sku": "B32-DBLK-925-120-24",
     "width_mm": "7.5",
     "length_in": 24,
@@ -1329,7 +1329,7 @@
     "list_usd": 264
    },
    {
-    "sku": "BAS-SLV-S13-150-18",
+    "sku": "BAS-SLV-S13-8MM-18IN",
     "shopify_sku": "B32-DBLK-925-150-18",
     "width_mm": "8",
     "length_in": 18,
@@ -1337,7 +1337,7 @@
     "list_usd": 279
    },
    {
-    "sku": "BAS-SLV-S13-150-20",
+    "sku": "BAS-SLV-S13-8MM-20IN",
     "shopify_sku": "B32-DBLK-925-150-20",
     "width_mm": "8",
     "length_in": 20,
@@ -1345,7 +1345,7 @@
     "list_usd": 308
    },
    {
-    "sku": "BAS-SLV-S13-150-22",
+    "sku": "BAS-SLV-S13-8MM-22IN",
     "shopify_sku": "B32-DBLK-925-150-22",
     "width_mm": "8",
     "length_in": 22,
@@ -1353,7 +1353,7 @@
     "list_usd": 338
    },
    {
-    "sku": "BAS-SLV-S13-150-24",
+    "sku": "BAS-SLV-S13-8MM-24IN",
     "shopify_sku": "B32-DBLK-925-150-24",
     "width_mm": "8",
     "length_in": 24,
@@ -1426,7 +1426,7 @@
    "mens wrist chain",
    "silver link chain"
   ],
-  "description": "Double Link chain bracelet for men in solid 925 sterling silver, made to order in your width and length: 2.8 to 8 mm wide, 7 to 9 inches.\n\nTwo links where one would do: paired oval links, diamond cut and laid flat, so the chain sits close and catches the light along two rows.\n\nWidths and approximate weight (weight grows with length):\n- 2.8 mm: about 3 g at 8 inches\n- 4.5 mm: about 6 g at 8 inches\n- 6 mm: about 9 g at 8 inches\n- 7.5 mm: about 11 g at 8 inches\n- 8 mm: about 16 g at 8 inches\n\n- Lengths: 7, 8, 9 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Pricing note: the lowest price shown is for the thinnest width (2.8 mm) in the shortest length (7 in). The photos may show a wider chain. Choose your width and length above to see the exact price for that size.\n\nDouble Link chain bracelet for men in solid 925 sterling silver, made to order in your width and length: 2.8 to 8 mm wide, 7 to 9 inches.\n\nTwo links where one would do: paired oval links, diamond cut and laid flat, so the chain sits close and catches the light along two rows.\n\nWidths and approximate weight (weight grows with length):\n- 2.8 mm: about 3 g at 8 inches\n- 4.5 mm: about 6 g at 8 inches\n- 6 mm: about 9 g at 8 inches\n- 7.5 mm: about 11 g at 8 inches\n- 8 mm: about 16 g at 8 inches\n\n- Lengths: 7, 8, 9 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "aubergine",
    "hex": "#3A2238"
@@ -1435,7 +1435,7 @@
   "taxonomy_id": 1196,
   "variants": [
    {
-    "sku": "BAS-SLV-S14-040-07",
+    "sku": "BAS-SLV-S14-2_8MM-7IN",
     "shopify_sku": "B32-DBLK-925-040-07",
     "width_mm": "2.8",
     "length_in": 7,
@@ -1443,7 +1443,7 @@
     "list_usd": 28
    },
    {
-    "sku": "BAS-SLV-S14-040-08",
+    "sku": "BAS-SLV-S14-2_8MM-8IN",
     "shopify_sku": "B32-DBLK-925-040-08",
     "width_mm": "2.8",
     "length_in": 8,
@@ -1451,7 +1451,7 @@
     "list_usd": 36
    },
    {
-    "sku": "BAS-SLV-S14-040-09",
+    "sku": "BAS-SLV-S14-2_8MM-9IN",
     "shopify_sku": "B32-DBLK-925-040-09",
     "width_mm": "2.8",
     "length_in": 9,
@@ -1459,7 +1459,7 @@
     "list_usd": 36
    },
    {
-    "sku": "BAS-SLV-S14-080-07",
+    "sku": "BAS-SLV-S14-4_5MM-7IN",
     "shopify_sku": "B32-DBLK-925-080-07",
     "width_mm": "4.5",
     "length_in": 7,
@@ -1467,7 +1467,7 @@
     "list_usd": 51
    },
    {
-    "sku": "BAS-SLV-S14-080-08",
+    "sku": "BAS-SLV-S14-4_5MM-8IN",
     "shopify_sku": "B32-DBLK-925-080-08",
     "width_mm": "4.5",
     "length_in": 8,
@@ -1475,7 +1475,7 @@
     "list_usd": 58
    },
    {
-    "sku": "BAS-SLV-S14-080-09",
+    "sku": "BAS-SLV-S14-4_5MM-9IN",
     "shopify_sku": "B32-DBLK-925-080-09",
     "width_mm": "4.5",
     "length_in": 9,
@@ -1483,7 +1483,7 @@
     "list_usd": 58
    },
    {
-    "sku": "BAS-SLV-S14-100-07",
+    "sku": "BAS-SLV-S14-6MM-7IN",
     "shopify_sku": "B32-DBLK-925-100-07",
     "width_mm": "6",
     "length_in": 7,
@@ -1491,7 +1491,7 @@
     "list_usd": 73
    },
    {
-    "sku": "BAS-SLV-S14-100-08",
+    "sku": "BAS-SLV-S14-6MM-8IN",
     "shopify_sku": "B32-DBLK-925-100-08",
     "width_mm": "6",
     "length_in": 8,
@@ -1499,7 +1499,7 @@
     "list_usd": 80
    },
    {
-    "sku": "BAS-SLV-S14-100-09",
+    "sku": "BAS-SLV-S14-6MM-9IN",
     "shopify_sku": "B32-DBLK-925-100-09",
     "width_mm": "6",
     "length_in": 9,
@@ -1507,7 +1507,7 @@
     "list_usd": 87
    },
    {
-    "sku": "BAS-SLV-S14-120-07",
+    "sku": "BAS-SLV-S14-7_5MM-7IN",
     "shopify_sku": "B32-DBLK-925-120-07",
     "width_mm": "7.5",
     "length_in": 7,
@@ -1515,7 +1515,7 @@
     "list_usd": 87
    },
    {
-    "sku": "BAS-SLV-S14-120-08",
+    "sku": "BAS-SLV-S14-7_5MM-8IN",
     "shopify_sku": "B32-DBLK-925-120-08",
     "width_mm": "7.5",
     "length_in": 8,
@@ -1523,7 +1523,7 @@
     "list_usd": 95
    },
    {
-    "sku": "BAS-SLV-S14-120-09",
+    "sku": "BAS-SLV-S14-7_5MM-9IN",
     "shopify_sku": "B32-DBLK-925-120-09",
     "width_mm": "7.5",
     "length_in": 9,
@@ -1531,7 +1531,7 @@
     "list_usd": 109
    },
    {
-    "sku": "BAS-SLV-S14-150-07",
+    "sku": "BAS-SLV-S14-8MM-7IN",
     "shopify_sku": "B32-DBLK-925-150-07",
     "width_mm": "8",
     "length_in": 7,
@@ -1539,7 +1539,7 @@
     "list_usd": 117
    },
    {
-    "sku": "BAS-SLV-S14-150-08",
+    "sku": "BAS-SLV-S14-8MM-8IN",
     "shopify_sku": "B32-DBLK-925-150-08",
     "width_mm": "8",
     "length_in": 8,
@@ -1547,7 +1547,7 @@
     "list_usd": 132
    },
    {
-    "sku": "BAS-SLV-S14-150-09",
+    "sku": "BAS-SLV-S14-8MM-9IN",
     "shopify_sku": "B32-DBLK-925-150-09",
     "width_mm": "8",
     "length_in": 9,
@@ -1620,7 +1620,7 @@
    "mens neck chain",
    "silver chain men"
   ],
-  "description": "Flat Byzantine chain necklace for men in solid 925 sterling silver, made to order in your width and length: 6 to 7.7 mm wide, 18 to 24 inches.\n\nThe classic Byzantine weave pressed into a flat band, so it lies wide against the skin and reads solid from across the room.\n\nWidths and approximate weight (weight grows with length):\n- 6 mm: about 46 g at 22 inches\n- 7.7 mm: about 75 g at 22 inches\n\n- Lengths: 18, 20, 22, 24 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Pricing note: the lowest price shown is for the thinnest width (6 mm) in the shortest length (18 in). The photos may show a wider chain. Choose your width and length above to see the exact price for that size.\n\nFlat Byzantine chain necklace for men in solid 925 sterling silver, made to order in your width and length: 6 to 7.7 mm wide, 18 to 24 inches.\n\nThe classic Byzantine weave pressed into a flat band, so it lies wide against the skin and reads solid from across the room.\n\nWidths and approximate weight (weight grows with length):\n- 6 mm: about 46 g at 22 inches\n- 7.7 mm: about 75 g at 22 inches\n\n- Lengths: 18, 20, 22, 24 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "anthracite",
    "hex": "#2E3134"
@@ -1629,7 +1629,7 @@
   "taxonomy_id": 1221,
   "variants": [
    {
-    "sku": "BAS-SLV-S15-120-18",
+    "sku": "BAS-SLV-S15-6MM-18IN",
     "shopify_sku": "B32-FLBZ-925-120-18",
     "width_mm": "6",
     "length_in": 18,
@@ -1637,7 +1637,7 @@
     "list_usd": 286
    },
    {
-    "sku": "BAS-SLV-S15-120-20",
+    "sku": "BAS-SLV-S15-6MM-20IN",
     "shopify_sku": "B32-FLBZ-925-120-20",
     "width_mm": "6",
     "length_in": 20,
@@ -1645,7 +1645,7 @@
     "list_usd": 323
    },
    {
-    "sku": "BAS-SLV-S15-120-22",
+    "sku": "BAS-SLV-S15-6MM-22IN",
     "shopify_sku": "B32-FLBZ-925-120-22",
     "width_mm": "6",
     "length_in": 22,
@@ -1653,7 +1653,7 @@
     "list_usd": 353
    },
    {
-    "sku": "BAS-SLV-S15-120-24",
+    "sku": "BAS-SLV-S15-6MM-24IN",
     "shopify_sku": "B32-FLBZ-925-120-24",
     "width_mm": "6",
     "length_in": 24,
@@ -1661,7 +1661,7 @@
     "list_usd": 382
    },
    {
-    "sku": "BAS-SLV-S15-150-18",
+    "sku": "BAS-SLV-S15-7_7MM-18IN",
     "shopify_sku": "B32-FLBZ-925-150-18",
     "width_mm": "7.7",
     "length_in": 18,
@@ -1669,7 +1669,7 @@
     "list_usd": 470
    },
    {
-    "sku": "BAS-SLV-S15-150-20",
+    "sku": "BAS-SLV-S15-7_7MM-20IN",
     "shopify_sku": "B32-FLBZ-925-150-20",
     "width_mm": "7.7",
     "length_in": 20,
@@ -1677,7 +1677,7 @@
     "list_usd": 522
    },
    {
-    "sku": "BAS-SLV-S15-150-22",
+    "sku": "BAS-SLV-S15-7_7MM-22IN",
     "shopify_sku": "B32-FLBZ-925-150-22",
     "width_mm": "7.7",
     "length_in": 22,
@@ -1685,7 +1685,7 @@
     "list_usd": 566
    },
    {
-    "sku": "BAS-SLV-S15-150-24",
+    "sku": "BAS-SLV-S15-7_7MM-24IN",
     "shopify_sku": "B32-FLBZ-925-150-24",
     "width_mm": "7.7",
     "length_in": 24,
@@ -1758,7 +1758,7 @@
    "mens wrist chain",
    "mens chain bracelet"
   ],
-  "description": "Flat Byzantine chain bracelet for men in solid 925 sterling silver, made to order in your width and length: 6 to 7.7 mm wide, 7 to 9 inches.\n\nThe classic Byzantine weave pressed into a flat band, so it lies wide against the skin and reads solid from across the room.\n\nWidths and approximate weight (weight grows with length):\n- 6 mm: about 17 g at 8 inches\n- 7.7 mm: about 27 g at 8 inches\n\n- Lengths: 7, 8, 9 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Pricing note: the lowest price shown is for the thinnest width (6 mm) in the shortest length (7 in). The photos may show a wider chain. Choose your width and length above to see the exact price for that size.\n\nFlat Byzantine chain bracelet for men in solid 925 sterling silver, made to order in your width and length: 6 to 7.7 mm wide, 7 to 9 inches.\n\nThe classic Byzantine weave pressed into a flat band, so it lies wide against the skin and reads solid from across the room.\n\nWidths and approximate weight (weight grows with length):\n- 6 mm: about 17 g at 8 inches\n- 7.7 mm: about 27 g at 8 inches\n\n- Lengths: 7, 8, 9 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "slate blue",
    "hex": "#3C4A5C"
@@ -1767,7 +1767,7 @@
   "taxonomy_id": 1196,
   "variants": [
    {
-    "sku": "BAS-SLV-S16-120-07",
+    "sku": "BAS-SLV-S16-6MM-7IN",
     "shopify_sku": "B32-FLBZ-925-120-07",
     "width_mm": "6",
     "length_in": 7,
@@ -1775,7 +1775,7 @@
     "list_usd": 124
    },
    {
-    "sku": "BAS-SLV-S16-120-08",
+    "sku": "BAS-SLV-S16-6MM-8IN",
     "shopify_sku": "B32-FLBZ-925-120-08",
     "width_mm": "6",
     "length_in": 8,
@@ -1783,7 +1783,7 @@
     "list_usd": 139
    },
    {
-    "sku": "BAS-SLV-S16-120-09",
+    "sku": "BAS-SLV-S16-6MM-9IN",
     "shopify_sku": "B32-FLBZ-925-120-09",
     "width_mm": "6",
     "length_in": 9,
@@ -1791,7 +1791,7 @@
     "list_usd": 154
    },
    {
-    "sku": "BAS-SLV-S16-150-07",
+    "sku": "BAS-SLV-S16-7_7MM-7IN",
     "shopify_sku": "B32-FLBZ-925-150-07",
     "width_mm": "7.7",
     "length_in": 7,
@@ -1799,7 +1799,7 @@
     "list_usd": 190
    },
    {
-    "sku": "BAS-SLV-S16-150-08",
+    "sku": "BAS-SLV-S16-7_7MM-8IN",
     "shopify_sku": "B32-FLBZ-925-150-08",
     "width_mm": "7.7",
     "length_in": 8,
@@ -1807,7 +1807,7 @@
     "list_usd": 213
    },
    {
-    "sku": "BAS-SLV-S16-150-09",
+    "sku": "BAS-SLV-S16-7_7MM-9IN",
     "shopify_sku": "B32-FLBZ-925-150-09",
     "width_mm": "7.7",
     "length_in": 9,
@@ -1880,7 +1880,7 @@
    "mens neck chain",
    "silver chain men"
   ],
-  "description": "Square Byzantine chain necklace for men in solid 925 sterling silver, made to order in your width and length: 3.2 to 5 mm wide, 18 to 24 inches.\n\nThe oldest pattern we carry: links folded into each other and set in a square profile, dense and heavy, yet it moves like fabric.\n\nWidths and approximate weight (weight grows with length):\n- 3.2 mm: about 43 g at 22 inches\n- 3.7 mm: about 57 g at 22 inches\n- 5 mm: about 90 g at 22 inches\n\n- Lengths: 18, 20, 22, 24 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Pricing note: the lowest price shown is for the thinnest width (3.2 mm) in the shortest length (18 in). The photos may show a wider chain. Choose your width and length above to see the exact price for that size.\n\nSquare Byzantine chain necklace for men in solid 925 sterling silver, made to order in your width and length: 3.2 to 5 mm wide, 18 to 24 inches.\n\nThe oldest pattern we carry: links folded into each other and set in a square profile, dense and heavy, yet it moves like fabric.\n\nWidths and approximate weight (weight grows with length):\n- 3.2 mm: about 43 g at 22 inches\n- 3.7 mm: about 57 g at 22 inches\n- 5 mm: about 90 g at 22 inches\n\n- Lengths: 18, 20, 22, 24 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "forest green",
    "hex": "#22362B"
@@ -1889,7 +1889,7 @@
   "taxonomy_id": 1221,
   "variants": [
    {
-    "sku": "BAS-SLV-S17-100-18",
+    "sku": "BAS-SLV-S17-3_2MM-18IN",
     "shopify_sku": "B32-SQBZ-925-100-18",
     "width_mm": "3.2",
     "length_in": 18,
@@ -1897,7 +1897,7 @@
     "list_usd": 272
    },
    {
-    "sku": "BAS-SLV-S17-100-20",
+    "sku": "BAS-SLV-S17-3_2MM-20IN",
     "shopify_sku": "B32-SQBZ-925-100-20",
     "width_mm": "3.2",
     "length_in": 20,
@@ -1905,7 +1905,7 @@
     "list_usd": 301
    },
    {
-    "sku": "BAS-SLV-S17-100-22",
+    "sku": "BAS-SLV-S17-3_2MM-22IN",
     "shopify_sku": "B32-SQBZ-925-100-22",
     "width_mm": "3.2",
     "length_in": 22,
@@ -1913,7 +1913,7 @@
     "list_usd": 330
    },
    {
-    "sku": "BAS-SLV-S17-100-24",
+    "sku": "BAS-SLV-S17-3_2MM-24IN",
     "shopify_sku": "B32-SQBZ-925-100-24",
     "width_mm": "3.2",
     "length_in": 24,
@@ -1921,7 +1921,7 @@
     "list_usd": 360
    },
    {
-    "sku": "BAS-SLV-S17-120-18",
+    "sku": "BAS-SLV-S17-3_7MM-18IN",
     "shopify_sku": "B32-SQBZ-925-120-18",
     "width_mm": "3.7",
     "length_in": 18,
@@ -1929,7 +1929,7 @@
     "list_usd": 353
    },
    {
-    "sku": "BAS-SLV-S17-120-20",
+    "sku": "BAS-SLV-S17-3_7MM-20IN",
     "shopify_sku": "B32-SQBZ-925-120-20",
     "width_mm": "3.7",
     "length_in": 20,
@@ -1937,7 +1937,7 @@
     "list_usd": 397
    },
    {
-    "sku": "BAS-SLV-S17-120-22",
+    "sku": "BAS-SLV-S17-3_7MM-22IN",
     "shopify_sku": "B32-SQBZ-925-120-22",
     "width_mm": "3.7",
     "length_in": 22,
@@ -1945,7 +1945,7 @@
     "list_usd": 434
    },
    {
-    "sku": "BAS-SLV-S17-120-24",
+    "sku": "BAS-SLV-S17-3_7MM-24IN",
     "shopify_sku": "B32-SQBZ-925-120-24",
     "width_mm": "3.7",
     "length_in": 24,
@@ -1953,7 +1953,7 @@
     "list_usd": 470
    },
    {
-    "sku": "BAS-SLV-S17-150-18",
+    "sku": "BAS-SLV-S17-5MM-18IN",
     "shopify_sku": "B32-SQBZ-925-150-18",
     "width_mm": "5",
     "length_in": 18,
@@ -1961,7 +1961,7 @@
     "list_usd": 551
    },
    {
-    "sku": "BAS-SLV-S17-150-20",
+    "sku": "BAS-SLV-S17-5MM-20IN",
     "shopify_sku": "B32-SQBZ-925-150-20",
     "width_mm": "5",
     "length_in": 20,
@@ -1969,7 +1969,7 @@
     "list_usd": 618
    },
    {
-    "sku": "BAS-SLV-S17-150-22",
+    "sku": "BAS-SLV-S17-5MM-22IN",
     "shopify_sku": "B32-SQBZ-925-150-22",
     "width_mm": "5",
     "length_in": 22,
@@ -1977,7 +1977,7 @@
     "list_usd": 677
    },
    {
-    "sku": "BAS-SLV-S17-150-24",
+    "sku": "BAS-SLV-S17-5MM-24IN",
     "shopify_sku": "B32-SQBZ-925-150-24",
     "width_mm": "5",
     "length_in": 24,
@@ -2050,7 +2050,7 @@
    "mens wrist chain",
    "mens chain bracelet"
   ],
-  "description": "Square Byzantine chain bracelet for men in solid 925 sterling silver, made to order in your width and length: 3.2 to 5 mm wide, 7 to 9 inches.\n\nThe oldest pattern we carry: links folded into each other and set in a square profile, dense and heavy, yet it moves like fabric.\n\nWidths and approximate weight (weight grows with length):\n- 3.2 mm: about 16 g at 8 inches\n- 3.7 mm: about 21 g at 8 inches\n- 5 mm: about 33 g at 8 inches\n\n- Lengths: 7, 8, 9 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Pricing note: the lowest price shown is for the thinnest width (3.2 mm) in the shortest length (7 in). The photos may show a wider chain. Choose your width and length above to see the exact price for that size.\n\nSquare Byzantine chain bracelet for men in solid 925 sterling silver, made to order in your width and length: 3.2 to 5 mm wide, 7 to 9 inches.\n\nThe oldest pattern we carry: links folded into each other and set in a square profile, dense and heavy, yet it moves like fabric.\n\nWidths and approximate weight (weight grows with length):\n- 3.2 mm: about 16 g at 8 inches\n- 3.7 mm: about 21 g at 8 inches\n- 5 mm: about 33 g at 8 inches\n\n- Lengths: 7, 8, 9 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "charcoal brown",
    "hex": "#3A2F2A"
@@ -2059,7 +2059,7 @@
   "taxonomy_id": 1196,
   "variants": [
    {
-    "sku": "BAS-SLV-S18-100-07",
+    "sku": "BAS-SLV-S18-3_2MM-7IN",
     "shopify_sku": "B32-SQBZ-925-100-07",
     "width_mm": "3.2",
     "length_in": 7,
@@ -2067,7 +2067,7 @@
     "list_usd": 117
    },
    {
-    "sku": "BAS-SLV-S18-100-08",
+    "sku": "BAS-SLV-S18-3_2MM-8IN",
     "shopify_sku": "B32-SQBZ-925-100-08",
     "width_mm": "3.2",
     "length_in": 8,
@@ -2075,7 +2075,7 @@
     "list_usd": 132
    },
    {
-    "sku": "BAS-SLV-S18-100-09",
+    "sku": "BAS-SLV-S18-3_2MM-9IN",
     "shopify_sku": "B32-SQBZ-925-100-09",
     "width_mm": "3.2",
     "length_in": 9,
@@ -2083,7 +2083,7 @@
     "list_usd": 146
    },
    {
-    "sku": "BAS-SLV-S18-120-07",
+    "sku": "BAS-SLV-S18-3_7MM-7IN",
     "shopify_sku": "B32-SQBZ-925-120-07",
     "width_mm": "3.7",
     "length_in": 7,
@@ -2091,7 +2091,7 @@
     "list_usd": 146
    },
    {
-    "sku": "BAS-SLV-S18-120-08",
+    "sku": "BAS-SLV-S18-3_7MM-8IN",
     "shopify_sku": "B32-SQBZ-925-120-08",
     "width_mm": "3.7",
     "length_in": 8,
@@ -2099,7 +2099,7 @@
     "list_usd": 168
    },
    {
-    "sku": "BAS-SLV-S18-120-09",
+    "sku": "BAS-SLV-S18-3_7MM-9IN",
     "shopify_sku": "B32-SQBZ-925-120-09",
     "width_mm": "3.7",
     "length_in": 9,
@@ -2107,7 +2107,7 @@
     "list_usd": 183
    },
    {
-    "sku": "BAS-SLV-S18-150-07",
+    "sku": "BAS-SLV-S18-5MM-7IN",
     "shopify_sku": "B32-SQBZ-925-150-07",
     "width_mm": "5",
     "length_in": 7,
@@ -2115,7 +2115,7 @@
     "list_usd": 227
    },
    {
-    "sku": "BAS-SLV-S18-150-08",
+    "sku": "BAS-SLV-S18-5MM-8IN",
     "shopify_sku": "B32-SQBZ-925-150-08",
     "width_mm": "5",
     "length_in": 8,
@@ -2123,7 +2123,7 @@
     "list_usd": 257
    },
    {
-    "sku": "BAS-SLV-S18-150-09",
+    "sku": "BAS-SLV-S18-5MM-9IN",
     "shopify_sku": "B32-SQBZ-925-150-09",
     "width_mm": "5",
     "length_in": 9,
@@ -2196,7 +2196,7 @@
    "mens neck chain",
    "silver chain men"
   ],
-  "description": "Wide Bismarck chain necklace for men in 925 sterling silver, rhodium plated for a bright white finish: 11 mm wide, 17 inches long.\n\nEleven millimeters of woven metal: rows of Bismarck links set side by side into a flat, fluid band that moves like fabric.\n\nApproximate weight:\n- 11 mm: about 21 g at 17 inches\n\n- Length: 17 inches, measured end to end with the clasp.\n- Box clasp, stamped 925.\n- No stones.\n- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Wide Bismarck chain necklace for men in 925 sterling silver, rhodium plated for a bright white finish: 11 mm wide, 17 inches long.\n\nEleven millimeters of woven metal: rows of Bismarck links set side by side into a flat, fluid band that moves like fabric.\n\nApproximate weight:\n- 11 mm: about 21 g at 17 inches\n\n- Length: 17 inches, measured end to end with the clasp.\n- Secure clasp, stamped 925.\n- No stones.\n- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "ink black",
    "hex": "#14161A"
@@ -2205,7 +2205,7 @@
   "taxonomy_id": 1221,
   "variants": [
    {
-    "sku": "BAS-SLV-S19-110-17",
+    "sku": "BAS-SLV-S19-11MM-17IN",
     "shopify_sku": "B32-RBIS-925-110-17",
     "width_mm": "11",
     "length_in": 17,
@@ -2278,7 +2278,7 @@
    "mens wrist chain",
    "mens chain bracelet"
   ],
-  "description": "Wide Bismarck chain bracelet for men in 925 sterling silver, rhodium plated for a bright white finish: 11 mm wide, 7 inches long.\n\nEleven millimeters of woven metal: rows of Bismarck links set side by side into a flat, fluid band that moves like fabric.\n\nApproximate weight:\n- 11 mm: about 11 g at 7 inches\n\n- Length: 7 inches, measured end to end with the clasp.\n- Box clasp, stamped 925.\n- No stones.\n- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Wide Bismarck chain bracelet for men in 925 sterling silver, rhodium plated for a bright white finish: 11 mm wide, 7 inches long.\n\nEleven millimeters of woven metal: rows of Bismarck links set side by side into a flat, fluid band that moves like fabric.\n\nApproximate weight:\n- 11 mm: about 11 g at 7 inches\n\n- Length: 7 inches, measured end to end with the clasp.\n- Secure clasp, stamped 925.\n- No stones.\n- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "burgundy",
    "hex": "#5A1F2B"
@@ -2287,7 +2287,7 @@
   "taxonomy_id": 1196,
   "variants": [
    {
-    "sku": "BAS-SLV-S20-110-07",
+    "sku": "BAS-SLV-S20-11MM-7IN",
     "shopify_sku": "B32-RBIS-925-110-07",
     "width_mm": "11",
     "length_in": 7,
@@ -2360,7 +2360,7 @@
    "mens neck chain",
    "silver chain men"
   ],
-  "description": "Rope and Bar Link chain necklace for men in 925 sterling silver, rhodium plated for a bright white finish, made to order in your width and length: 3.8 to 6 mm wide, 18 to 24 inches.\n\nRope and bar, alternating: long polished bar links broken by short sections of diamond-cut rope, so the chain twists and flashes in turns.\n\nWidths and approximate weight (weight grows with length):\n- 3.8 mm: about 26 g at 22 inches\n- 4.7 mm: about 33 g at 22 inches\n- 5.1 mm: about 39 g at 22 inches\n- 6 mm: about 54 g at 22 inches\n\n- Lengths: 18, 20, 22, 24 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Pricing note: the lowest price shown is for the thinnest width (3.8 mm) in the shortest length (18 in). The photos may show a wider chain. Choose your width and length above to see the exact price for that size.\n\nRope and Bar Link chain necklace for men in 925 sterling silver, rhodium plated for a bright white finish, made to order in your width and length: 3.8 to 6 mm wide, 18 to 24 inches.\n\nRope and bar, alternating: long polished bar links broken by short sections of diamond-cut rope, so the chain twists and flashes in turns.\n\nWidths and approximate weight (weight grows with length):\n- 3.8 mm: about 26 g at 22 inches\n- 4.7 mm: about 33 g at 22 inches\n- 5.1 mm: about 39 g at 22 inches\n- 6 mm: about 54 g at 22 inches\n\n- Lengths: 18, 20, 22, 24 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "steel blue",
    "hex": "#2F4658"
@@ -2369,7 +2369,7 @@
   "taxonomy_id": 1221,
   "variants": [
    {
-    "sku": "BAS-SLV-S21-080-18",
+    "sku": "BAS-SLV-S21-3_8MM-18IN",
     "shopify_sku": "B32-DMIL-925-080-18",
     "width_mm": "3.8",
     "length_in": 18,
@@ -2377,7 +2377,7 @@
     "list_usd": 168
    },
    {
-    "sku": "BAS-SLV-S21-080-20",
+    "sku": "BAS-SLV-S21-3_8MM-20IN",
     "shopify_sku": "B32-DMIL-925-080-20",
     "width_mm": "3.8",
     "length_in": 20,
@@ -2385,7 +2385,7 @@
     "list_usd": 183
    },
    {
-    "sku": "BAS-SLV-S21-080-22",
+    "sku": "BAS-SLV-S21-3_8MM-22IN",
     "shopify_sku": "B32-DMIL-925-080-22",
     "width_mm": "3.8",
     "length_in": 22,
@@ -2393,7 +2393,7 @@
     "list_usd": 205
    },
    {
-    "sku": "BAS-SLV-S21-080-24",
+    "sku": "BAS-SLV-S21-3_8MM-24IN",
     "shopify_sku": "B32-DMIL-925-080-24",
     "width_mm": "3.8",
     "length_in": 24,
@@ -2401,7 +2401,7 @@
     "list_usd": 220
    },
    {
-    "sku": "BAS-SLV-S21-090-18",
+    "sku": "BAS-SLV-S21-4_7MM-18IN",
     "shopify_sku": "B32-DMIL-925-090-18",
     "width_mm": "4.7",
     "length_in": 18,
@@ -2409,7 +2409,7 @@
     "list_usd": 213
    },
    {
-    "sku": "BAS-SLV-S21-090-20",
+    "sku": "BAS-SLV-S21-4_7MM-20IN",
     "shopify_sku": "B32-DMIL-925-090-20",
     "width_mm": "4.7",
     "length_in": 20,
@@ -2417,7 +2417,7 @@
     "list_usd": 235
    },
    {
-    "sku": "BAS-SLV-S21-090-22",
+    "sku": "BAS-SLV-S21-4_7MM-22IN",
     "shopify_sku": "B32-DMIL-925-090-22",
     "width_mm": "4.7",
     "length_in": 22,
@@ -2425,7 +2425,7 @@
     "list_usd": 257
    },
    {
-    "sku": "BAS-SLV-S21-090-24",
+    "sku": "BAS-SLV-S21-4_7MM-24IN",
     "shopify_sku": "B32-DMIL-925-090-24",
     "width_mm": "4.7",
     "length_in": 24,
@@ -2433,7 +2433,7 @@
     "list_usd": 279
    },
    {
-    "sku": "BAS-SLV-S21-100-18",
+    "sku": "BAS-SLV-S21-5_1MM-18IN",
     "shopify_sku": "B32-DMIL-925-100-18",
     "width_mm": "5.1",
     "length_in": 18,
@@ -2441,7 +2441,7 @@
     "list_usd": 249
    },
    {
-    "sku": "BAS-SLV-S21-100-20",
+    "sku": "BAS-SLV-S21-5_1MM-20IN",
     "shopify_sku": "B32-DMIL-925-100-20",
     "width_mm": "5.1",
     "length_in": 20,
@@ -2449,7 +2449,7 @@
     "list_usd": 279
    },
    {
-    "sku": "BAS-SLV-S21-100-22",
+    "sku": "BAS-SLV-S21-5_1MM-22IN",
     "shopify_sku": "B32-DMIL-925-100-22",
     "width_mm": "5.1",
     "length_in": 22,
@@ -2457,7 +2457,7 @@
     "list_usd": 301
    },
    {
-    "sku": "BAS-SLV-S21-100-24",
+    "sku": "BAS-SLV-S21-5_1MM-24IN",
     "shopify_sku": "B32-DMIL-925-100-24",
     "width_mm": "5.1",
     "length_in": 24,
@@ -2465,7 +2465,7 @@
     "list_usd": 330
    },
    {
-    "sku": "BAS-SLV-S21-120-18",
+    "sku": "BAS-SLV-S21-6MM-18IN",
     "shopify_sku": "B32-DMIL-925-120-18",
     "width_mm": "6",
     "length_in": 18,
@@ -2473,7 +2473,7 @@
     "list_usd": 338
    },
    {
-    "sku": "BAS-SLV-S21-120-20",
+    "sku": "BAS-SLV-S21-6MM-20IN",
     "shopify_sku": "B32-DMIL-925-120-20",
     "width_mm": "6",
     "length_in": 20,
@@ -2481,7 +2481,7 @@
     "list_usd": 375
    },
    {
-    "sku": "BAS-SLV-S21-120-22",
+    "sku": "BAS-SLV-S21-6MM-22IN",
     "shopify_sku": "B32-DMIL-925-120-22",
     "width_mm": "6",
     "length_in": 22,
@@ -2489,7 +2489,7 @@
     "list_usd": 411
    },
    {
-    "sku": "BAS-SLV-S21-120-24",
+    "sku": "BAS-SLV-S21-6MM-24IN",
     "shopify_sku": "B32-DMIL-925-120-24",
     "width_mm": "6",
     "length_in": 24,
@@ -2562,7 +2562,7 @@
    "mens wrist chain",
    "mens chain bracelet"
   ],
-  "description": "Rope and Bar Link chain bracelet for men in 925 sterling silver, rhodium plated for a bright white finish, made to order in your width and length: 3.8 to 6 mm wide, 7 to 9 inches.\n\nRope and bar, alternating: long polished bar links broken by short sections of diamond-cut rope, so the chain twists and flashes in turns.\n\nWidths and approximate weight (weight grows with length):\n- 3.8 mm: about 9 g at 8 inches\n- 4.7 mm: about 12 g at 8 inches\n- 5.1 mm: about 14 g at 8 inches\n- 6 mm: about 20 g at 8 inches\n\n- Lengths: 7, 8, 9 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Pricing note: the lowest price shown is for the thinnest width (3.8 mm) in the shortest length (7 in). The photos may show a wider chain. Choose your width and length above to see the exact price for that size.\n\nRope and Bar Link chain bracelet for men in 925 sterling silver, rhodium plated for a bright white finish, made to order in your width and length: 3.8 to 6 mm wide, 7 to 9 inches.\n\nRope and bar, alternating: long polished bar links broken by short sections of diamond-cut rope, so the chain twists and flashes in turns.\n\nWidths and approximate weight (weight grows with length):\n- 3.8 mm: about 9 g at 8 inches\n- 4.7 mm: about 12 g at 8 inches\n- 5.1 mm: about 14 g at 8 inches\n- 6 mm: about 20 g at 8 inches\n\n- Lengths: 7, 8, 9 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "moss green",
    "hex": "#3F4A2E"
@@ -2571,7 +2571,7 @@
   "taxonomy_id": 1196,
   "variants": [
    {
-    "sku": "BAS-SLV-S22-080-07",
+    "sku": "BAS-SLV-S22-3_8MM-7IN",
     "shopify_sku": "B32-DMIL-925-080-07",
     "width_mm": "3.8",
     "length_in": 7,
@@ -2579,7 +2579,7 @@
     "list_usd": 73
    },
    {
-    "sku": "BAS-SLV-S22-080-08",
+    "sku": "BAS-SLV-S22-3_8MM-8IN",
     "shopify_sku": "B32-DMIL-925-080-08",
     "width_mm": "3.8",
     "length_in": 8,
@@ -2587,7 +2587,7 @@
     "list_usd": 80
    },
    {
-    "sku": "BAS-SLV-S22-080-09",
+    "sku": "BAS-SLV-S22-3_8MM-9IN",
     "shopify_sku": "B32-DMIL-925-080-09",
     "width_mm": "3.8",
     "length_in": 9,
@@ -2595,7 +2595,7 @@
     "list_usd": 87
    },
    {
-    "sku": "BAS-SLV-S22-090-07",
+    "sku": "BAS-SLV-S22-4_7MM-7IN",
     "shopify_sku": "B32-DMIL-925-090-07",
     "width_mm": "4.7",
     "length_in": 7,
@@ -2603,7 +2603,7 @@
     "list_usd": 87
    },
    {
-    "sku": "BAS-SLV-S22-090-08",
+    "sku": "BAS-SLV-S22-4_7MM-8IN",
     "shopify_sku": "B32-DMIL-925-090-08",
     "width_mm": "4.7",
     "length_in": 8,
@@ -2611,7 +2611,7 @@
     "list_usd": 102
    },
    {
-    "sku": "BAS-SLV-S22-090-09",
+    "sku": "BAS-SLV-S22-4_7MM-9IN",
     "shopify_sku": "B32-DMIL-925-090-09",
     "width_mm": "4.7",
     "length_in": 9,
@@ -2619,7 +2619,7 @@
     "list_usd": 117
    },
    {
-    "sku": "BAS-SLV-S22-100-07",
+    "sku": "BAS-SLV-S22-5_1MM-7IN",
     "shopify_sku": "B32-DMIL-925-100-07",
     "width_mm": "5.1",
     "length_in": 7,
@@ -2627,7 +2627,7 @@
     "list_usd": 102
    },
    {
-    "sku": "BAS-SLV-S22-100-08",
+    "sku": "BAS-SLV-S22-5_1MM-8IN",
     "shopify_sku": "B32-DMIL-925-100-08",
     "width_mm": "5.1",
     "length_in": 8,
@@ -2635,7 +2635,7 @@
     "list_usd": 117
    },
    {
-    "sku": "BAS-SLV-S22-100-09",
+    "sku": "BAS-SLV-S22-5_1MM-9IN",
     "shopify_sku": "B32-DMIL-925-100-09",
     "width_mm": "5.1",
     "length_in": 9,
@@ -2643,7 +2643,7 @@
     "list_usd": 132
    },
    {
-    "sku": "BAS-SLV-S22-120-07",
+    "sku": "BAS-SLV-S22-6MM-7IN",
     "shopify_sku": "B32-DMIL-925-120-07",
     "width_mm": "6",
     "length_in": 7,
@@ -2651,7 +2651,7 @@
     "list_usd": 139
    },
    {
-    "sku": "BAS-SLV-S22-120-08",
+    "sku": "BAS-SLV-S22-6MM-8IN",
     "shopify_sku": "B32-DMIL-925-120-08",
     "width_mm": "6",
     "length_in": 8,
@@ -2659,7 +2659,7 @@
     "list_usd": 161
    },
    {
-    "sku": "BAS-SLV-S22-120-09",
+    "sku": "BAS-SLV-S22-6MM-9IN",
     "shopify_sku": "B32-DMIL-925-120-09",
     "width_mm": "6",
     "length_in": 9,
@@ -2732,7 +2732,7 @@
    "mens bead necklace",
    "silver chain men"
   ],
-  "description": "Moon Cut Bead chain necklace for men in 925 sterling silver, rhodium plated for a bright white finish, made to order in your width and length: 2 to 5 mm wide, 18 to 24 inches.\n\nRound beads cut in bright bands, like the moon in phases, joined by short plain bars. The bead chain, made sharper.\n\nWidths and approximate weight (weight grows with length):\n- 2 mm: about 6 g at 22 inches\n- 2.5 mm: about 8 g at 22 inches\n- 3 mm: about 10 g at 22 inches\n- 4 mm: about 20 g at 22 inches\n- 5 mm: about 23 g at 22 inches\n\n- Lengths: 18, 20, 22, 24 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Pricing note: the lowest price shown is for the thinnest width (2 mm) in the shortest length (18 in). The photos may show a wider chain. Choose your width and length above to see the exact price for that size.\n\nMoon Cut Bead chain necklace for men in 925 sterling silver, rhodium plated for a bright white finish, made to order in your width and length: 2 to 5 mm wide, 18 to 24 inches.\n\nRound beads cut in bright bands, like the moon in phases, joined by short plain bars. The bead chain, made sharper.\n\nWidths and approximate weight (weight grows with length):\n- 2 mm: about 6 g at 22 inches\n- 2.5 mm: about 8 g at 22 inches\n- 3 mm: about 10 g at 22 inches\n- 4 mm: about 20 g at 22 inches\n- 5 mm: about 23 g at 22 inches\n\n- Lengths: 18, 20, 22, 24 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "deep plum",
    "hex": "#40243A"
@@ -2741,7 +2741,7 @@
   "taxonomy_id": 1221,
   "variants": [
    {
-    "sku": "BAS-SLV-S23-200-18",
+    "sku": "BAS-SLV-S23-2MM-18IN",
     "shopify_sku": "B32-MOON-925-200-18",
     "width_mm": "2",
     "length_in": 18,
@@ -2749,7 +2749,7 @@
     "list_usd": 51
    },
    {
-    "sku": "BAS-SLV-S23-200-20",
+    "sku": "BAS-SLV-S23-2MM-20IN",
     "shopify_sku": "B32-MOON-925-200-20",
     "width_mm": "2",
     "length_in": 20,
@@ -2757,7 +2757,7 @@
     "list_usd": 58
    },
    {
-    "sku": "BAS-SLV-S23-200-22",
+    "sku": "BAS-SLV-S23-2MM-22IN",
     "shopify_sku": "B32-MOON-925-200-22",
     "width_mm": "2",
     "length_in": 22,
@@ -2765,7 +2765,7 @@
     "list_usd": 58
    },
    {
-    "sku": "BAS-SLV-S23-200-24",
+    "sku": "BAS-SLV-S23-2MM-24IN",
     "shopify_sku": "B32-MOON-925-200-24",
     "width_mm": "2",
     "length_in": 24,
@@ -2773,7 +2773,7 @@
     "list_usd": 65
    },
    {
-    "sku": "BAS-SLV-S23-250-18",
+    "sku": "BAS-SLV-S23-2_5MM-18IN",
     "shopify_sku": "B32-MOON-925-250-18",
     "width_mm": "2.5",
     "length_in": 18,
@@ -2781,7 +2781,7 @@
     "list_usd": 58
    },
    {
-    "sku": "BAS-SLV-S23-250-20",
+    "sku": "BAS-SLV-S23-2_5MM-20IN",
     "shopify_sku": "B32-MOON-925-250-20",
     "width_mm": "2.5",
     "length_in": 20,
@@ -2789,7 +2789,7 @@
     "list_usd": 65
    },
    {
-    "sku": "BAS-SLV-S23-250-22",
+    "sku": "BAS-SLV-S23-2_5MM-22IN",
     "shopify_sku": "B32-MOON-925-250-22",
     "width_mm": "2.5",
     "length_in": 22,
@@ -2797,7 +2797,7 @@
     "list_usd": 73
    },
    {
-    "sku": "BAS-SLV-S23-250-24",
+    "sku": "BAS-SLV-S23-2_5MM-24IN",
     "shopify_sku": "B32-MOON-925-250-24",
     "width_mm": "2.5",
     "length_in": 24,
@@ -2805,7 +2805,7 @@
     "list_usd": 73
    },
    {
-    "sku": "BAS-SLV-S23-300-18",
+    "sku": "BAS-SLV-S23-3MM-18IN",
     "shopify_sku": "B32-MOON-925-300-18",
     "width_mm": "3",
     "length_in": 18,
@@ -2813,7 +2813,7 @@
     "list_usd": 73
    },
    {
-    "sku": "BAS-SLV-S23-300-20",
+    "sku": "BAS-SLV-S23-3MM-20IN",
     "shopify_sku": "B32-MOON-925-300-20",
     "width_mm": "3",
     "length_in": 20,
@@ -2821,7 +2821,7 @@
     "list_usd": 80
    },
    {
-    "sku": "BAS-SLV-S23-300-22",
+    "sku": "BAS-SLV-S23-3MM-22IN",
     "shopify_sku": "B32-MOON-925-300-22",
     "width_mm": "3",
     "length_in": 22,
@@ -2829,7 +2829,7 @@
     "list_usd": 87
    },
    {
-    "sku": "BAS-SLV-S23-300-24",
+    "sku": "BAS-SLV-S23-3MM-24IN",
     "shopify_sku": "B32-MOON-925-300-24",
     "width_mm": "3",
     "length_in": 24,
@@ -2837,7 +2837,7 @@
     "list_usd": 87
    },
    {
-    "sku": "BAS-SLV-S23-400-18",
+    "sku": "BAS-SLV-S23-4MM-18IN",
     "shopify_sku": "B32-MOON-925-400-18",
     "width_mm": "4",
     "length_in": 18,
@@ -2845,7 +2845,7 @@
     "list_usd": 139
    },
    {
-    "sku": "BAS-SLV-S23-400-20",
+    "sku": "BAS-SLV-S23-4MM-20IN",
     "shopify_sku": "B32-MOON-925-400-20",
     "width_mm": "4",
     "length_in": 20,
@@ -2853,7 +2853,7 @@
     "list_usd": 146
    },
    {
-    "sku": "BAS-SLV-S23-400-22",
+    "sku": "BAS-SLV-S23-4MM-22IN",
     "shopify_sku": "B32-MOON-925-400-22",
     "width_mm": "4",
     "length_in": 22,
@@ -2861,7 +2861,7 @@
     "list_usd": 161
    },
    {
-    "sku": "BAS-SLV-S23-400-24",
+    "sku": "BAS-SLV-S23-4MM-24IN",
     "shopify_sku": "B32-MOON-925-400-24",
     "width_mm": "4",
     "length_in": 24,
@@ -2869,7 +2869,7 @@
     "list_usd": 176
    },
    {
-    "sku": "BAS-SLV-S23-500-18",
+    "sku": "BAS-SLV-S23-5MM-18IN",
     "shopify_sku": "B32-MOON-925-500-18",
     "width_mm": "5",
     "length_in": 18,
@@ -2877,7 +2877,7 @@
     "list_usd": 154
    },
    {
-    "sku": "BAS-SLV-S23-500-20",
+    "sku": "BAS-SLV-S23-5MM-20IN",
     "shopify_sku": "B32-MOON-925-500-20",
     "width_mm": "5",
     "length_in": 20,
@@ -2885,7 +2885,7 @@
     "list_usd": 168
    },
    {
-    "sku": "BAS-SLV-S23-500-22",
+    "sku": "BAS-SLV-S23-5MM-22IN",
     "shopify_sku": "B32-MOON-925-500-22",
     "width_mm": "5",
     "length_in": 22,
@@ -2893,7 +2893,7 @@
     "list_usd": 183
    },
    {
-    "sku": "BAS-SLV-S23-500-24",
+    "sku": "BAS-SLV-S23-5MM-24IN",
     "shopify_sku": "B32-MOON-925-500-24",
     "width_mm": "5",
     "length_in": 24,
@@ -2966,7 +2966,7 @@
    "mens bead bracelet",
    "mens wrist chain"
   ],
-  "description": "Moon Cut Bead chain bracelet for men in 925 sterling silver, rhodium plated for a bright white finish, made to order in your width and length: 2 to 5 mm wide, 7 to 9 inches.\n\nRound beads cut in bright bands, like the moon in phases, joined by short plain bars. The bead chain, made sharper.\n\nWidths and approximate weight (weight grows with length):\n- 2 mm: about 2 g at 8 inches\n- 2.5 mm: about 3 g at 8 inches\n- 3 mm: about 3 g at 8 inches\n- 4 mm: about 7 g at 8 inches\n- 5 mm: about 8 g at 8 inches\n\n- Lengths: 7, 8, 9 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our bench in New Jersey and shipped within 2 business days, free US shipping, gift box included.",
+  "description": "Pricing note: the lowest price shown is for the thinnest width (2 mm) in the shortest length (7 in). The photos may show a wider chain. Choose your width and length above to see the exact price for that size.\n\nMoon Cut Bead chain bracelet for men in 925 sterling silver, rhodium plated for a bright white finish, made to order in your width and length: 2 to 5 mm wide, 7 to 9 inches.\n\nRound beads cut in bright bands, like the moon in phases, joined by short plain bars. The bead chain, made sharper.\n\nWidths and approximate weight (weight grows with length):\n- 2 mm: about 2 g at 8 inches\n- 2.5 mm: about 3 g at 8 inches\n- 3 mm: about 3 g at 8 inches\n- 4 mm: about 7 g at 8 inches\n- 5 mm: about 8 g at 8 inches\n\n- Lengths: 7, 8, 9 inches, measured end to end with the clasp.\n- Lobster clasp, stamped 925.\n- No stones.\n- The rhodium finish can soften with years of wear and can be re-plated by any jeweler.\n- Care: wipe after wearing; keep away from perfume, chlorine and saltwater.\n- Made to order at our New Jersey bench; processing is 3 to 5 days. Gift box included.",
   "world": {
    "name": "cobalt night",
    "hex": "#1C2E5A"
@@ -2975,7 +2975,7 @@
   "taxonomy_id": 1196,
   "variants": [
    {
-    "sku": "BAS-SLV-S24-200-07",
+    "sku": "BAS-SLV-S24-2MM-7IN",
     "shopify_sku": "B32-MOON-925-200-07",
     "width_mm": "2",
     "length_in": 7,
@@ -2983,7 +2983,7 @@
     "list_usd": 28
    },
    {
-    "sku": "BAS-SLV-S24-200-08",
+    "sku": "BAS-SLV-S24-2MM-8IN",
     "shopify_sku": "B32-MOON-925-200-08",
     "width_mm": "2",
     "length_in": 8,
@@ -2991,7 +2991,7 @@
     "list_usd": 28
    },
    {
-    "sku": "BAS-SLV-S24-200-09",
+    "sku": "BAS-SLV-S24-2MM-9IN",
     "shopify_sku": "B32-MOON-925-200-09",
     "width_mm": "2",
     "length_in": 9,
@@ -2999,7 +2999,7 @@
     "list_usd": 36
    },
    {
-    "sku": "BAS-SLV-S24-250-07",
+    "sku": "BAS-SLV-S24-2_5MM-7IN",
     "shopify_sku": "B32-MOON-925-250-07",
     "width_mm": "2.5",
     "length_in": 7,
@@ -3007,7 +3007,7 @@
     "list_usd": 28
    },
    {
-    "sku": "BAS-SLV-S24-250-08",
+    "sku": "BAS-SLV-S24-2_5MM-8IN",
     "shopify_sku": "B32-MOON-925-250-08",
     "width_mm": "2.5",
     "length_in": 8,
@@ -3015,7 +3015,7 @@
     "list_usd": 36
    },
    {
-    "sku": "BAS-SLV-S24-250-09",
+    "sku": "BAS-SLV-S24-2_5MM-9IN",
     "shopify_sku": "B32-MOON-925-250-09",
     "width_mm": "2.5",
     "length_in": 9,
@@ -3023,7 +3023,7 @@
     "list_usd": 36
    },
    {
-    "sku": "BAS-SLV-S24-300-07",
+    "sku": "BAS-SLV-S24-3MM-7IN",
     "shopify_sku": "B32-MOON-925-300-07",
     "width_mm": "3",
     "length_in": 7,
@@ -3031,7 +3031,7 @@
     "list_usd": 36
    },
    {
-    "sku": "BAS-SLV-S24-300-08",
+    "sku": "BAS-SLV-S24-3MM-8IN",
     "shopify_sku": "B32-MOON-925-300-08",
     "width_mm": "3",
     "length_in": 8,
@@ -3039,7 +3039,7 @@
     "list_usd": 36
    },
    {
-    "sku": "BAS-SLV-S24-300-09",
+    "sku": "BAS-SLV-S24-3MM-9IN",
     "shopify_sku": "B32-MOON-925-300-09",
     "width_mm": "3",
     "length_in": 9,
@@ -3047,7 +3047,7 @@
     "list_usd": 43
    },
    {
-    "sku": "BAS-SLV-S24-400-07",
+    "sku": "BAS-SLV-S24-4MM-7IN",
     "shopify_sku": "B32-MOON-925-400-07",
     "width_mm": "4",
     "length_in": 7,
@@ -3055,7 +3055,7 @@
     "list_usd": 58
    },
    {
-    "sku": "BAS-SLV-S24-400-08",
+    "sku": "BAS-SLV-S24-4MM-8IN",
     "shopify_sku": "B32-MOON-925-400-08",
     "width_mm": "4",
     "length_in": 8,
@@ -3063,7 +3063,7 @@
     "list_usd": 65
    },
    {
-    "sku": "BAS-SLV-S24-400-09",
+    "sku": "BAS-SLV-S24-4MM-9IN",
     "shopify_sku": "B32-MOON-925-400-09",
     "width_mm": "4",
     "length_in": 9,
@@ -3071,7 +3071,7 @@
     "list_usd": 73
    },
    {
-    "sku": "BAS-SLV-S24-500-07",
+    "sku": "BAS-SLV-S24-5MM-7IN",
     "shopify_sku": "B32-MOON-925-500-07",
     "width_mm": "5",
     "length_in": 7,
@@ -3079,7 +3079,7 @@
     "list_usd": 65
    },
    {
-    "sku": "BAS-SLV-S24-500-08",
+    "sku": "BAS-SLV-S24-5MM-8IN",
     "shopify_sku": "B32-MOON-925-500-08",
     "width_mm": "5",
     "length_in": 8,
@@ -3087,7 +3087,7 @@
     "list_usd": 73
    },
    {
-    "sku": "BAS-SLV-S24-500-09",
+    "sku": "BAS-SLV-S24-5MM-9IN",
     "shopify_sku": "B32-MOON-925-500-09",
     "width_mm": "5",
     "length_in": 9,
