@@ -1,4 +1,65 @@
 {
+ "S07": {
+  "listing_id": "4639377868",
+  "change": "chn_01M9R52V9SDKND08QNH8J8S39H",
+  "images_ordered": true
+ },
+ "S08": {
+  "listing_id": "4639384915",
+  "change": "chn_01M9R548PKJB7GM0YSXDDM8KGX",
+  "images_ordered": true
+ },
+ "S09": {
+  "listing_id": "4639378840",
+  "change": "chn_01M9R55BS6R3001WHEBYPNWMSA",
+  "images_ordered": true
+ },
+ "S10": {
+  "listing_id": "4639385779",
+  "change": "chn_01M9R56HXV2HR0Y1E0KXPJHA2T",
+  "images_ordered": true
+ },
+ "S11": {
+  "listing_id": "4639386203",
+  "change": "chn_01M9R57N30G0F7S2BAW3E2QZF9",
+  "images_ordered": true
+ },
+ "S12": {
+  "listing_id": "4639379988",
+  "change": "chn_01M9R58P0REQE33JRBTF2J25FJ",
+  "images_ordered": true,
+  "note": "Etsy description says \"Thin enough to stack, solid enough to wear alone.\" (catalog line mentions a pendant, wrong for a bracelet)"
+ },
+ "S13": {
+  "listing_id": "4639380568",
+  "change": "chn_01M9R5A67C1PW0KP4SFPHG7A1H",
+  "images_ordered": true
+ },
+ "S14": {
+  "listing_id": "4639387499",
+  "change": "chn_01M9R5B6XFV10NGZCCA8C84VWZ",
+  "images_ordered": true
+ },
+ "S15": {
+  "listing_id": "4639387831",
+  "change": "chn_01M9R5C2Z1ABRTGRDK98YWQRRC",
+  "images_ordered": true
+ },
+ "S16": {
+  "listing_id": "4639388237",
+  "change": "chn_01M9R5D46386DJZY2F46S4RFDX",
+  "images_ordered": true
+ },
+ "S17": {
+  "listing_id": "4639388619",
+  "change": "chn_01M9R5E3VHQ9VJN964YC81VW24",
+  "images_ordered": true
+ },
+ "S18": {
+  "listing_id": "4639382370",
+  "change": "chn_01M9R5F2GWFVPRWDSKNDAPEH7W",
+  "images_ordered": true
+ },
  "S19": {
   "listing_id": "4639378745",
   "change": "chn_01M9R4J8A6X9KB05RTTA1KGJ1Y",
@@ -26,6 +87,7 @@
  },
  "S24": {
   "listing_id": "4639374682",
-  "change": "chn_01M9R4S4AKA1BXQF6J8JYQ2Q9W"
+  "change": "chn_01M9R4S4AKA1BXQF6J8JYQ2Q9W",
+  "images_ordered": true
  }
 }

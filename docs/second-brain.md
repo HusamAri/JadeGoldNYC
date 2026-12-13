@@ -2251,6 +2251,16 @@ repodaki hedefidir.
   yazım tek çağrıda `remove` + `add`. Eski videoların 14'ü de 5 sn'lik fotoğraf slaytıydı; "en iyi satanın videosu
   dokunulmaz" varsayımı yerine önce eski videoyu izlemek değişimi kolay karar yaptı.
 
+- **Paralel ajanlara aynı brief'i vermek aynı ŞEMAYI vermez; ortak dosyanın biçimini kelimeyle değil örnekle sabitle (2026-12-13, gümüş zincir 2. tur, 18 taslak):**
+  Üç ajan 180 görsel ve 18 videoyu tek brief'ten üretti; ikisi `job.json`'da slot'u `"01 hero"`, biri `"01"` yazdı ve payload
+  üreteci altı listing'de `KeyError` ile durdu (Etsy'ye bir şey gitmeden). Düzeltme eşleşmeyi iki haneli öneke indirmek oldu.
+  Aynı turda kendi prompt kusurum: bileklik 04 karesi ("bilek kaidenin arkasından yükselir") dokuz bileklikten altısında eli
+  kaidenin içindeki delikten çıkardı; kare Etsy'ye konmadı. Kredi kuralı (tek üretim, yeniden çekim yok) altında zayıf kare
+  düzeltilmez, galeriden çıkarılır (`exclude_slots`), kusurlu video kesimi kırpılır (S20, S14: 0 kredi). Kural: (1) birden çok
+  ajanın yazacağı dosya için brief'e doldurulmuş bir örnek koy; (2) tüketici kod biçim farkına dayanıklı olsun ve tanımadığı
+  değerde dursun; (3) seri prompt'ta bir pozu ürün tipi başına birer kareyle okumadan 9 listing'e yayma; (4) Alura create
+  görselleri hâlâ sırasız yüklüyor: 18/18 taslakta `image_changes.order` gerekti, alt metin kareyi tanımanın tek yolu.
+
 ## Ürün/UX dersleri
 
 - **Aksiyon sinyali ana sayfada flaglenir (2026-07):** Kullanıcının aksiyon alması
