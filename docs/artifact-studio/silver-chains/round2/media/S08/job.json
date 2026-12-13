@@ -1,0 +1,149 @@
+{
+ "id": "S08",
+ "model": "MCUB",
+ "piece": "bracelet",
+ "reference_media_ids": {
+  "macro": "870523be-d071-424e-a355-6eabe7149537",
+  "whole": "ce436bd2-f339-4664-81eb-811ece41fe6c"
+ },
+ "image_params": {
+  "model": "nano_banana_2",
+  "resolution": "2k",
+  "aspect_ratio": "1:1",
+  "count": 1,
+  "use_unlim": false
+ },
+ "frames": [
+  {
+   "slot": "01",
+   "job_id": "421c12dd-5f46-4827-bb79-2b4069c9f9a7",
+   "file": "public/artifact/silver/S08/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/782d9b09-85b7-4237-937f-d80eae7cb743.jpg",
+   "media_id": "782d9b09-85b7-4237-937f-d80eae7cb743",
+   "md5": "73bd18f6678b8b463a688a27d9576dd6",
+   "qa": "ok"
+  },
+  {
+   "slot": "02",
+   "job_id": "d12971a8-eb29-41bd-a0ca-3f1489495afc",
+   "file": "public/artifact/silver/S08/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/f93d342a-ea37-41b1-9c8a-6454a14c17e5.jpg",
+   "media_id": "f93d342a-ea37-41b1-9c8a-6454a14c17e5",
+   "md5": "7a1531225e6b46824a654520ec169e93",
+   "qa": "ok"
+  },
+  {
+   "slot": "03",
+   "job_id": "a89ea0b9-da60-4386-92a0-827bfc539b0e",
+   "file": "public/artifact/silver/S08/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/8f24e559-5eb2-4631-8bea-dd3bdb015e64.jpg",
+   "media_id": "8f24e559-5eb2-4631-8bea-dd3bdb015e64",
+   "md5": "2fb25d3cfcbf1cde0c3c5c7ecabcf95a",
+   "qa": "ok"
+  },
+  {
+   "slot": "04",
+   "job_id": "ce148001-79a4-410d-a4a1-d45da3ee2f62",
+   "file": "public/artifact/silver/S08/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/966e522c-aaff-4173-adbf-fc3478c1aac3.jpg",
+   "media_id": "966e522c-aaff-4173-adbf-fc3478c1aac3",
+   "md5": "98d3b409d7f4ebc8ea27d6e6cc57e8a3",
+   "qa": "flaw: hand rises out of a hole in the plinth, lighter skin tone than other frames"
+  },
+  {
+   "slot": "05",
+   "job_id": "c9591009-128f-4516-96b3-982a709eaa49",
+   "file": "public/artifact/silver/S08/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/6568a153-4973-44c8-8e31-8de5ee8251b3.jpg",
+   "media_id": "6568a153-4973-44c8-8e31-8de5ee8251b3",
+   "md5": "febc0f9d671fee49db0c0ff2b2c866c3",
+   "qa": "minor: no clasp or ends visible"
+  },
+  {
+   "slot": "06",
+   "job_id": "d22fd9b0-d8a0-4800-ab15-619db993df8b",
+   "file": "public/artifact/silver/S08/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/8b31c1aa-b75f-41c7-a281-c553019ad803.jpg",
+   "media_id": "8b31c1aa-b75f-41c7-a281-c553019ad803",
+   "md5": "5859ee8dfbc834543bcb56d189a8faf3",
+   "qa": "ok"
+  },
+  {
+   "slot": "07",
+   "job_id": "a452f49d-e2d0-48af-980a-0fe4bbce06d7",
+   "file": "public/artifact/silver/S08/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/e2e721c1-ab77-4705-9079-c5ff3d5bd72e.jpg",
+   "media_id": "e2e721c1-ab77-4705-9079-c5ff3d5bd72e",
+   "md5": "00766ec14d597c81d696bb2afeff98cb",
+   "qa": "ok"
+  },
+  {
+   "slot": "08",
+   "job_id": "04cd1fe3-1c87-403d-a1c5-d691663e2d7e",
+   "file": "public/artifact/silver/S08/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/291ed6bd-371e-405e-8491-e10d8d972553.jpg",
+   "media_id": "291ed6bd-371e-405e-8491-e10d8d972553",
+   "md5": "66235fc1810a1289e5df567a524c28d8",
+   "qa": "flaw: chain coiled in two or more loops in the gift box, reads necklace length"
+  },
+  {
+   "slot": "09",
+   "job_id": "aca8ecae-8ab2-4410-abb3-cf3cf0300513",
+   "file": "public/artifact/silver/S08/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/137bbfb5-3f47-4e05-8242-13b8405d9ae5.jpg",
+   "media_id": "137bbfb5-3f47-4e05-8242-13b8405d9ae5",
+   "md5": "856f9c8160806f5ef42f5c8cf02d609f",
+   "qa": "ok"
+  },
+  {
+   "slot": "10",
+   "job_id": "bdc6e12b-41db-407b-8bba-527bc3f1f6cb",
+   "file": "public/artifact/silver/S08/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/18151a99-395f-482f-92e3-6263008bdd43.jpg",
+   "media_id": "18151a99-395f-482f-92e3-6263008bdd43",
+   "md5": "c405b3b32c17327b83457096cce08f3b",
+   "qa": "ok"
+  }
+ ],
+ "video": {
+  "job_id": "db416044-8b34-401d-aac0-bffad623ab4c",
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "duration": 10,
+   "aspect_ratio": "1:1",
+   "generate_audio": false,
+   "resolution": "720p",
+   "count": 1,
+   "use_unlim": false,
+   "reference_frames": [
+    "01",
+    "06",
+    "02"
+   ]
+  },
+  "file": "docs/artifact-studio/silver-chains/round2/media/S08/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/bebbb4d1-908d-4d26-a68c-2263a62785e4.mp4",
+  "media_id": "bebbb4d1-908d-4d26-a68c-2263a62785e4",
+  "md5": "45fedced0d557ea89d01bd067ff63307",
+  "cuts_s": [
+   0,
+   2.5,
+   5.0,
+   7.5,
+   10.0
+  ],
+  "qa": "pass: four cuts, same chain, no text; minor: cut 3 (5.0-7.5 s) shows lower face above the chin"
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": [
+  "04: flaw: hand rises out of a hole in the plinth, lighter skin tone than other frames",
+  "05: minor: no clasp or ends visible",
+  "08: flaw: chain coiled in two or more loops in the gift box, reads necklace length",
+  "video: cut 3 (5.0-7.5 s) shows lower face above the chin"
+ ]
+}

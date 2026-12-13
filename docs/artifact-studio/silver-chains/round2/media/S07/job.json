@@ -1,0 +1,147 @@
+{
+ "id": "S07",
+ "model": "MCUB",
+ "piece": "necklace",
+ "reference_media_ids": {
+  "macro": "870523be-d071-424e-a355-6eabe7149537",
+  "whole": "ce436bd2-f339-4664-81eb-811ece41fe6c"
+ },
+ "image_params": {
+  "model": "nano_banana_2",
+  "resolution": "2k",
+  "aspect_ratio": "1:1",
+  "count": 1,
+  "use_unlim": false
+ },
+ "frames": [
+  {
+   "slot": "01",
+   "job_id": "16955d06-ab9e-4263-bbfb-ce4ddaad1bd6",
+   "file": "public/artifact/silver/S07/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/cf5ae7fd-66cc-4eee-aece-919dcf4ae116.jpg",
+   "media_id": "cf5ae7fd-66cc-4eee-aece-919dcf4ae116",
+   "md5": "29355dfa1017be827d2145ac8cb765bb",
+   "qa": "flaw: chain coiled in two concentric loops instead of one closed oval (one piece, clasp visible, black slate)"
+  },
+  {
+   "slot": "02",
+   "job_id": "8a8bbebc-cc8f-4cb5-9940-1f778ccaa723",
+   "file": "public/artifact/silver/S07/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/e385e3e4-6b9a-4ddc-b00e-7a36cf33eb73.jpg",
+   "media_id": "e385e3e4-6b9a-4ddc-b00e-7a36cf33eb73",
+   "md5": "bb1da34b255f4371ac30c98999e8dd15",
+   "qa": "ok"
+  },
+  {
+   "slot": "03",
+   "job_id": "f223d2ff-7843-4b0b-a1bc-9fc4cf8a8d4c",
+   "file": "public/artifact/silver/S07/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/7ffd71f7-ce2a-487c-9918-52e0b61fc26b.jpg",
+   "media_id": "7ffd71f7-ce2a-487c-9918-52e0b61fc26b",
+   "md5": "d9450195918f5ce408b14b5b7e1fdbf7",
+   "qa": "ok"
+  },
+  {
+   "slot": "04",
+   "job_id": "af1ac64c-6f5e-4dac-a547-c24eee2c64e5",
+   "file": "public/artifact/silver/S07/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/46363d87-23cc-4cd7-82a4-f8e09e3e156e.jpg",
+   "media_id": "46363d87-23cc-4cd7-82a4-f8e09e3e156e",
+   "md5": "d8f2678de69f6677c313119cd51c6e8e",
+   "qa": "ok"
+  },
+  {
+   "slot": "05",
+   "job_id": "6761a137-4a13-4e2f-b70b-d5bc5531839f",
+   "file": "public/artifact/silver/S07/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/6ad57fb4-512a-4e63-bc06-566a5c0679a5.jpg",
+   "media_id": "6ad57fb4-512a-4e63-bc06-566a5c0679a5",
+   "md5": "9e3690e61074029a0f50ca96cae1c6d0",
+   "qa": "minor: chain laid in three passes across the fingers (one chain, five fingers)"
+  },
+  {
+   "slot": "06",
+   "job_id": "5fc0e5b5-36fa-48a1-9b8f-aa57a675f855",
+   "file": "public/artifact/silver/S07/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/7d77efac-c0e2-4245-9843-2870f6a39664.jpg",
+   "media_id": "7d77efac-c0e2-4245-9843-2870f6a39664",
+   "md5": "3c1c2cabb1f85fcf75dad5abab8ca183",
+   "qa": "ok"
+  },
+  {
+   "slot": "07",
+   "job_id": "27c5cf46-02b8-49bd-8d80-c252031abb47",
+   "file": "public/artifact/silver/S07/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/e3e76c52-7c8d-4b06-882f-aa033e1bbf26.jpg",
+   "media_id": "e3e76c52-7c8d-4b06-882f-aa033e1bbf26",
+   "md5": "55a6caeb25abeb0bbb787977b964cd08",
+   "qa": "ok"
+  },
+  {
+   "slot": "08",
+   "job_id": "8f970d25-5ac2-4f16-9117-8619ab9f3df9",
+   "file": "public/artifact/silver/S07/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/bc63aa8c-8706-48fe-8754-a86bb8919277.jpg",
+   "media_id": "bc63aa8c-8706-48fe-8754-a86bb8919277",
+   "md5": "c9dbe53500e2e88553a03e9d5dd22584",
+   "qa": "ok"
+  },
+  {
+   "slot": "09",
+   "job_id": "6f8f95da-a883-4e6f-951c-89eb7e76f2ab",
+   "file": "public/artifact/silver/S07/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/bcd89035-4faf-4335-92b9-c44bd3e31cb1.jpg",
+   "media_id": "bcd89035-4faf-4335-92b9-c44bd3e31cb1",
+   "md5": "15625fbaf89aff3d11095f45bd64dd1d",
+   "qa": "ok"
+  },
+  {
+   "slot": "10",
+   "job_id": "24212dd5-7182-433c-a2f0-558bdeab416f",
+   "file": "public/artifact/silver/S07/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/8ebd22cc-b9e6-43dc-a459-5aa8377ceb67.jpg",
+   "media_id": "8ebd22cc-b9e6-43dc-a459-5aa8377ceb67",
+   "md5": "88ae32f7327d307e40dd94b0c64cc704",
+   "qa": "ok"
+  }
+ ],
+ "video": {
+  "job_id": "75c24a75-2377-4897-bea3-b4ed56947947",
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "duration": 10,
+   "aspect_ratio": "1:1",
+   "generate_audio": false,
+   "resolution": "720p",
+   "count": 1,
+   "use_unlim": false,
+   "reference_frames": [
+    "01",
+    "06",
+    "02"
+   ]
+  },
+  "file": "docs/artifact-studio/silver-chains/round2/media/S07/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/c0fe99c5-c6c8-4c7d-8520-2440f2f31fa3.mp4",
+  "media_id": "c0fe99c5-c6c8-4c7d-8520-2440f2f31fa3",
+  "md5": "a7b837188d801b6c168bae91878c6339",
+  "cuts_s": [
+   0,
+   2.5,
+   5.0,
+   7.5,
+   10.0
+  ],
+  "qa": "pass: four cuts, same curb chain, no text"
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": [
+  "01: flaw: chain coiled in two concentric loops instead of one closed oval (one piece, clasp visible, black slate)",
+  "05: minor: chain laid in three passes across the fingers (one chain, five fingers)"
+ ]
+}

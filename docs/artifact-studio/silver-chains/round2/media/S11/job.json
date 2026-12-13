@@ -1,0 +1,150 @@
+{
+ "id": "S11",
+ "model": "BOXC",
+ "piece": "necklace",
+ "reference_media_ids": {
+  "macro": "bfccf7ba-4f0d-44be-b7dd-7cb3176ed8f8",
+  "whole": "2559f578-5f76-474c-90d9-69809467107f"
+ },
+ "image_params": {
+  "model": "nano_banana_2",
+  "resolution": "2k",
+  "aspect_ratio": "1:1",
+  "count": 1,
+  "use_unlim": false
+ },
+ "frames": [
+  {
+   "slot": "01",
+   "job_id": "d691ad08-08b8-41f5-93f7-fbf66c296b86",
+   "file": "public/artifact/silver/S11/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/1649371b-f7cb-4c8d-b2ce-9c4b9610ce82.jpg",
+   "media_id": "1649371b-f7cb-4c8d-b2ce-9c4b9610ce82",
+   "md5": "6016dededf0459e68f07cc3344263e43",
+   "qa": "flaw: hero is one small oval, reads bracelet length"
+  },
+  {
+   "slot": "02",
+   "job_id": "d7934826-b785-4443-b70f-2f451cc69b48",
+   "file": "public/artifact/silver/S11/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/3a0876a9-a604-4d8a-84e2-e55941bfb024.jpg",
+   "media_id": "3a0876a9-a604-4d8a-84e2-e55941bfb024",
+   "md5": "9d6611865bc32cee091bd2f56d44f968",
+   "qa": "ok"
+  },
+  {
+   "slot": "03",
+   "job_id": "d1dd7a5a-ebe4-44c2-a804-2666040ec9d4",
+   "file": "public/artifact/silver/S11/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/e9aa0cfc-e071-4ed2-b4ef-b0076ea859c8.jpg",
+   "media_id": "e9aa0cfc-e071-4ed2-b4ef-b0076ea859c8",
+   "md5": "27a80007e92b4823c74b8dc424e461d8",
+   "qa": "ok"
+  },
+  {
+   "slot": "04",
+   "job_id": "395e6ab9-ef0e-4b40-ad2c-7106ea0a3643",
+   "file": "public/artifact/silver/S11/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/e041f7bf-9518-4f96-bf6c-c9e2903a6326.jpg",
+   "media_id": "e041f7bf-9518-4f96-bf6c-c9e2903a6326",
+   "md5": "0e0acf35c01b2e0470251152d75f0f80",
+   "qa": "ok"
+  },
+  {
+   "slot": "05",
+   "job_id": "08042a73-da5a-4dd6-aeec-b4f3b0f9ff7b",
+   "file": "public/artifact/silver/S11/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/b7c8b5c1-38cd-479b-84c8-4329d0779b20.jpg",
+   "media_id": "b7c8b5c1-38cd-479b-84c8-4329d0779b20",
+   "md5": "1cf64455db6d2d00b473373c78a2a225",
+   "qa": "minor: 925 stamp readable outside frame 09"
+  },
+  {
+   "slot": "06",
+   "job_id": "8e397c37-8d59-4b59-8937-c6f509f64e09",
+   "file": "public/artifact/silver/S11/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/b8d015a7-7417-434e-a462-64d8e8fa599e.jpg",
+   "media_id": "b8d015a7-7417-434e-a462-64d8e8fa599e",
+   "md5": "07add1f13dcd58809877e9d2d52364d4",
+   "qa": "ok"
+  },
+  {
+   "slot": "07",
+   "job_id": "8309dd6f-910f-4545-a00b-8e6376a03db2",
+   "file": "public/artifact/silver/S11/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/d688fc64-5796-4731-a2f9-30e09d48e6a1.jpg",
+   "media_id": "d688fc64-5796-4731-a2f9-30e09d48e6a1",
+   "md5": "88ec3d3fa21d5e3ff2d89d5924df528c",
+   "qa": "minor: 925 stamp readable outside frame 09"
+  },
+  {
+   "slot": "08",
+   "job_id": "8dfc84a5-1f9b-4abd-bc22-038650df1dec",
+   "file": "public/artifact/silver/S11/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/336f9bb1-f907-4b5a-a6e2-396505da68f6.jpg",
+   "media_id": "336f9bb1-f907-4b5a-a6e2-396505da68f6",
+   "md5": "ed9cb6560f036039e53d0d4741cb31c4",
+   "qa": "minor: 925 stamps readable outside frame 09"
+  },
+  {
+   "slot": "09",
+   "job_id": "3e063807-bf0c-4f72-b3f9-441caa5abca6",
+   "file": "public/artifact/silver/S11/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/d19b7292-ffaf-4f55-bcee-781b903cd047.jpg",
+   "media_id": "d19b7292-ffaf-4f55-bcee-781b903cd047",
+   "md5": "8f17d8a8569d3547ec725a0e9c0004db",
+   "qa": "ok"
+  },
+  {
+   "slot": "10",
+   "job_id": "06781f36-9e7e-43c6-9b41-b1af91020754",
+   "file": "public/artifact/silver/S11/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/8acc0f77-6bfe-47a9-ba22-5e356ad41f2e.jpg",
+   "media_id": "8acc0f77-6bfe-47a9-ba22-5e356ad41f2e",
+   "md5": "6120573792c03cdcdbad2a4bf06b2cf3",
+   "qa": "ok"
+  }
+ ],
+ "video": {
+  "job_id": "9a461061-ad69-4caa-9b46-c43305505888",
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "duration": 10,
+   "aspect_ratio": "1:1",
+   "generate_audio": false,
+   "resolution": "720p",
+   "count": 1,
+   "use_unlim": false,
+   "reference_frames": [
+    "01",
+    "06",
+    "02"
+   ]
+  },
+  "file": "docs/artifact-studio/silver-chains/round2/media/S11/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/96b8c731-9b84-4379-86e2-e86fdb53928c.mp4",
+  "media_id": "96b8c731-9b84-4379-86e2-e86fdb53928c",
+  "md5": "5232d2f9a413b03edb8cffcacbe3304b",
+  "cuts_s": [
+   0,
+   2.5,
+   5.0,
+   7.5,
+   10.0
+  ],
+  "qa": "pass: four cuts, same box chain, no text; minor: flat lay in cut 2 (2.5-5.0 s) is a small circle that reads bracelet length"
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": [
+  "01: flaw: hero is one small oval, reads bracelet length",
+  "05: minor: 925 stamp readable outside frame 09",
+  "07: minor: 925 stamp readable outside frame 09",
+  "08: minor: 925 stamps readable outside frame 09",
+  "video: flat lay in cut 2 (2.5-5.0 s) is a small circle that reads bracelet length"
+ ]
+}

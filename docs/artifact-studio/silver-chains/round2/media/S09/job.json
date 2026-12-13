@@ -1,0 +1,149 @@
+{
+ "id": "S09",
+ "model": "DCBD",
+ "piece": "necklace",
+ "reference_media_ids": {
+  "macro": "25e4156c-e88c-4fc3-8fd6-039438da813c",
+  "whole": "6d745c5e-5731-4fd3-b4e7-eaac416af546"
+ },
+ "image_params": {
+  "model": "nano_banana_2",
+  "resolution": "2k",
+  "aspect_ratio": "1:1",
+  "count": 1,
+  "use_unlim": false
+ },
+ "frames": [
+  {
+   "slot": "01",
+   "job_id": "eaeada79-4139-4d9e-bc21-c1abecf00b57",
+   "file": "public/artifact/silver/S09/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/c5095781-b7ce-468c-8e61-061fc4438f24.jpg",
+   "media_id": "c5095781-b7ce-468c-8e61-061fc4438f24",
+   "md5": "d3e4ed9f4fee1543d40511d76afcafcc",
+   "qa": "flaw: hero is one small circle of about 55 beads, reads bracelet length"
+  },
+  {
+   "slot": "02",
+   "job_id": "197f62ea-db80-4fe3-82ec-d219ff5ccb6b",
+   "file": "public/artifact/silver/S09/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/0eb9d0d1-98ea-40ba-b76b-1a81e296a621.jpg",
+   "media_id": "0eb9d0d1-98ea-40ba-b76b-1a81e296a621",
+   "md5": "33b57d55af656ab34f71f127b8d0ffea",
+   "qa": "minor: model skin tone differs between worn frames (02/05 dark, 03/10 light)"
+  },
+  {
+   "slot": "03",
+   "job_id": "859b3f55-a993-458e-94c3-0a28d4f02544",
+   "file": "public/artifact/silver/S09/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/4f7a4012-23d7-4035-8816-7687103c3488.jpg",
+   "media_id": "4f7a4012-23d7-4035-8816-7687103c3488",
+   "md5": "49a07eb574e807e64fe0d85f8d52d553",
+   "qa": "ok"
+  },
+  {
+   "slot": "04",
+   "job_id": "0099ae96-93ec-4823-aff0-3043684b57ab",
+   "file": "public/artifact/silver/S09/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/4e0b925e-e0d6-44a5-8e10-652b6cdaea19.jpg",
+   "media_id": "4e0b925e-e0d6-44a5-8e10-652b6cdaea19",
+   "md5": "d422f2087cc213936f008fe86981b06b",
+   "qa": "ok"
+  },
+  {
+   "slot": "05",
+   "job_id": "8f975e32-00fa-4150-a38d-96edbcffd076",
+   "file": "public/artifact/silver/S09/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/4af167d4-9c59-43c1-9fec-9a4e7c9caf26.jpg",
+   "media_id": "4af167d4-9c59-43c1-9fec-9a4e7c9caf26",
+   "md5": "2c020c46116585eafa512cf40eabf5b8",
+   "qa": "ok"
+  },
+  {
+   "slot": "06",
+   "job_id": "3716131e-4f03-4654-8d52-b9c7f6ed7f86",
+   "file": "public/artifact/silver/S09/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/99998a4d-82d3-4b2a-8e16-6c8a496febe0.jpg",
+   "media_id": "99998a4d-82d3-4b2a-8e16-6c8a496febe0",
+   "md5": "bf8bb2b6eab7eae85ded21aa78abd405",
+   "qa": "ok"
+  },
+  {
+   "slot": "07",
+   "job_id": "4fc30870-1062-4581-9f05-8033595f865b",
+   "file": "public/artifact/silver/S09/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/35d02daf-ea64-4620-874a-d8ef2810ce99.jpg",
+   "media_id": "35d02daf-ea64-4620-874a-d8ef2810ce99",
+   "md5": "97fcc8fc334130914bd7a8d31d259cf5",
+   "qa": "ok"
+  },
+  {
+   "slot": "08",
+   "job_id": "ef1123cc-389d-4a7a-9a98-9d3b82ac5bf4",
+   "file": "public/artifact/silver/S09/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/abd82bfe-b773-4a09-af7f-96caaf4ffb7e.jpg",
+   "media_id": "abd82bfe-b773-4a09-af7f-96caaf4ffb7e",
+   "md5": "cd67a7cc571cccc20e155699acbd4ec6",
+   "qa": "ok"
+  },
+  {
+   "slot": "09",
+   "job_id": "064af428-6605-4e1e-b8bc-25bef25f6b38",
+   "file": "public/artifact/silver/S09/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/5787ded6-b5c4-4707-81bc-c36a7d612ca4.jpg",
+   "media_id": "5787ded6-b5c4-4707-81bc-c36a7d612ca4",
+   "md5": "b2a3c8e804a53c71341a1f65dd828181",
+   "qa": "minor: two 925 stamps (both end caps)"
+  },
+  {
+   "slot": "10",
+   "job_id": "0b99fdf4-2c4c-4fdb-9ada-483cfde96a5c",
+   "file": "public/artifact/silver/S09/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/62393200-4875-4c6f-a669-13980c4e5c10.jpg",
+   "media_id": "62393200-4875-4c6f-a669-13980c4e5c10",
+   "md5": "61e1ea01352ad6872e43f87ac026d51f",
+   "qa": "ok"
+  }
+ ],
+ "video": {
+  "job_id": "599c30af-70c6-45a9-ac54-3b4f8134a18a",
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "duration": 10,
+   "aspect_ratio": "1:1",
+   "generate_audio": false,
+   "resolution": "720p",
+   "count": 1,
+   "use_unlim": false,
+   "reference_frames": [
+    "01",
+    "06",
+    "02"
+   ]
+  },
+  "file": "docs/artifact-studio/silver-chains/round2/media/S09/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/838d5630-079e-49b9-a100-d1d4751afde4.mp4",
+  "media_id": "838d5630-079e-49b9-a100-d1d4751afde4",
+  "md5": "cb1fbcd8cee30b4cc7dd5a15aa800249",
+  "cuts_s": [
+   0,
+   2.5,
+   5.0,
+   7.5,
+   10.0
+  ],
+  "qa": "pass: four cuts, same bead chain, no text; minor: flat lay in cut 2 (2.5-5.0 s) is a small circle that reads bracelet length"
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": [
+  "01: flaw: hero is one small circle of about 55 beads, reads bracelet length",
+  "02: minor: model skin tone differs between worn frames (02/05 dark, 03/10 light)",
+  "09: minor: two 925 stamps (both end caps)",
+  "video: flat lay in cut 2 (2.5-5.0 s) is a small circle that reads bracelet length"
+ ]
+}

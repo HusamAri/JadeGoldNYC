@@ -1,0 +1,147 @@
+{
+ "id": "S12",
+ "model": "BOXC",
+ "piece": "bracelet",
+ "reference_media_ids": {
+  "macro": "bfccf7ba-4f0d-44be-b7dd-7cb3176ed8f8",
+  "whole": "2559f578-5f76-474c-90d9-69809467107f"
+ },
+ "image_params": {
+  "model": "nano_banana_2",
+  "resolution": "2k",
+  "aspect_ratio": "1:1",
+  "count": 1,
+  "use_unlim": false
+ },
+ "frames": [
+  {
+   "slot": "01",
+   "job_id": "88f6b7ca-6229-460c-963b-eb8352ecf73d",
+   "file": "public/artifact/silver/S12/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/1500f109-de81-420a-b6ab-fc531f0876a8.jpg",
+   "media_id": "1500f109-de81-420a-b6ab-fc531f0876a8",
+   "md5": "245f016b8c8213829ad83b74ed885f34",
+   "qa": "ok"
+  },
+  {
+   "slot": "02",
+   "job_id": "ade3c0cc-688f-4247-b4a0-242c2b6fc43e",
+   "file": "public/artifact/silver/S12/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/377fe9e3-793f-49cc-a546-5e383599c091.jpg",
+   "media_id": "377fe9e3-793f-49cc-a546-5e383599c091",
+   "md5": "13f62b1976c28a4036b7228edccab1c4",
+   "qa": "ok"
+  },
+  {
+   "slot": "03",
+   "job_id": "65ba4102-7ac4-4ca4-bf05-605c8c30b134",
+   "file": "public/artifact/silver/S12/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/fca10f23-73a8-4c39-80f9-ae7b0b97256c.jpg",
+   "media_id": "fca10f23-73a8-4c39-80f9-ae7b0b97256c",
+   "md5": "0cbd81bc6bed29d62859860e999d41d9",
+   "qa": "minor: composition close to 02 (hand flat on surface, same angle)"
+  },
+  {
+   "slot": "04",
+   "job_id": "4daaaf5a-3e14-4a36-8a6c-7aaa43b4c470",
+   "file": "public/artifact/silver/S12/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/79bede4b-d889-4dac-951c-9ec930487e07.jpg",
+   "media_id": "79bede4b-d889-4dac-951c-9ec930487e07",
+   "md5": "cbb2f76ec4c43f555157660ac9cddf76",
+   "qa": "flaw: hand rises out of a hole in the plinth"
+  },
+  {
+   "slot": "05",
+   "job_id": "2a277eac-817e-4a3c-91ec-9cf33c7f9ec5",
+   "file": "public/artifact/silver/S12/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/f1f977a4-9ad8-4451-8749-2ecd9479c720.jpg",
+   "media_id": "f1f977a4-9ad8-4451-8749-2ecd9479c720",
+   "md5": "d54f2051e1a99f6c57ecad7a8e3e3060",
+   "qa": "ok"
+  },
+  {
+   "slot": "06",
+   "job_id": "5f4dc86b-f92d-4a30-82ed-a2b672c85f17",
+   "file": "public/artifact/silver/S12/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/563a1690-0694-4da3-a43f-f319906b1b2c.jpg",
+   "media_id": "563a1690-0694-4da3-a43f-f319906b1b2c",
+   "md5": "39b1f53127f301099c5d92ef4194d231",
+   "qa": "ok"
+  },
+  {
+   "slot": "07",
+   "job_id": "fe03058c-b517-4ff4-923a-ab1b3a989a6f",
+   "file": "public/artifact/silver/S12/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/ea91f939-a5b6-4c8c-8ea5-37e04c8853c7.jpg",
+   "media_id": "ea91f939-a5b6-4c8c-8ea5-37e04c8853c7",
+   "md5": "23374f5d7e3f9dc617fcd106dc17492e",
+   "qa": "ok"
+  },
+  {
+   "slot": "08",
+   "job_id": "b99d0dd4-fa11-4c2c-a42a-b68a7d742bf5",
+   "file": "public/artifact/silver/S12/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/e7cffd3b-9d0e-460b-abad-6ae8eaead7a2.jpg",
+   "media_id": "e7cffd3b-9d0e-460b-abad-6ae8eaead7a2",
+   "md5": "64c0979d9d44d8d813d5eb0e5603d412",
+   "qa": "ok"
+  },
+  {
+   "slot": "09",
+   "job_id": "40952ce9-9e7f-4015-b1e6-73a987267482",
+   "file": "public/artifact/silver/S12/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/d8f58a4e-d7fa-4782-ab05-008135059ad5.jpg",
+   "media_id": "d8f58a4e-d7fa-4782-ab05-008135059ad5",
+   "md5": "69db33d9160109752b1cea260d754335",
+   "qa": "ok"
+  },
+  {
+   "slot": "10",
+   "job_id": "f9d043e8-cf4a-4d83-9a29-b207a4d6d9d9",
+   "file": "public/artifact/silver/S12/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/5a9a65b8-954a-4b26-8b4d-e8349ebfeff7.jpg",
+   "media_id": "5a9a65b8-954a-4b26-8b4d-e8349ebfeff7",
+   "md5": "633528f7938538eeec9c736d041c7ec3",
+   "qa": "ok"
+  }
+ ],
+ "video": {
+  "job_id": "3366c16c-86e5-4973-8b02-06b66727ae8c",
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "duration": 10,
+   "aspect_ratio": "1:1",
+   "generate_audio": false,
+   "resolution": "720p",
+   "count": 1,
+   "use_unlim": false,
+   "reference_frames": [
+    "01",
+    "06",
+    "02"
+   ]
+  },
+  "file": "docs/artifact-studio/silver-chains/round2/media/S12/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/9cd1eed8-30eb-4bcc-8c9e-2a15e5e2471f.mp4",
+  "media_id": "9cd1eed8-30eb-4bcc-8c9e-2a15e5e2471f",
+  "md5": "9c46583d09d9b21c05a86cadf7afca3c",
+  "cuts_s": [
+   0,
+   2.5,
+   5.0,
+   7.5,
+   10.0
+  ],
+  "qa": "pass: four cuts, same box chain, no text"
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": [
+  "03: minor: composition close to 02 (hand flat on surface, same angle)",
+  "04: flaw: hand rises out of a hole in the plinth"
+ ]
+}
