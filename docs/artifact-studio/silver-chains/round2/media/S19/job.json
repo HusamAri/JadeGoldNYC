@@ -141,5 +141,8 @@
  "flaws": [
   "05 scale: minor flaw: closed loop in the palm plus a loose strand end without end cap",
   "07 still life: FLAW: three end caps (one extra next to the clasp); open S shape reads bracelet length"
+ ],
+ "exclude_slots": [
+  "07 still life"
  ]
 }

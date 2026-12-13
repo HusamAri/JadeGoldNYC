@@ -142,5 +142,9 @@
   "03 everyday: minor flaw: loose tail with clasp and tag dangling past the wrist",
   "04 plinth: FLAW: forearm rises out of a hollow plinth (surreal composition); bracelet itself correct",
   "08 gift box: minor flaw: coiled in two loops, reads longer than wrist length"
+ ],
+ "exclude_slots": [
+  "04 plinth",
+  "08 gift box"
  ]
 }

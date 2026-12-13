@@ -141,5 +141,9 @@
  "flaws": [
   "03 everyday: minor flaw: chain reads longer (about 65-70 cm) and thinner than 4 mm",
   "04 plinth: minor flaw: short draped piece, reads bracelet length"
+ ],
+ "exclude_slots": [
+  "03 everyday",
+  "04 plinth"
  ]
 }

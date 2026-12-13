@@ -108,9 +108,9 @@
  "video": {
   "job_id": "5de2fe45-b7b3-44d8-83b5-464585cde6bc",
   "file": "docs/artifact-studio/silver-chains/round2/media/S20/video.mp4",
-  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/5d2bc325-0e68-46e5-aeca-f6b400342c0a.mp4",
-  "media_id": "5d2bc325-0e68-46e5-aeca-f6b400342c0a",
-  "md5": "74e11dcbf44fcca0aaa446da4cc0e987",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/7dc397e7-a94a-4a6e-953b-4283de6aa72a.mp4",
+  "media_id": "7dc397e7-a94a-4a6e-953b-4283de6aa72a",
+  "md5": "e2780591248994fd99d83efe47e5161e",
   "params": {
    "model": "seedance_2_5",
    "mode": "omni_reference",
@@ -140,6 +140,13 @@
   "good_contiguous": {
    "start_s": 0.0,
    "end_s": 5.0
+  },
+  "salvage": {
+   "original": "original.mp4",
+   "original_public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/5d2bc325-0e68-46e5-aeca-f6b400342c0a.mp4",
+   "original_md5": "74e11dcbf44fcca0aaa446da4cc0e987",
+   "kept": "0-5.42 s and 7.80-10.04 s (clasp cut removed)",
+   "duration_s": 7.67
   }
  },
  "credits_spent": {
@@ -151,5 +158,9 @@
   "06 macro: FLAW: wrong link pattern (single row double curb, not the four-row Bismarck mesh)",
   "07 still life: FLAW: two lobster clasps and four end caps on one bracelet",
   "video: flaw in cut 3 (5.0-7.5 s): only small clasp ends between the fingers, the wide band is not visible; cut 2 shows the band as a closed loop with the clasp hidden. Cuts 1, 2, 4 correct. Contiguous good part 0.0-5.0 s (5.0 s). Not trimmed."
+ ],
+ "exclude_slots": [
+  "06 macro",
+  "07 still life"
  ]
 }

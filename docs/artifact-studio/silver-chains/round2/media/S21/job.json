@@ -138,5 +138,6 @@
   "video": 70,
   "total": 90
  },
- "flaws": []
+ "flaws": [],
+ "exclude_slots": []
 }

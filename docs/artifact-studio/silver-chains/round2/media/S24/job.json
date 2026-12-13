@@ -140,5 +140,6 @@
  },
  "flaws": [
   "05 scale: minor flaw: strand leaves the frame, reads longer than wrist length"
- ]
+ ],
+ "exclude_slots": []
 }
