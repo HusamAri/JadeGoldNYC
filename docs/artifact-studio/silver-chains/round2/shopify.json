@@ -1,0 +1,2061 @@
+[
+ {
+  "id": "gid://shopify/Product/16221526262129",
+  "title": "burr 32 \u00b7 miami cuban chain bracelet",
+  "handle": "burr-32-miami-cuban-chain-bracelet",
+  "status": "DRAFT",
+  "desc": "the curb, pushed further. thicker links, tighter set, more metal. the miami cuban chain bracelet in solid 925 sterling silver, rhodium plated for a whiter, colder shine that resists tarnish. rounded links packed close and pressed flat, so it lies heavy and moves like one piece. born loud. we made it cold. details 925 sterling silver, rhodium plated bracelet length: 7 / 8 / 9 in width: 4 / 4.9 / 6 / 7 / 8 / 9.5 mm weight: 7 to 49 g, depending on size and length lobster clasp on 4 to 4.9 mm, box clasp with double safety lock on 6 to 9.5 mm stamped 925 which width 4 \u2013 4.9 mm: fine. layers well, or carries a pendant. 6 \u2013 7 mm: the everyday one. goes with everything. 8 \u2013 9.5 mm: heavy. wear it on its own. care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. the rhodium finish can soften with years of wear and can be re-plated by any jeweler. free us shipping. 30-day returns.",
+  "images": [],
+  "variants": [
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-MCUB-925-120-07",
+    "price": "0.00",
+    "grams": 7
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-MCUB-925-120-08",
+    "price": "0.00",
+    "grams": 8
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-MCUB-925-120-09",
+    "price": "0.00",
+    "grams": 9
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4.9 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-MCUB-925-150-07",
+    "price": "0.00",
+    "grams": 10
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4.9 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-MCUB-925-150-08",
+    "price": "0.00",
+    "grams": 11
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4.9 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-MCUB-925-150-09",
+    "price": "0.00",
+    "grams": 13
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "6 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-MCUB-925-180-07",
+    "price": "0.00",
+    "grams": 18
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "6 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-MCUB-925-180-08",
+    "price": "0.00",
+    "grams": 21
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "6 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-MCUB-925-180-09",
+    "price": "0.00",
+    "grams": 24
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "7 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-MCUB-925-200-07",
+    "price": "0.00",
+    "grams": 21
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "7 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-MCUB-925-200-08",
+    "price": "0.00",
+    "grams": 24
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "7 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-MCUB-925-200-09",
+    "price": "0.00",
+    "grams": 26
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "8 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-MCUB-925-250-07",
+    "price": "0.00",
+    "grams": 27
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "8 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-MCUB-925-250-08",
+    "price": "0.00",
+    "grams": 31
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "8 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-MCUB-925-250-09",
+    "price": "0.00",
+    "grams": 35
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "9.5 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-MCUB-925-300-07",
+    "price": "0.00",
+    "grams": 38
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "9.5 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-MCUB-925-300-08",
+    "price": "0.00",
+    "grams": 44
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "9.5 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-MCUB-925-300-09",
+    "price": "0.00",
+    "grams": 49
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221526360433",
+  "title": "burr 32 \u00b7 bismarck chain bracelet",
+  "handle": "burr-32-wide-bismarck-chain-bracelet",
+  "status": "DRAFT",
+  "desc": "eleven millimeters of woven metal. the widest piece we make. the wide bismarck chain bracelet in 925 sterling silver, rhodium plated. rows of bismarck links set side by side into a flat, fluid band that moves like fabric and sits like armor. details 925 sterling silver, rhodium plated bracelet length: 7 in width: 11 mm weight: 10.8 g box clasp stamped 925 care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. the rhodium finish can soften with years of wear and can be re-plated by any jeweler. free us shipping. 30-day returns.",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Rhodium-plated_double_curb_bracelet_2K_20261029224701.jpg?v=1795881795",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Bracelet_on_hand_2K_20261029224337.jpg?v=1795881795",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Rhodium_bracelet_draped_on_block_2K_20261029224832.jpg?v=1795881796",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Rhodium_chain_on_plaster_block_2K_20261029224439.jpg?v=1795881795",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Bracelet_on_hand_2K_20261029224340.jpg?v=1795881795"
+  ],
+  "variants": [
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "11 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-RBIS-925-110-07",
+    "price": "0.00",
+    "grams": 11
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221526524273",
+  "title": "burr 32 \u00b7 bismarck chain",
+  "handle": "burr-32-wide-bismarck-chain",
+  "status": "DRAFT",
+  "desc": "eleven millimeters of woven metal. the widest piece we make. the wide bismarck chain in 925 sterling silver, rhodium plated. rows of bismarck links set side by side into a flat, fluid band that moves like fabric and sits like armor. details 925 sterling silver, rhodium plated necklace length: 17 in width: 11 mm weight: 20.8 g box clasp stamped 925 care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. the rhodium finish can soften with years of wear and can be re-plated by any jeweler. free us shipping. 30-day returns.",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Rhodium-plated_double_curb_chain_2K_20261029223230_bbac5fee-6208-4cd6-bf04-ad724d938601.jpg?v=1795881796",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Model_leaning_over_table_2K_20261029223616_52b9902d-5419-4127-b90f-e78ce7c16c83.jpg?v=1795881796",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Rhodium_chain_on_plaster_block_2K_20261029223549_f6b7f96c-92de-4f60-9dc0-71c28599728e.jpg?v=1795881796"
+  ],
+  "variants": [
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "11 mm",
+    "size": "17 in (43 cm)",
+    "sku": "B32-RBIS-925-110-17",
+    "price": "0.00",
+    "grams": 21
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221526950257",
+  "title": "burr 32 \u00b7 diamond cut bead chain bracelet",
+  "handle": "burr-32-diamond-cut-bead-chain-bracelet",
+  "status": "DRAFT",
+  "desc": "small beads, cut flat on every side. it catches light without a single stone. the diamond cut bead chain bracelet in solid 925 sterling silver. every bead is faceted, so it throws cold light from every angle. no ice. just metal, cut sharp. details solid 925 sterling silver bracelet length: 7 / 8 / 9 in width: 1.7 / 2.1 / 2.8 mm weight: 2 to 5 g, depending on size and length spring ring or lobster clasp, depending on width stamped 925 which width 1.7 mm: fine. layers well, or carries a pendant. 2.1 mm: the everyday one. goes with everything. 2.8 mm: heavy. wear it on its own. care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. free us shipping. 30-day returns.",
+  "images": [],
+  "variants": [
+   {
+    "metal": "925 sterling silver",
+    "width": "1.7 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-DCBD-925-180-07",
+    "price": "0.00",
+    "grams": 2
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.7 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-DCBD-925-180-08",
+    "price": "0.00",
+    "grams": 2
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.7 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-DCBD-925-180-09",
+    "price": "0.00",
+    "grams": 2
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.1 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-DCBD-925-220-07",
+    "price": "0.00",
+    "grams": 3
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.1 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-DCBD-925-220-08",
+    "price": "0.00",
+    "grams": 3
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.1 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-DCBD-925-220-09",
+    "price": "0.00",
+    "grams": 3
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.8 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-DCBD-925-300-07",
+    "price": "0.00",
+    "grams": 4
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.8 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-DCBD-925-300-08",
+    "price": "0.00",
+    "grams": 5
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.8 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-DCBD-925-300-09",
+    "price": "0.00",
+    "grams": 5
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221527474545",
+  "title": "burr 32 \u00b7 box chain bracelet",
+  "handle": "burr-32-box-chain-bracelet",
+  "status": "DRAFT",
+  "desc": "square links. sharp edges. no wasted space. the box chain bracelet in solid 925 sterling silver. tight square links set edge to edge, so it holds its shape, lies clean and doesn't kink. thin enough to carry a pendant, heavy enough to wear alone. details solid 925 sterling silver bracelet length: 7 / 8 / 9 in width: 1.4 / 1.7 / 2 / 2.7 mm weight: 2 to 10 g, depending on size and length lobster clasp stamped 925 which width 1.4 mm: fine. layers well, or carries a pendant. 1.7 \u2013 2 mm: the everyday one. goes with everything. 2.7 mm: heavy. wear it on its own. care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. free us shipping. 30-day returns.",
+  "images": [],
+  "variants": [
+   {
+    "metal": "925 sterling silver",
+    "width": "1.4 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-BOXC-925-028-07",
+    "price": "0.00",
+    "grams": 2
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.4 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-BOXC-925-028-08",
+    "price": "0.00",
+    "grams": 3
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.4 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-BOXC-925-028-09",
+    "price": "0.00",
+    "grams": 3
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.7 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-BOXC-925-036-07",
+    "price": "0.00",
+    "grams": 3
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.7 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-BOXC-925-036-08",
+    "price": "0.00",
+    "grams": 3
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.7 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-BOXC-925-036-09",
+    "price": "0.00",
+    "grams": 4
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-BOXC-925-040-07",
+    "price": "0.00",
+    "grams": 4
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-BOXC-925-040-08",
+    "price": "0.00",
+    "grams": 4
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-BOXC-925-040-09",
+    "price": "0.00",
+    "grams": 5
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.7 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-BOXC-925-060-07",
+    "price": "0.00",
+    "grams": 8
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.7 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-BOXC-925-060-08",
+    "price": "0.00",
+    "grams": 9
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.7 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-BOXC-925-060-09",
+    "price": "0.00",
+    "grams": 10
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221527671153",
+  "title": "burr 32 \u00b7 double link chain bracelet",
+  "handle": "burr-32-double-link-chain-bracelet",
+  "status": "DRAFT",
+  "desc": "two links where one would do. heavy, plain, on purpose. the double link chain bracelet in solid 925 sterling silver. paired links, diamond cut, laid flat so it sits close and catches cold light. details solid 925 sterling silver bracelet length: 7 / 8 / 9 in width: 2.8 / 4.5 / 6 / 7.5 / 8 mm weight: 2 to 18 g, depending on size and length lobster clasp stamped 925 which width 2.8 \u2013 4.5 mm: fine. layers well, or carries a pendant. 6 \u2013 7.5 mm: the everyday one. goes with everything. 8 mm: heavy. wear it on its own. care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. free us shipping. 30-day returns.",
+  "images": [],
+  "variants": [
+   {
+    "metal": "925 sterling silver",
+    "width": "2.8 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-DBLK-925-040-07",
+    "price": "0.00",
+    "grams": 2
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.8 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-DBLK-925-040-08",
+    "price": "0.00",
+    "grams": 3
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.8 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-DBLK-925-040-09",
+    "price": "0.00",
+    "grams": 3
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "4.5 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-DBLK-925-080-07",
+    "price": "0.00",
+    "grams": 5
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "4.5 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-DBLK-925-080-08",
+    "price": "0.00",
+    "grams": 6
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "4.5 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-DBLK-925-080-09",
+    "price": "0.00",
+    "grams": 6
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "6 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-DBLK-925-100-07",
+    "price": "0.00",
+    "grams": 8
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "6 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-DBLK-925-100-08",
+    "price": "0.00",
+    "grams": 9
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "6 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-DBLK-925-100-09",
+    "price": "0.00",
+    "grams": 10
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "7.5 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-DBLK-925-120-07",
+    "price": "0.00",
+    "grams": 10
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "7.5 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-DBLK-925-120-08",
+    "price": "0.00",
+    "grams": 11
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "7.5 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-DBLK-925-120-09",
+    "price": "0.00",
+    "grams": 13
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "8 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-DBLK-925-150-07",
+    "price": "0.00",
+    "grams": 14
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "8 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-DBLK-925-150-08",
+    "price": "0.00",
+    "grams": 16
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "8 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-DBLK-925-150-09",
+    "price": "0.00",
+    "grams": 18
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221527966065",
+  "title": "burr 32 \u00b7 flat byzantine chain",
+  "handle": "burr-32-flat-byzantine-chain",
+  "status": "DRAFT",
+  "desc": "the byzantine weave, laid flat. wide, heavy, quiet. the flat byzantine chain in solid 925 sterling silver. the classic byzantine weave pressed into a flat band, so it lies wide against the skin and reads solid from across the room. details solid 925 sterling silver necklace length: 18 / 20 / 22 / 24 in width: 6 / 7.7 mm weight: 37 to 82 g, depending on size and length lobster clasp stamped 925 care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. free us shipping. 30-day returns.",
+  "images": [],
+  "variants": [
+   {
+    "metal": "925 sterling silver",
+    "width": "6 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-FLBZ-925-120-18",
+    "price": "0.00",
+    "grams": 37
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "6 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-FLBZ-925-120-20",
+    "price": "0.00",
+    "grams": 42
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "6 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-FLBZ-925-120-22",
+    "price": "0.00",
+    "grams": 46
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "6 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-FLBZ-925-120-24",
+    "price": "0.00",
+    "grams": 50
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "7.7 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-FLBZ-925-150-18",
+    "price": "0.00",
+    "grams": 62
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "7.7 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-FLBZ-925-150-20",
+    "price": "0.00",
+    "grams": 69
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "7.7 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-FLBZ-925-150-22",
+    "price": "0.00",
+    "grams": 75
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "7.7 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-FLBZ-925-150-24",
+    "price": "0.00",
+    "grams": 82
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221528031601",
+  "title": "burr 32 \u00b7 square byzantine chain",
+  "handle": "burr-32-square-byzantine-chain",
+  "status": "DRAFT",
+  "desc": "four sides, woven tight. the oldest pattern we carry. the square byzantine chain in solid 925 sterling silver. links folded into each other and set in a square profile, dense and heavy, yet it moves like fabric. details solid 925 sterling silver necklace length: 18 / 20 / 22 / 24 in width: 3.2 / 3.7 / 5 mm weight: 35 to 98 g, depending on size and length lobster clasp stamped 925 which width 3.2 mm: fine. layers well, or carries a pendant. 3.7 mm: the everyday one. goes with everything. 5 mm: heavy. wear it on its own. care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. free us shipping. 30-day returns.",
+  "images": [],
+  "variants": [
+   {
+    "metal": "925 sterling silver",
+    "width": "3.2 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-SQBZ-925-100-18",
+    "price": "0.00",
+    "grams": 35
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "3.2 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-SQBZ-925-100-20",
+    "price": "0.00",
+    "grams": 39
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "3.2 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-SQBZ-925-100-22",
+    "price": "0.00",
+    "grams": 43
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "3.2 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-SQBZ-925-100-24",
+    "price": "0.00",
+    "grams": 47
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "3.7 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-SQBZ-925-120-18",
+    "price": "0.00",
+    "grams": 46
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "3.7 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-SQBZ-925-120-20",
+    "price": "0.00",
+    "grams": 52
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "3.7 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-SQBZ-925-120-22",
+    "price": "0.00",
+    "grams": 57
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "3.7 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-SQBZ-925-120-24",
+    "price": "0.00",
+    "grams": 62
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "5 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-SQBZ-925-150-18",
+    "price": "0.00",
+    "grams": 73
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "5 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-SQBZ-925-150-20",
+    "price": "0.00",
+    "grams": 82
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "5 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-SQBZ-925-150-22",
+    "price": "0.00",
+    "grams": 90
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "5 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-SQBZ-925-150-24",
+    "price": "0.00",
+    "grams": 98
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221528064369",
+  "title": "burr 32 \u00b7 diamond cut milano chain bracelet",
+  "handle": "burr-32-diamond-cut-milano-chain-bracelet",
+  "status": "DRAFT",
+  "desc": "rope and bar, alternating. two textures, one line. the diamond cut milano chain bracelet in solid 925 sterling silver, rhodium plated. sections of diamond-cut rope broken by flat polished bars, so it twists and flashes in turns. details 925 sterling silver, rhodium plated bracelet length: 7 / 8 / 9 in width: 3.8 / 4.7 / 5.1 / 6 mm weight: 8 to 22 g, depending on size and length lobster clasp stamped 925 which width 3.8 mm: fine. layers well, or carries a pendant. 4.7 \u2013 5.1 mm: the everyday one. goes with everything. 6 mm: heavy. wear it on its own. care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. the rhodium finish can soften with years of wear and can be re-plated by any jeweler. free us shipping. 30-day returns.",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Rhodium-plated_double_curb_bracelet_2K_20261029214313.jpg?v=1795881810",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Rhodium_chain_on_plaster_block_2K_20261029214337.jpg?v=1795881810",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Hand_resting_on_white_tabletop_2K_20261029214439.jpg?v=1795881810",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Lobster_clasp_on_white_surface_2K_20261029213410.jpg?v=1795881810"
+  ],
+  "variants": [
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "3.8 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-DMIL-925-080-07",
+    "price": "0.00",
+    "grams": 8
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "3.8 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-DMIL-925-080-08",
+    "price": "0.00",
+    "grams": 9
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "3.8 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-DMIL-925-080-09",
+    "price": "0.00",
+    "grams": 10
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4.7 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-DMIL-925-090-07",
+    "price": "0.00",
+    "grams": 10
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4.7 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-DMIL-925-090-08",
+    "price": "0.00",
+    "grams": 12
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4.7 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-DMIL-925-090-09",
+    "price": "0.00",
+    "grams": 14
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "5.1 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-DMIL-925-100-07",
+    "price": "0.00",
+    "grams": 12
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "5.1 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-DMIL-925-100-08",
+    "price": "0.00",
+    "grams": 14
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "5.1 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-DMIL-925-100-09",
+    "price": "0.00",
+    "grams": 16
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "6 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-DMIL-925-120-07",
+    "price": "0.00",
+    "grams": 17
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "6 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-DMIL-925-120-08",
+    "price": "0.00",
+    "grams": 20
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "6 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-DMIL-925-120-09",
+    "price": "0.00",
+    "grams": 22
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221528129905",
+  "title": "burr 32 \u00b7 diamond cut milano chain",
+  "handle": "burr-32-diamond-cut-milano-chain",
+  "status": "DRAFT",
+  "desc": "rope and bar, alternating. two textures, one line. the diamond cut milano chain in solid 925 sterling silver, rhodium plated. sections of diamond-cut rope broken by flat polished bars, so it twists and flashes in turns. details 925 sterling silver, rhodium plated necklace length: 18 / 20 / 22 / 24 in width: 3.8 / 4.7 / 5.1 / 6 mm weight: 21 to 59 g, depending on size and length lobster clasp stamped 925 which width 3.8 mm: fine. layers well, or carries a pendant. 4.7 \u2013 5.1 mm: the everyday one. goes with everything. 6 mm: heavy. wear it on its own. care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. the rhodium finish can soften with years of wear and can be re-plated by any jeweler. free us shipping. 30-day returns.",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Rhodium-plated_sterling_silver_c__2K_20261029212719.jpg?v=1795881811",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Lobster_clasp_on_white_surface_2K_20261029213410_51af79d7-f9d3-4018-b1f8-2e167807d723.jpg?v=1795881811",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Rhodium_links_on_plaster_block_2K_20261029212921.jpg?v=1795881811",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Man_leaning_over_table_2K_20261029213750.jpg?v=1795881811"
+  ],
+  "variants": [
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "3.8 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-DMIL-925-080-18",
+    "price": "0.00",
+    "grams": 21
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "3.8 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-DMIL-925-080-20",
+    "price": "0.00",
+    "grams": 23
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "3.8 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-DMIL-925-080-22",
+    "price": "0.00",
+    "grams": 26
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "3.8 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-DMIL-925-080-24",
+    "price": "0.00",
+    "grams": 28
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4.7 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-DMIL-925-090-18",
+    "price": "0.00",
+    "grams": 27
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4.7 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-DMIL-925-090-20",
+    "price": "0.00",
+    "grams": 30
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4.7 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-DMIL-925-090-22",
+    "price": "0.00",
+    "grams": 33
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4.7 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-DMIL-925-090-24",
+    "price": "0.00",
+    "grams": 36
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "5.1 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-DMIL-925-100-18",
+    "price": "0.00",
+    "grams": 32
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "5.1 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-DMIL-925-100-20",
+    "price": "0.00",
+    "grams": 36
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "5.1 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-DMIL-925-100-22",
+    "price": "0.00",
+    "grams": 39
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "5.1 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-DMIL-925-100-24",
+    "price": "0.00",
+    "grams": 43
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "6 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-DMIL-925-120-18",
+    "price": "0.00",
+    "grams": 44
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "6 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-DMIL-925-120-20",
+    "price": "0.00",
+    "grams": 49
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "6 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-DMIL-925-120-22",
+    "price": "0.00",
+    "grams": 54
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "6 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-DMIL-925-120-24",
+    "price": "0.00",
+    "grams": 59
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221528228209",
+  "title": "burr 32 \u00b7 moon cut bead chain bracelet",
+  "handle": "burr-32-moon-cut-bead-chain-bracelet",
+  "status": "DRAFT",
+  "desc": "beads cut in bands, like the moon in phases. cold light from every angle. the moon cut bead chain bracelet in 925 sterling silver, rhodium plated. round beads cut with bright bands that flash as they turn. the bead chain, made sharper. details 925 sterling silver, rhodium plated bracelet length: 7 / 8 / 9 in width: 2 / 2.5 / 3 / 4 / 5 mm weight: 2 to 9 g, depending on size and length lobster clasp stamped 925 which width 2 \u2013 2.5 mm: fine. layers well, or carries a pendant. 3 \u2013 4 mm: the everyday one. goes with everything. 5 mm: heavy. wear it on its own. care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. the rhodium finish can soften with years of wear and can be re-plated by any jeweler. free us shipping. 30-day returns.",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_bracelet_on_display_2K_20261029204837.jpg?v=1795881812",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Rhodium_double_curb_chain_macro_2K_20261029204049_ddd0c3a3-4c88-41bd-be32-d7dc31aa4570.jpg?v=1795881812",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Polished_double_curb_chain_product_2K_20261029204403_e5eefc94-4f38-47e9-a62b-cc14f4c9f6fb.jpg?v=1795881812",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Model_rolling_up_sleeve_2K_20261029204113.jpg?v=1795881813",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Double_curb_chain_product_display_2K_20261029205114.jpg?v=1795881812"
+  ],
+  "variants": [
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "2 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-MOON-925-200-07",
+    "price": "0.00",
+    "grams": 2
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "2 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-MOON-925-200-08",
+    "price": "0.00",
+    "grams": 2
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "2 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-MOON-925-200-09",
+    "price": "0.00",
+    "grams": 3
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "2.5 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-MOON-925-250-07",
+    "price": "0.00",
+    "grams": 2
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "2.5 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-MOON-925-250-08",
+    "price": "0.00",
+    "grams": 3
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "2.5 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-MOON-925-250-09",
+    "price": "0.00",
+    "grams": 3
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "3 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-MOON-925-300-07",
+    "price": "0.00",
+    "grams": 3
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "3 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-MOON-925-300-08",
+    "price": "0.00",
+    "grams": 3
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "3 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-MOON-925-300-09",
+    "price": "0.00",
+    "grams": 4
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-MOON-925-400-07",
+    "price": "0.00",
+    "grams": 6
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-MOON-925-400-08",
+    "price": "0.00",
+    "grams": 7
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-MOON-925-400-09",
+    "price": "0.00",
+    "grams": 8
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "5 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-MOON-925-500-07",
+    "price": "0.00",
+    "grams": 7
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "5 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-MOON-925-500-08",
+    "price": "0.00",
+    "grams": 8
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "5 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-MOON-925-500-09",
+    "price": "0.00",
+    "grams": 9
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221528359281",
+  "title": "burr 32 \u00b7 moon cut bead chain",
+  "handle": "burr-32-moon-cut-bead-chain",
+  "status": "DRAFT",
+  "desc": "beads cut in bands, like the moon in phases. cold light from every angle. the moon cut bead chain in 925 sterling silver, rhodium plated. round beads cut with bright bands that flash as they turn. the bead chain, made sharper. details 925 sterling silver, rhodium plated necklace length: 18 / 20 / 22 / 24 in width: 2 / 2.5 / 3 / 4 / 5 mm weight: 5 to 25 g, depending on size and length lobster clasp stamped 925 which width 2 \u2013 2.5 mm: fine. layers well, or carries a pendant. 3 \u2013 4 mm: the everyday one. goes with everything. 5 mm: heavy. wear it on its own. care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. the rhodium finish can soften with years of wear and can be re-plated by any jeweler. free us shipping. 30-day returns.",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_product_photography_2K_20261029204845.jpg?v=1795881814",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Model_rolling_up_sleeve_2K_20261029204113_58112a7e-7863-45fe-8ee0-f464d9a05b90.jpg?v=1795881813",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_on_white_plaster_2K_20261029204103.jpg?v=1795881813",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Polished_double_curb_chain_product_2K_20261029204403.jpg?v=1795881813",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Rhodium_double_curb_chain_macro_2K_20261029204049.jpg?v=1795881813"
+  ],
+  "variants": [
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "2 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-MOON-925-200-18",
+    "price": "0.00",
+    "grams": 5
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "2 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-MOON-925-200-20",
+    "price": "0.00",
+    "grams": 6
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "2 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-MOON-925-200-22",
+    "price": "0.00",
+    "grams": 6
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "2 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-MOON-925-200-24",
+    "price": "0.00",
+    "grams": 7
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "2.5 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-MOON-925-250-18",
+    "price": "0.00",
+    "grams": 6
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "2.5 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-MOON-925-250-20",
+    "price": "0.00",
+    "grams": 7
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "2.5 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-MOON-925-250-22",
+    "price": "0.00",
+    "grams": 8
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "2.5 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-MOON-925-250-24",
+    "price": "0.00",
+    "grams": 8
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "3 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-MOON-925-300-18",
+    "price": "0.00",
+    "grams": 8
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "3 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-MOON-925-300-20",
+    "price": "0.00",
+    "grams": 9
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "3 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-MOON-925-300-22",
+    "price": "0.00",
+    "grams": 10
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "3 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-MOON-925-300-24",
+    "price": "0.00",
+    "grams": 10
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-MOON-925-400-18",
+    "price": "0.00",
+    "grams": 17
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-MOON-925-400-20",
+    "price": "0.00",
+    "grams": 18
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-MOON-925-400-22",
+    "price": "0.00",
+    "grams": 20
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-MOON-925-400-24",
+    "price": "0.00",
+    "grams": 22
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "5 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-MOON-925-500-18",
+    "price": "0.00",
+    "grams": 19
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "5 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-MOON-925-500-20",
+    "price": "0.00",
+    "grams": 21
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "5 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-MOON-925-500-22",
+    "price": "0.00",
+    "grams": 23
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "5 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-MOON-925-500-24",
+    "price": "0.00",
+    "grams": 25
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221528424817",
+  "title": "burr 32 \u00b7 miami cuban chain",
+  "handle": "burr-32-miami-cuban-chain",
+  "status": "ACTIVE",
+  "desc": "the curb, pushed further. thicker links, tighter set, more metal. the miami cuban chain in solid 925 sterling silver, rhodium plated for a whiter, colder shine that resists tarnish. rounded links packed close and pressed flat, so it lies heavy and moves like one piece. born loud. we made it cold. details 925 sterling silver, rhodium plated necklace length: 18 / 20 / 22 / 24 in width: 4 / 4.9 / 6 / 7 / 8 / 9.5 mm weight: 18 to 131 g, depending on size and length lobster clasp on 4 to 4.9 mm, box clasp with double safety lock on 6 to 9.5 mm stamped 925 which width 4 \u2013 4.9 mm: fine. layers well, or carries a pendant. 6 \u2013 7 mm: the everyday one. goes with everything. 8 \u2013 9.5 mm: heavy. wear it on its own. care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. the rhodium finish can soften with years of wear and can be re-plated by any jeweler. free us shipping. 30-day returns.",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_flat_lay_product_2K_20261028162844.jpg?v=1795881814",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/just_change_background_2K_20261028162928.jpg?v=1795881814",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_clasp_on_surface_2K_20261028153750.jpg?v=1795881814",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_on_concrete_block_2K_20261028162838.jpg?v=1795881815",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_on_plaster_surface_2K_20261028162958.jpg?v=1795881814"
+  ],
+  "variants": [
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-MCUB-925-120-18",
+    "price": "158.00",
+    "grams": 18
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-MCUB-925-120-20",
+    "price": "158.00",
+    "grams": 21
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-MCUB-925-120-22",
+    "price": "158.00",
+    "grams": 23
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-MCUB-925-120-24",
+    "price": "158.00",
+    "grams": 25
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4.9 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-MCUB-925-150-18",
+    "price": "158.00",
+    "grams": 26
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4.9 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-MCUB-925-150-20",
+    "price": "158.00",
+    "grams": 29
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4.9 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-MCUB-925-150-22",
+    "price": "158.00",
+    "grams": 32
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "4.9 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-MCUB-925-150-24",
+    "price": "158.00",
+    "grams": 34
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "6 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-MCUB-925-180-18",
+    "price": "158.00",
+    "grams": 47
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "6 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-MCUB-925-180-20",
+    "price": "158.00",
+    "grams": 52
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "6 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-MCUB-925-180-22",
+    "price": "158.00",
+    "grams": 57
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "6 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-MCUB-925-180-24",
+    "price": "158.00",
+    "grams": 63
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "7 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-MCUB-925-200-18",
+    "price": "158.00",
+    "grams": 53
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "7 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-MCUB-925-200-20",
+    "price": "158.00",
+    "grams": 59
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "7 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-MCUB-925-200-22",
+    "price": "158.00",
+    "grams": 65
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "7 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-MCUB-925-200-24",
+    "price": "158.00",
+    "grams": 71
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "8 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-MCUB-925-250-18",
+    "price": "158.00",
+    "grams": 70
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "8 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-MCUB-925-250-20",
+    "price": "158.00",
+    "grams": 77
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "8 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-MCUB-925-250-22",
+    "price": "158.00",
+    "grams": 85
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "8 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-MCUB-925-250-24",
+    "price": "158.00",
+    "grams": 93
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "9.5 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-MCUB-925-300-18",
+    "price": "158.00",
+    "grams": 98
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "9.5 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-MCUB-925-300-20",
+    "price": "158.00",
+    "grams": 109
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "9.5 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-MCUB-925-300-22",
+    "price": "158.00",
+    "grams": 120
+   },
+   {
+    "metal": "925 sterling silver, rhodium plated",
+    "width": "9.5 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-MCUB-925-300-24",
+    "price": "158.00",
+    "grams": 131
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221528490353",
+  "title": "burr 32 \u00b7 diamond cut bead chain",
+  "handle": "burr-32-diamond-cut-bead-chain",
+  "status": "ACTIVE",
+  "desc": "small beads, cut flat on every side. it catches light without a single stone. the diamond cut bead chain in solid 925 sterling silver. every bead is faceted, so it throws cold light from every angle. no ice. just metal, cut sharp. details solid 925 sterling silver necklace length: 18 / 20 / 22 / 24 in width: 1.7 / 2.1 / 2.8 mm weight: 4 to 14 g, depending on size and length spring ring or lobster clasp, depending on width stamped 925 which width 1.7 mm: fine. layers well, or carries a pendant. 2.1 mm: the everyday one. goes with everything. 2.8 mm: heavy. wear it on its own. care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. free us shipping. 30-day returns.",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_on_grey_background_2K_20261028150339.jpg?v=1795881815",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Model_walking_bicycle_on_street_2K_20261028151342.jpg?v=1795881815",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_macro_photography_2K_20261028150214.jpg?v=1795881815",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_on_concrete_block_2K_20261028150401.jpg?v=1795881816",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Sterling_silver_chain_on_stone_2K_20261028150236.jpg?v=1795881815",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_on_stone_surface_2K_20261028151623.jpg?v=1795881815"
+  ],
+  "variants": [
+   {
+    "metal": "925 sterling silver",
+    "width": "1.7 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-DCBD-925-180-18",
+    "price": "158.00",
+    "grams": 4
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.7 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-DCBD-925-180-20",
+    "price": "158.00",
+    "grams": 5
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.7 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-DCBD-925-180-22",
+    "price": "158.00",
+    "grams": 5
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.7 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-DCBD-925-180-24",
+    "price": "158.00",
+    "grams": 6
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.1 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-DCBD-925-220-18",
+    "price": "198.00",
+    "grams": 7
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.1 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-DCBD-925-220-20",
+    "price": "158.00",
+    "grams": 7
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.1 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-DCBD-925-220-22",
+    "price": "158.00",
+    "grams": 8
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.1 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-DCBD-925-220-24",
+    "price": "158.00",
+    "grams": 9
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.8 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-DCBD-925-300-18",
+    "price": "223.00",
+    "grams": 10
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.8 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-DCBD-925-300-20",
+    "price": "158.00",
+    "grams": 12
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.8 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-DCBD-925-300-22",
+    "price": "158.00",
+    "grams": 13
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.8 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-DCBD-925-300-24",
+    "price": "158.00",
+    "grams": 14
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221528850801",
+  "title": "burr 32 \u00b7 box chain",
+  "handle": "burr-32-box-chain",
+  "status": "ACTIVE",
+  "desc": "square links. sharp edges. no wasted space. the box chain in solid 925 sterling silver. tight square links set edge to edge, so it holds its shape, lies clean and doesn't kink. thin enough to carry a pendant, heavy enough to wear alone. details solid 925 sterling silver necklace length: 18 / 20 / 22 / 24 in width: 1.4 / 1.7 / 2 / 2.7 mm weight: 6 to 26 g, depending on size and length lobster clasp stamped 925 which width 1.4 mm: fine. layers well, or carries a pendant. 1.7 \u2013 2 mm: the everyday one. goes with everything. 2.7 mm: heavy. wear it on its own. care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. free us shipping. 30-day returns.",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_flat_lay_product_2K_20261028143335.jpg?v=1795881816",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Model_wearing_layered_silver_chains_2K_20261028143444.jpg?v=1795881817",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_lobster_clasp_macro_2K_20261028143419.jpg?v=1795881816",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_on_white_surface_2K_20261028142838.jpg?v=1795881816",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Sterling_silver_chain_on_plaster_2K_20261028143431.jpg?v=1795881816",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_on_stone_surface_2K_20261028143800.jpg?v=1795881816"
+  ],
+  "variants": [
+   {
+    "metal": "925 sterling silver",
+    "width": "1.4 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-BOXC-925-028-18",
+    "price": "63.00",
+    "grams": 6
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.4 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-BOXC-925-028-20",
+    "price": "63.00",
+    "grams": 7
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.4 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-BOXC-925-028-22",
+    "price": "63.00",
+    "grams": 7
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.4 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-BOXC-925-028-24",
+    "price": "63.00",
+    "grams": 8
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.7 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-BOXC-925-036-18",
+    "price": "158.00",
+    "grams": 8
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.7 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-BOXC-925-036-20",
+    "price": "63.00",
+    "grams": 9
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.7 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-BOXC-925-036-22",
+    "price": "63.00",
+    "grams": 9
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "1.7 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-BOXC-925-036-24",
+    "price": "63.00",
+    "grams": 10
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-BOXC-925-040-18",
+    "price": "198.00",
+    "grams": 10
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-BOXC-925-040-20",
+    "price": "63.00",
+    "grams": 11
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-BOXC-925-040-22",
+    "price": "63.00",
+    "grams": 12
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-BOXC-925-040-24",
+    "price": "63.00",
+    "grams": 13
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.7 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-BOXC-925-060-18",
+    "price": "223.00",
+    "grams": 20
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.7 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-BOXC-925-060-20",
+    "price": "63.00",
+    "grams": 22
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.7 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-BOXC-925-060-22",
+    "price": "63.00",
+    "grams": 24
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.7 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-BOXC-925-060-24",
+    "price": "63.00",
+    "grams": 26
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221528916337",
+  "title": "burr 32 \u00b7 double link chain",
+  "handle": "burr-32-double-link-chain",
+  "status": "ACTIVE",
+  "desc": "two links where one would do. heavy, plain, on purpose. the double link chain in solid 925 sterling silver. paired links, diamond cut, laid flat so it sits close and catches cold light. details solid 925 sterling silver necklace length: 18 / 20 / 22 / 24 in width: 2.8 / 4.5 / 6 / 7.5 / 8 mm weight: 6 to 48 g, depending on size and length lobster clasp stamped 925 which width 2.8 \u2013 4.5 mm: fine. layers well, or carries a pendant. 6 \u2013 7.5 mm: the everyday one. goes with everything. 8 mm: heavy. wear it on its own. care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. free us shipping. 30-day returns.",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_on_plaster_block_41421122_2K.jpg?v=1795881817",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Model_buttoning_white_shirt_64966caa_2K.jpg?v=1795881817",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Model_splashing_water_at_sink_d777824d_2K.jpg?v=1795881817",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_draped_on_block_2K_20261028122820.jpg?v=1795881817",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_on_plaster_block_8f13c051_2K.jpg?v=1795881817",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_chain_product_photography_2K_20261028130532.jpg?v=1795881817"
+  ],
+  "variants": [
+   {
+    "metal": "925 sterling silver",
+    "width": "2.8 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-DBLK-925-040-18",
+    "price": "63.00",
+    "grams": 6
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.8 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-DBLK-925-040-20",
+    "price": "63.00",
+    "grams": 7
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.8 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-DBLK-925-040-22",
+    "price": "63.00",
+    "grams": 7
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "2.8 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-DBLK-925-040-24",
+    "price": "63.00",
+    "grams": 8
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "4.5 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-DBLK-925-080-18",
+    "price": "158.00",
+    "grams": 13
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "4.5 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-DBLK-925-080-20",
+    "price": "63.00",
+    "grams": 14
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "4.5 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-DBLK-925-080-22",
+    "price": "63.00",
+    "grams": 15
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "4.5 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-DBLK-925-080-24",
+    "price": "63.00",
+    "grams": 17
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "6 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-DBLK-925-100-18",
+    "price": "198.00",
+    "grams": 21
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "6 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-DBLK-925-100-20",
+    "price": "63.00",
+    "grams": 23
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "6 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-DBLK-925-100-22",
+    "price": "63.00",
+    "grams": 26
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "6 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-DBLK-925-100-24",
+    "price": "63.00",
+    "grams": 28
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "7.5 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-DBLK-925-120-18",
+    "price": "223.00",
+    "grams": 25
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "7.5 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-DBLK-925-120-20",
+    "price": "63.00",
+    "grams": 28
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "7.5 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-DBLK-925-120-22",
+    "price": "63.00",
+    "grams": 31
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "7.5 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-DBLK-925-120-24",
+    "price": "63.00",
+    "grams": 34
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "8 mm",
+    "size": "18 in (46 cm)",
+    "sku": "B32-DBLK-925-150-18",
+    "price": "333.00",
+    "grams": 36
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "8 mm",
+    "size": "20 in (51 cm)",
+    "sku": "B32-DBLK-925-150-20",
+    "price": "63.00",
+    "grams": 40
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "8 mm",
+    "size": "22 in (56 cm)",
+    "sku": "B32-DBLK-925-150-22",
+    "price": "63.00",
+    "grams": 44
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "8 mm",
+    "size": "24 in (61 cm)",
+    "sku": "B32-DBLK-925-150-24",
+    "price": "63.00",
+    "grams": 48
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221528949105",
+  "title": "burr 32 \u00b7 flat byzantine chain bracelet",
+  "handle": "burr-32-flat-byzantine-chain-bracelet",
+  "status": "ACTIVE",
+  "desc": "the byzantine weave, laid flat. wide, heavy, quiet. the flat byzantine chain bracelet in solid 925 sterling silver. the classic byzantine weave pressed into a flat band, so it lies wide against the skin and reads solid from across the room. details solid 925 sterling silver bracelet length: 7 / 8 / 9 in width: 6 / 7.7 mm weight: 15 to 31 g, depending on size and length lobster clasp stamped 925 care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. free us shipping. 30-day returns.",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Edit_jewelry_image_background_2K_20261026204944.jpg?v=1795881818",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Modify_bracelet_image_background__2K_20261026205619.jpg?v=1795881818",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Change_bracelet_background_2K_20261026224724.jpg?v=1795881818",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Change_bracelet_background_and_l__2K_20261026224738.jpg?v=1795881818",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Man_lowering_needle_onto_vinyl_2K_20261026230101.jpg?v=1795881818"
+  ],
+  "variants": [
+   {
+    "metal": "925 sterling silver",
+    "width": "6 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-FLBZ-925-120-07",
+    "price": "199.00",
+    "grams": 15
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "6 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-FLBZ-925-120-08",
+    "price": "199.00",
+    "grams": 17
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "6 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-FLBZ-925-120-09",
+    "price": "199.00",
+    "grams": 19
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "7.7 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-FLBZ-925-150-07",
+    "price": "199.00",
+    "grams": 24
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "7.7 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-FLBZ-925-150-08",
+    "price": "199.00",
+    "grams": 27
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "7.7 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-FLBZ-925-150-09",
+    "price": "199.00",
+    "grams": 31
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16221528981873",
+  "title": "burr 32 \u00b7 square byzantine chain bracelet",
+  "handle": "square-byzantine-silver-chain-bracelet",
+  "status": "ACTIVE",
+  "desc": "four sides, woven tight. the oldest pattern we carry. the square byzantine chain bracelet in solid 925 sterling silver. links folded into each other and set in a square profile, dense and heavy, yet it moves like fabric. details solid 925 sterling silver bracelet length: 7 / 8 / 9 in width: 3.2 / 3.7 / 5 mm weight: 14 to 37 g, depending on size and length lobster clasp stamped 925 which width 3.2 mm: fine. layers well, or carries a pendant. 3.7 mm: the everyday one. goes with everything. 5 mm: heavy. wear it on its own. care wipe after wearing. keep away from perfume, chlorine and saltwater. store on its own. free us shipping. 30-day returns.",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/ChatGPTImageOct26_2026at07_14_18PM.jpg?v=1795881819",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Bracelet_on_concrete_block_2K_20261026193637.jpg?v=1795881819",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Restoring_and_upscaling_image_de__2K_20261026193809.jpg?v=1795881819",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Restoring_image_detail_and_quality_2K_20261026194204.jpg?v=1795881819",
+   "https://cdn.shopify.com/s/files/1/1094/9712/3185/files/Silver_bracelet_on_black_background_2K_20261026195413.jpg?v=1795881819"
+  ],
+  "variants": [
+   {
+    "metal": "925 sterling silver",
+    "width": "3.2 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-SQBZ-925-100-07",
+    "price": "199.00",
+    "grams": 14
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "3.2 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-SQBZ-925-100-08",
+    "price": "199.00",
+    "grams": 16
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "3.2 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-SQBZ-925-100-09",
+    "price": "199.00",
+    "grams": 18
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "3.7 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-SQBZ-925-120-07",
+    "price": "199.00",
+    "grams": 18
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "3.7 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-SQBZ-925-120-08",
+    "price": "199.00",
+    "grams": 21
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "3.7 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-SQBZ-925-120-09",
+    "price": "199.00",
+    "grams": 23
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "5 mm",
+    "size": "7 in (18 cm)",
+    "sku": "B32-SQBZ-925-150-07",
+    "price": "199.00",
+    "grams": 29
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "5 mm",
+    "size": "8 in (20 cm)",
+    "sku": "B32-SQBZ-925-150-08",
+    "price": "199.00",
+    "grams": 33
+   },
+   {
+    "metal": "925 sterling silver",
+    "width": "5 mm",
+    "size": "9 in (23 cm)",
+    "sku": "B32-SQBZ-925-150-09",
+    "price": "199.00",
+    "grams": 37
+   }
+  ]
+ }
+]
