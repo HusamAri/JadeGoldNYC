@@ -114,7 +114,7 @@ Widths and approximate weight (weight grows with length):
 
 ## S12 (12 variants, list 28 to 87 USD)
 
-**Title:** Mens Box Bracelet, 925 Sterling Silver, 1.4 to 2.7mm, 7 to 9in
+**Title:** Mens Box Chain Bracelet, 925 Sterling Silver, 1.4 to 2.7mm, 7 to 9in
 
 **Tags:** box chain bracelet, silver box bracelet, mens silver bracelet, 925 silver bracelet, sterling bracelet, square link chain, venetian bracelet, thin silver links, stacking bracelet, mens chain bracelet, solid 925 bracelet, mens wrist chain, minimal bracelet
 

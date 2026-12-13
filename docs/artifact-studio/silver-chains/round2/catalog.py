@@ -30,7 +30,7 @@ MODELS = {
               "flat, so the chain lies heavy and moves like one piece."),
         clasp="Lobster clasp on 4 and 4.9 mm, box clasp with a double safety lock on 6 to 9.5 mm",
         clasp_img="a sterling silver lobster clasp with a small end cap stamped 925",
-        hero_w={"N": "4.9", "B": "4.9"}  # lobster clasp widths; 6 mm and up use a box clasp,
+        hero_w={"N": "4.9", "B": "4.9"},  # lobster clasp widths; 6 mm and up use a box clasp
         tags_n=["miami cuban chain", "silver cuban chain", "mens silver chain", "cuban link necklace", "925 cuban chain",
                 "thick silver chain", "rhodium cuban chain", "sterling cuban", "solid silver chain", "mens cuban necklace",
                 "heavy silver chain", "cuban link chain", "silver chain men"],
