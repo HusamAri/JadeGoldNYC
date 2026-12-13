@@ -143,5 +143,6 @@
  "flaws": [
   "01: flaw: chain coiled in two concentric loops instead of one closed oval (one piece, clasp visible, black slate)",
   "05: minor: chain laid in three passes across the fingers (one chain, five fingers)"
- ]
+ ],
+ "exclude_slots": []
 }

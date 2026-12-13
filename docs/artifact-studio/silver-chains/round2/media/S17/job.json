@@ -1,0 +1,129 @@
+{
+ "id": "S17",
+ "model": "SQBZ",
+ "reference_media_ids": {
+  "macro": "b286aabd-323d-4597-aa14-b5aae1e09cf4",
+  "whole": "c2190a50-33cc-46c0-96db-ba3d4e2836b2"
+ },
+ "frames": [
+  {
+   "slot": "01 hero",
+   "n": "01",
+   "job_id": "37d8a213-7891-4c63-ae01-562379996d1f",
+   "file": "public/artifact/silver/S17/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/17453519-72ca-4b27-b0d4-7e0b20b78636.jpg",
+   "md5": "c3fe02537941cb8c2bd72f45d0a2dab8",
+   "qa": "flaw: loop reads bracelet-short for a necklace"
+  },
+  {
+   "slot": "02 worn",
+   "n": "02",
+   "job_id": "74e1b7a4-e557-4deb-a2d4-6ede56355d17",
+   "file": "public/artifact/silver/S17/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/71512d4e-957a-428c-a67e-efaa1ceafbb6.jpg",
+   "md5": "18bfa1ee63c24bd3b9dff50c03a1e572",
+   "qa": "ok"
+  },
+  {
+   "slot": "03 everyday",
+   "n": "03",
+   "job_id": "43fdf8a6-d346-4510-8a5a-11fac70e908d",
+   "file": "public/artifact/silver/S17/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/da2d7adc-e1fc-48d3-b65f-bc233e7c1042.jpg",
+   "md5": "03f44e09d0eef0ebdcdc2bc698e54634",
+   "qa": "ok"
+  },
+  {
+   "slot": "04 plinth",
+   "n": "04",
+   "job_id": "3be8cfe2-4693-4afc-b885-6c49b5fe03c8",
+   "file": "public/artifact/silver/S17/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/bb80c84f-b462-4754-8080-c01148fba2a7.jpg",
+   "md5": "aa6ef4b1c6215adbc1d5b78bf3a2c76d",
+   "qa": "ok"
+  },
+  {
+   "slot": "05 scale",
+   "n": "05",
+   "job_id": "ed50c5d6-b1ed-4012-8335-cce03222e49a",
+   "file": "public/artifact/silver/S17/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/a8a57f18-bd31-465f-b7f4-77fcc94f1bb4.jpg",
+   "md5": "90d07e3d25e9fde85871279987b88bd6",
+   "qa": "ok"
+  },
+  {
+   "slot": "06 macro",
+   "n": "06",
+   "job_id": "8894af85-6439-485c-97c1-cf5d178bd335",
+   "file": "public/artifact/silver/S17/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/06b3a92e-70e6-488c-8c75-d688202373bc.jpg",
+   "md5": "5c99e9839a2dbc7e65033a7e8daf3438",
+   "qa": "ok"
+  },
+  {
+   "slot": "07 still life",
+   "n": "07",
+   "job_id": "30983014-abc5-4850-b6b0-d1b4a29f094a",
+   "file": "public/artifact/silver/S17/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/03bd33dc-deb8-4e72-bf2e-1f0f6abf6241.jpg",
+   "md5": "6c5ba982f4d6c04d5819a9fe1ecc8351",
+   "qa": "flaw: chain lies open with a detached end cap, reads unfastened"
+  },
+  {
+   "slot": "08 gift box",
+   "n": "08",
+   "job_id": "396586c3-b573-4930-8172-2606ab98d912",
+   "file": "public/artifact/silver/S17/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/a998b99e-15ec-479b-8739-049dbce757a4.jpg",
+   "md5": "7b68616b9abea5d99d94ec414f1245b4",
+   "qa": "flaw: loop reads bracelet-short for a necklace"
+  },
+  {
+   "slot": "09 clasp",
+   "n": "09",
+   "job_id": "e6c7df21-6b1b-4823-aecc-0ada6bf439f4",
+   "file": "public/artifact/silver/S17/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/268d290b-5eae-4176-9ed6-5d64bc38cf4d.jpg",
+   "md5": "3a9e5637af484be078acf0cc3dd0eb0b",
+   "qa": "ok"
+  },
+  {
+   "slot": "10 editorial",
+   "n": "10",
+   "job_id": "5f86e8e0-7300-4ba3-9923-2384cdff42d9",
+   "file": "public/artifact/silver/S17/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/289df65b-8d9e-4c2f-ae5a-9478174f7ad1.jpg",
+   "md5": "299d8ff9c08eb451b9b007518847401a",
+   "qa": "ok"
+  }
+ ],
+ "video": {
+  "job_id": "7fd88b4c-fd25-4151-bd7d-7fb0c08f54c9",
+  "file": "docs/artifact-studio/silver-chains/round2/media/S17/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/74b4ba93-bd8f-436c-97cd-092e55bcede6.mp4",
+  "md5": "0cc590b28684caec1c9083bf120d40b9",
+  "qa": "pass",
+  "note": "four cuts, same byzantine chain, no text; cut 2 loop reads bracelet-short for a necklace",
+  "cut_boundaries_s": [
+   0,
+   2.5,
+   5.0,
+   7.5,
+   10.0
+  ]
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": [
+  "01: flaw: loop reads bracelet-short for a necklace",
+  "07: flaw: chain lies open with a detached end cap, reads unfastened",
+  "08: flaw: loop reads bracelet-short for a necklace"
+ ],
+ "exclude_slots": [
+  "07",
+  "08"
+ ]
+}

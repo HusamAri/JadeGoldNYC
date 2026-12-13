@@ -146,5 +146,8 @@
   "07: minor: 925 stamp readable outside frame 09",
   "08: minor: 925 stamps readable outside frame 09",
   "video: flat lay in cut 2 (2.5-5.0 s) is a small circle that reads bracelet length"
+ ],
+ "exclude_slots": [
+  "07"
  ]
 }

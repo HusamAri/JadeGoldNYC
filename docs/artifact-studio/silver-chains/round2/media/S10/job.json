@@ -143,5 +143,9 @@
  "flaws": [
   "04: flaw: hand rises out of a hole in the plinth",
   "09: flaw: beads smooth, not diamond-cut faceted"
+ ],
+ "exclude_slots": [
+  "04",
+  "09"
  ]
 }

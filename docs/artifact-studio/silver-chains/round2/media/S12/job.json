@@ -143,5 +143,9 @@
  "flaws": [
   "03: minor: composition close to 02 (hand flat on surface, same angle)",
   "04: flaw: hand rises out of a hole in the plinth"
+ ],
+ "exclude_slots": [
+  "04",
+  "08"
  ]
 }

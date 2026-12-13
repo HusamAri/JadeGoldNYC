@@ -1,0 +1,126 @@
+{
+ "id": "S15",
+ "model": "FLBZ",
+ "reference_media_ids": {
+  "macro": "8c170c23-cc04-43c1-8c0c-3cbf5d6c24e8",
+  "whole": "0ab905aa-e62a-415a-94c3-6ac151c9646e"
+ },
+ "frames": [
+  {
+   "slot": "01 hero",
+   "n": "01",
+   "job_id": "85e1f503-2ecc-4af2-9a12-3794e5b28f2e",
+   "file": "public/artifact/silver/S15/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/a381f6ab-0b34-41fd-babb-f27fc5b2e1c0.jpg",
+   "md5": "18a2897dff9d8f38a9f9476e15b10cf6",
+   "qa": "ok; loop reads bracelet-short for a necklace"
+  },
+  {
+   "slot": "02 worn",
+   "n": "02",
+   "job_id": "c0f7fecc-c105-40ab-8702-2e68f27d27d3",
+   "file": "public/artifact/silver/S15/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/4cdc8ace-8eb3-44ef-a6a9-39b71663547d.jpg",
+   "md5": "e9cb4b7182cd58b33bad79c0df2a5385",
+   "qa": "ok"
+  },
+  {
+   "slot": "03 everyday",
+   "n": "03",
+   "job_id": "fda6d186-405b-42dd-8f92-78d7f7cc6472",
+   "file": "public/artifact/silver/S15/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/03f163de-3ea3-4e28-bae8-d5f54f85cb92.jpg",
+   "md5": "30cb8b891be51a395b425d455b4ba0ef",
+   "qa": "ok"
+  },
+  {
+   "slot": "04 plinth",
+   "n": "04",
+   "job_id": "923040ce-410f-47e5-a6b4-0f3a2e924b4c",
+   "file": "public/artifact/silver/S15/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/c193b3ed-2274-49c4-8b75-a631efb50b51.jpg",
+   "md5": "2578a577fa77eb7481529e74e6b43923",
+   "qa": "ok"
+  },
+  {
+   "slot": "05 scale",
+   "n": "05",
+   "job_id": "dbdd4ec1-0bf4-472f-afb4-f92e7433e4cf",
+   "file": "public/artifact/silver/S15/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/78c85c99-85e6-44cd-b201-40963bc5e42d.jpg",
+   "md5": "a8ccc5b33abb6013ef8b57b5365f3cd4",
+   "qa": "ok"
+  },
+  {
+   "slot": "06 macro",
+   "n": "06",
+   "job_id": "ee863875-7f6e-45f9-96c0-764965a8d8aa",
+   "file": "public/artifact/silver/S15/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/4ecddefe-0c96-484a-9258-61088f24e890.jpg",
+   "md5": "bdd146dd67440a5e9ecf6f2759c55aab",
+   "qa": "flaw: macro reads rounded byzantine rather than flat; end caps cylindrical"
+  },
+  {
+   "slot": "07 still life",
+   "n": "07",
+   "job_id": "4747e0a3-8ba9-4258-a32c-7386859d0e30",
+   "file": "public/artifact/silver/S15/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/28f56523-d75d-4c6b-9e50-42aa21e634c9.jpg",
+   "md5": "eb03a3450dd04e0cb64817eb1f0843cd",
+   "qa": "ok"
+  },
+  {
+   "slot": "08 gift box",
+   "n": "08",
+   "job_id": "15feb7c2-e59f-4162-a72c-3c2a99af9591",
+   "file": "public/artifact/silver/S15/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/8d4074cd-941c-47a0-8247-156988bfdcfb.jpg",
+   "md5": "6f2be2df49a8bde083d676cf5df32f3e",
+   "qa": "ok"
+  },
+  {
+   "slot": "09 clasp",
+   "n": "09",
+   "job_id": "32126581-ecf1-4000-b93d-5c82a7c3c4a2",
+   "file": "public/artifact/silver/S15/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/5d435ba2-aae5-487c-a455-38bc50efea7e.jpg",
+   "md5": "48876d3dbff6c53998688692be315864",
+   "qa": "ok"
+  },
+  {
+   "slot": "10 editorial",
+   "n": "10",
+   "job_id": "85b68612-b83d-4120-807a-1ae9bcf105a8",
+   "file": "public/artifact/silver/S15/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/f032e4a5-3f9b-4677-83c0-1816d5f41a24.jpg",
+   "md5": "cece7d67a95a6417abe035f140d02d0a",
+   "qa": "ok"
+  }
+ ],
+ "video": {
+  "job_id": "3b052ebf-cf38-4950-a46e-72985bdc5608",
+  "file": "docs/artifact-studio/silver-chains/round2/media/S15/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/726b14c4-38af-432a-ace3-13547b40117d.mp4",
+  "md5": "bc8222a1bc52a6ed69ace6e218e45115",
+  "qa": "pass",
+  "note": "four cuts, same byzantine chain, no text; cut 2 loop reads short for a necklace",
+  "cut_boundaries_s": [
+   0,
+   2.5,
+   5.0,
+   7.5,
+   10.0
+  ]
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": [
+  "06: flaw: macro reads rounded byzantine rather than flat; end caps cylindrical"
+ ],
+ "exclude_slots": [
+  "06"
+ ]
+}

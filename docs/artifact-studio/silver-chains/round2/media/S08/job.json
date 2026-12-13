@@ -145,5 +145,9 @@
   "05: minor: no clasp or ends visible",
   "08: flaw: chain coiled in two or more loops in the gift box, reads necklace length",
   "video: cut 3 (5.0-7.5 s) shows lower face above the chin"
+ ],
+ "exclude_slots": [
+  "04",
+  "08"
  ]
 }

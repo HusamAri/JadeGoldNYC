@@ -145,5 +145,6 @@
   "02: minor: model skin tone differs between worn frames (02/05 dark, 03/10 light)",
   "09: minor: two 925 stamps (both end caps)",
   "video: flat lay in cut 2 (2.5-5.0 s) is a small circle that reads bracelet length"
- ]
+ ],
+ "exclude_slots": []
 }

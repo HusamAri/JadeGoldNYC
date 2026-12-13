@@ -1,0 +1,124 @@
+{
+ "id": "S18",
+ "model": "SQBZ",
+ "reference_media_ids": {
+  "macro": "b286aabd-323d-4597-aa14-b5aae1e09cf4",
+  "whole": "c2190a50-33cc-46c0-96db-ba3d4e2836b2"
+ },
+ "frames": [
+  {
+   "slot": "01 hero",
+   "n": "01",
+   "job_id": "1f1dfc81-25be-4149-ba7e-e32ac13fc1c1",
+   "file": "public/artifact/silver/S18/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/137be9ab-e3e2-4fe5-a24c-fce2794f5db1.jpg",
+   "md5": "d61acdf258e7951705973f94027396cc",
+   "qa": "ok"
+  },
+  {
+   "slot": "02 worn",
+   "n": "02",
+   "job_id": "3c10fde6-2c33-4ea9-ba7c-183b610a8d5b",
+   "file": "public/artifact/silver/S18/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/71495029-cc75-4714-bc18-e93f499b0890.jpg",
+   "md5": "424a2028712fa51acfb823bf0c16aeaf",
+   "qa": "ok"
+  },
+  {
+   "slot": "03 everyday",
+   "n": "03",
+   "job_id": "2483e2ac-879c-432a-b692-8182fdd5b61b",
+   "file": "public/artifact/silver/S18/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/fbfde277-7b35-4f1e-acbb-cea5ddf3919c.jpg",
+   "md5": "39e4d60a0196b2cde4c7e60a74b39aee",
+   "qa": "ok"
+  },
+  {
+   "slot": "04 plinth",
+   "n": "04",
+   "job_id": "c27fe4c4-e138-435e-95c2-98c48f0ec50a",
+   "file": "public/artifact/silver/S18/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/34b1df86-6c68-4371-bbb7-3b2b44a2d399.jpg",
+   "md5": "5804d851bf27e844145271f228dd6153",
+   "qa": "ok; hand rises out of the plinth (odd staging)"
+  },
+  {
+   "slot": "05 scale",
+   "n": "05",
+   "job_id": "588175f7-fed3-4fba-9b3e-580a5f9a225d",
+   "file": "public/artifact/silver/S18/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/46637467-56f9-4143-9c00-747ff0779f96.jpg",
+   "md5": "c3e6cef1eb4c6004aa2c9cab1a68c145",
+   "qa": "ok"
+  },
+  {
+   "slot": "06 macro",
+   "n": "06",
+   "job_id": "b40d8a03-e761-489f-bb9e-91c871bd3cc1",
+   "file": "public/artifact/silver/S18/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/5570b37c-ee83-4e36-b926-15abf4295942.jpg",
+   "md5": "4fc2642c71e4ce3d1190563c2d219722",
+   "qa": "ok"
+  },
+  {
+   "slot": "07 still life",
+   "n": "07",
+   "job_id": "42f4ba08-adbe-41bb-8290-bc72af19a0b2",
+   "file": "public/artifact/silver/S18/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/0b4a81e8-4ab9-4477-852b-0163be15b7e0.jpg",
+   "md5": "46063f9f42b2b806e8716783e68126b7",
+   "qa": "ok"
+  },
+  {
+   "slot": "08 gift box",
+   "n": "08",
+   "job_id": "3d8ac80a-2af1-4a3c-a5fd-fad051831360",
+   "file": "public/artifact/silver/S18/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/a0c073ff-ff12-4cb6-96de-68061a00506c.jpg",
+   "md5": "733c16ebad7dd3f630d0f4582dcb9d50",
+   "qa": "ok"
+  },
+  {
+   "slot": "09 clasp",
+   "n": "09",
+   "job_id": "7ae379cd-1762-4f34-9750-ef220b49a75e",
+   "file": "public/artifact/silver/S18/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/aeeef9bc-9b9c-4337-9ceb-4785be80420c.jpg",
+   "md5": "824154a3862a87e136382580a71f46c6",
+   "qa": "ok"
+  },
+  {
+   "slot": "10 editorial",
+   "n": "10",
+   "job_id": "01550217-2d37-4612-a81f-f268f0e406ee",
+   "file": "public/artifact/silver/S18/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/e8a7636f-ba30-4895-a706-56ea477654a1.jpg",
+   "md5": "b0c6a3535a38853412064176cc68ab41",
+   "qa": "ok"
+  }
+ ],
+ "video": {
+  "job_id": "d798237e-d647-4f0d-b706-69ad072c07b9",
+  "file": "docs/artifact-studio/silver-chains/round2/media/S18/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/0e3847c1-1005-46ee-aa6a-937eac479a94.mp4",
+  "md5": "a8636334995ad6ab6bb6bd1db2f58b72",
+  "qa": "pass",
+  "note": "four cuts, same byzantine bracelet, no text; cut 2 lies open and both ends look like they carry a clasp; metal reads grey rather than bright white in cuts 1 and 2",
+  "cut_boundaries_s": [
+   0,
+   2.5,
+   5.0,
+   7.5,
+   10.0
+  ]
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": [],
+ "exclude_slots": [
+  "04"
+ ]
+}

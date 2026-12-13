@@ -1,0 +1,134 @@
+{
+ "id": "S14",
+ "model": "DBLK",
+ "reference_media_ids": {
+  "macro": "587784f6-60c2-4e10-a534-b3d0f66ce6f7",
+  "whole": "2ca4cfad-1faa-4ed8-b303-78adfc613ed1"
+ },
+ "frames": [
+  {
+   "slot": "01 hero",
+   "n": "01",
+   "job_id": "244f4d1c-967b-4300-97df-aa54bc0d108d",
+   "file": "public/artifact/silver/S14/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/3a26fdfd-a405-46ee-b1cc-a0fb6d447e38.jpg",
+   "md5": "ceb7acc3e0074ae5a335ce9164d7e53e",
+   "qa": "ok"
+  },
+  {
+   "slot": "02 worn",
+   "n": "02",
+   "job_id": "16fd7c0c-113f-4fb3-843b-08f097ba2628",
+   "file": "public/artifact/silver/S14/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/e12a54cc-89ef-4da9-a240-125d9c8ffde8.jpg",
+   "md5": "73445c01a222a9569689b37d0e957801",
+   "qa": "flaw: worn bracelet reads as two rows / double wrap"
+  },
+  {
+   "slot": "03 everyday",
+   "n": "03",
+   "job_id": "96109ccf-80be-4c17-81ba-506224c59180",
+   "file": "public/artifact/silver/S14/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/0b3131c3-738d-466f-83b3-3f716485720c.jpg",
+   "md5": "6efbd978c0f61fb9577b7dbe64e04f12",
+   "qa": "ok"
+  },
+  {
+   "slot": "04 plinth",
+   "n": "04",
+   "job_id": "52050381-cb42-4a90-ae63-ec70128b8b5f",
+   "file": "public/artifact/silver/S14/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/3ba9fde1-8610-4079-88ba-7426b375847e.jpg",
+   "md5": "f81758c585e185efbaee7ad7b1155470",
+   "qa": "ok; hand rises out of the plinth (odd staging)"
+  },
+  {
+   "slot": "05 scale",
+   "n": "05",
+   "job_id": "e57197b6-f48e-4d8c-b51d-485cbb634af6",
+   "file": "public/artifact/silver/S14/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/82387018-f6b6-46f7-85b2-03de3a2f4e1b.jpg",
+   "md5": "3e779143b3f7662fcfb64e3c8bbeb816",
+   "qa": "ok; reads slightly long"
+  },
+  {
+   "slot": "06 macro",
+   "n": "06",
+   "job_id": "a735f911-b607-42ec-a186-64d8589317ca",
+   "file": "public/artifact/silver/S14/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/2b8de74f-83c8-4ded-9b2f-d10fc1a028ba.jpg",
+   "md5": "5e6ffcbe6147481bad70fe1dc9c51cd0",
+   "qa": "ok"
+  },
+  {
+   "slot": "07 still life",
+   "n": "07",
+   "job_id": "6663d5b5-1545-4b96-964c-a9673b7dd47f",
+   "file": "public/artifact/silver/S14/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/17e84e95-10cd-4564-b688-a26479ed5727.jpg",
+   "md5": "5c02a784f1a0dd0ac6014c7fb67b60b4",
+   "qa": "flaw: links read as single curb at this scale"
+  },
+  {
+   "slot": "08 gift box",
+   "n": "08",
+   "job_id": "c0327a14-6ca1-4910-a99b-5d4d66c7ae03",
+   "file": "public/artifact/silver/S14/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/4584d385-982f-46bb-b4c6-b8b48f335b34.jpg",
+   "md5": "36c4d744d9f19908e6f389ab453188a4",
+   "qa": "flaw: bracelet coiled in two concentric loops, reads necklace length"
+  },
+  {
+   "slot": "09 clasp",
+   "n": "09",
+   "job_id": "479d281e-6c55-408b-9ebe-3e46afc80445",
+   "file": "public/artifact/silver/S14/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/e608d65f-8a21-4a52-9258-fd8f89d90b73.jpg",
+   "md5": "36974f9c4228a630b5875cc294180df0",
+   "qa": "ok"
+  },
+  {
+   "slot": "10 editorial",
+   "n": "10",
+   "job_id": "6e9daa5e-364c-463f-8294-0483cedbc8cb",
+   "file": "public/artifact/silver/S14/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/3d34fa23-5b62-4b36-b001-cb2814948511.jpg",
+   "md5": "5690dd36fcba7e13a5cd313ea1aa1457",
+   "qa": "ok"
+  }
+ ],
+ "video": {
+  "job_id": "715bf60e-379e-418f-9da4-a2f2356eed69",
+  "file": "docs/artifact-studio/silver-chains/round2/media/S14/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/d0fb869a-87a8-49d4-a3ad-058eb521a9c4.mp4",
+  "md5": "101a279ea4ebf9798be4b26b29e1e42c",
+  "qa": "flaw",
+  "note": "cuts 3 and 4 (5.0 to 10.0 s) show the bracelet as two rows / double wrap on the wrist and a blurred lower face in the background; cuts 1 and 2 (0 to 5.0 s) are correct. Two cuts affected, so no single-cut trim applies; cut boundaries about 2.5, 5.0, 7.5 s",
+  "cut_boundaries_s": [
+   0,
+   2.5,
+   5.0,
+   7.5,
+   10.0
+  ],
+  "original_public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/2596abba-22e6-442d-8951-505250d2d0fb.mp4",
+  "trim": "first two cuts (0 to 4.96 s) slowed 1.12x to 5.58 s; cuts 3 and 4 dropped"
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": [
+  "02: flaw: worn bracelet reads as two rows / double wrap",
+  "07: flaw: links read as single curb at this scale",
+  "08: flaw: bracelet coiled in two concentric loops, reads necklace length",
+  "video: cuts 3 and 4 (5.0 to 10.0 s) show the bracelet as two rows / double wrap on the wrist and a blurred lower face in the background; cuts 1 and 2 (0 to 5.0 s) are correct. Two cuts affected, so no single-cut trim applies; cut boundaries about 2.5, 5.0, 7.5 s"
+ ],
+ "exclude_slots": [
+  "02",
+  "04",
+  "07",
+  "08"
+ ]
+}

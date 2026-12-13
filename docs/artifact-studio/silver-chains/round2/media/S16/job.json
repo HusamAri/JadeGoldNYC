@@ -1,0 +1,129 @@
+{
+ "id": "S16",
+ "model": "FLBZ",
+ "reference_media_ids": {
+  "macro": "8c170c23-cc04-43c1-8c0c-3cbf5d6c24e8",
+  "whole": "0ab905aa-e62a-415a-94c3-6ac151c9646e"
+ },
+ "frames": [
+  {
+   "slot": "01 hero",
+   "n": "01",
+   "job_id": "34a9092b-acbf-4586-8871-8092a1451a85",
+   "file": "public/artifact/silver/S16/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/b1d98088-fed2-47a3-8aa8-e815a74949a0.jpg",
+   "md5": "cfd8f7716149976180c9bf206bdf1b71",
+   "qa": "ok"
+  },
+  {
+   "slot": "02 worn",
+   "n": "02",
+   "job_id": "dc16a726-9cdf-4c81-b169-8332a34d9443",
+   "file": "public/artifact/silver/S16/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/39cbbdfc-1c8a-470f-a5cd-bb362ace5342.jpg",
+   "md5": "71192a811e21995cda80f9ed5e40eb33",
+   "qa": "ok"
+  },
+  {
+   "slot": "03 everyday",
+   "n": "03",
+   "job_id": "60ec1c40-a403-4957-8c67-a1e8d44135fc",
+   "file": "public/artifact/silver/S16/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/add97cbd-da0b-4fec-af5b-57b124be5e3a.jpg",
+   "md5": "cf33ed68bb9478dba68623fc350ab5ea",
+   "qa": "ok"
+  },
+  {
+   "slot": "04 plinth",
+   "n": "04",
+   "job_id": "8b3c1df3-fc83-4ff2-96fe-1aa0b8b21f3b",
+   "file": "public/artifact/silver/S16/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/9900628c-2e0a-4c2b-b899-7fc7ec502bca.jpg",
+   "md5": "59b3560271d73298b4e7a79453e1033f",
+   "qa": "ok; hand rises out of the plinth (odd staging)"
+  },
+  {
+   "slot": "05 scale",
+   "n": "05",
+   "job_id": "a230ccab-7b8e-4915-99df-dd5463326cba",
+   "file": "public/artifact/silver/S16/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/f2c745c0-dace-424a-85ef-51ea03d42c8a.jpg",
+   "md5": "49381bf1414ea878e7653c63886b8fd5",
+   "qa": "ok"
+  },
+  {
+   "slot": "06 macro",
+   "n": "06",
+   "job_id": "ee9afc92-64f7-4a3f-a985-f17d43375e84",
+   "file": "public/artifact/silver/S16/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/9ae0e0ca-b45f-44e2-911f-86dc19048780.jpg",
+   "md5": "2f9164c0687851c633d4fd8a5d1d6714",
+   "qa": "flaw: macro reads rounded rather than flat"
+  },
+  {
+   "slot": "07 still life",
+   "n": "07",
+   "job_id": "de25805b-31f7-4d99-bf2c-5f6d847651bf",
+   "file": "public/artifact/silver/S16/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/77df8662-852c-4012-9af9-5cefc0e50f14.jpg",
+   "md5": "5805a2810b599e56eabc9de90809babc",
+   "qa": "ok"
+  },
+  {
+   "slot": "08 gift box",
+   "n": "08",
+   "job_id": "36871a0d-446a-4229-a8d8-d7a65cb06424",
+   "file": "public/artifact/silver/S16/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/6cf9241b-e794-43fe-873e-a7b5286720b7.jpg",
+   "md5": "9adf34f983e6c110dad979017279c27a",
+   "qa": "flaw: two concentric coils in the box, reads as two pieces / necklace length"
+  },
+  {
+   "slot": "09 clasp",
+   "n": "09",
+   "job_id": "d1492eeb-8b96-4975-ab3e-a5808c96aa1b",
+   "file": "public/artifact/silver/S16/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/01242bbb-de5e-49ef-b463-2988cfdf2d88.jpg",
+   "md5": "5aec097a8fb788630be2dc259f079442",
+   "qa": "ok"
+  },
+  {
+   "slot": "10 editorial",
+   "n": "10",
+   "job_id": "112781fd-6e6d-4e6a-b4ab-03bf60b5a84e",
+   "file": "public/artifact/silver/S16/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/f32f64ea-466b-4285-92d2-d922ed0a4a2a.jpg",
+   "md5": "c9d849cd14e1674e6a4f27e1ac114b7b",
+   "qa": "ok"
+  }
+ ],
+ "video": {
+  "job_id": "34a785f4-78b8-40f2-8254-e4c7cb8d564c",
+  "file": "docs/artifact-studio/silver-chains/round2/media/S16/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/3cc0ccc3-e0f5-4352-a4b3-cdbace8beed0.mp4",
+  "md5": "6d40b90f3306f10b94188dfa1831afc2",
+  "qa": "pass",
+  "note": "four cuts, same byzantine bracelet, no text; cut 4 (7.5 to 10.0 s) shows the lower face (lips, chin) out of focus",
+  "cut_boundaries_s": [
+   0,
+   2.5,
+   5.0,
+   7.5,
+   10.0
+  ]
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": [
+  "06: flaw: macro reads rounded rather than flat",
+  "08: flaw: two concentric coils in the box, reads as two pieces / necklace length"
+ ],
+ "exclude_slots": [
+  "04",
+  "06",
+  "08"
+ ]
+}

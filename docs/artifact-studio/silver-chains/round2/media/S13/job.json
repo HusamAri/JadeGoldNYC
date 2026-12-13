@@ -1,0 +1,127 @@
+{
+ "id": "S13",
+ "model": "DBLK",
+ "reference_media_ids": {
+  "macro": "587784f6-60c2-4e10-a534-b3d0f66ce6f7",
+  "whole": "2ca4cfad-1faa-4ed8-b303-78adfc613ed1"
+ },
+ "frames": [
+  {
+   "slot": "01 hero",
+   "n": "01",
+   "job_id": "3b1df70f-e767-4007-8fde-1c2b44b3da1a",
+   "file": "public/artifact/silver/S13/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/5f65ff02-d41d-4733-9aee-004faf252f8e.jpg",
+   "md5": "a151f059a24faa48bf58dfa713852ff9",
+   "qa": "ok; loop reads on the short side for a necklace"
+  },
+  {
+   "slot": "02 worn",
+   "n": "02",
+   "job_id": "b1b737f6-3104-4b8b-bf67-5faec1e6ea65",
+   "file": "public/artifact/silver/S13/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/45be9337-fa71-446c-b3bd-9698316231a1.jpg",
+   "md5": "a7cb8ca2ac54557c586224149a08dfc2",
+   "qa": "ok"
+  },
+  {
+   "slot": "03 everyday",
+   "n": "03",
+   "job_id": "2a90209b-9013-44c4-9afb-90ecfdc08d74",
+   "file": "public/artifact/silver/S13/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/0b4dd718-5415-44a9-be2d-fb0c7f58348e.jpg",
+   "md5": "28c056333085eebb2f1bc2cc30e30277",
+   "qa": "ok"
+  },
+  {
+   "slot": "04 plinth",
+   "n": "04",
+   "job_id": "b43ead99-1fdc-49b5-a8ae-046b1d997dec",
+   "file": "public/artifact/silver/S13/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/9f596a93-f98b-4b5a-866e-6093c4f3c50a.jpg",
+   "md5": "4e549ef0b7c45ee91c948e6762a102ff",
+   "qa": "ok"
+  },
+  {
+   "slot": "05 scale",
+   "n": "05",
+   "job_id": "43f90eb6-e038-49b9-ba17-2e78176f8592",
+   "file": "public/artifact/silver/S13/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/03bcba5b-316c-46d5-b248-d8ecdeccf383.jpg",
+   "md5": "8b8caeb0bbf08104cf2d58f747860c93",
+   "qa": "ok"
+  },
+  {
+   "slot": "06 macro",
+   "n": "06",
+   "job_id": "b9bc0181-3681-4417-865f-b8436b7d7bda",
+   "file": "public/artifact/silver/S13/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/7dc5b6af-6d47-47eb-ba3c-7d44cf1a0ed2.jpg",
+   "md5": "f8786fe958a4c39c4cb8279a7be27403",
+   "qa": "ok"
+  },
+  {
+   "slot": "07 still life",
+   "n": "07",
+   "job_id": "2e623fd6-e878-4464-8e6e-a6cf666d1366",
+   "file": "public/artifact/silver/S13/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/bdb1e7ea-7379-4981-a42f-e2ad0ea24fc2.jpg",
+   "md5": "afcb6a76492395bc9a8d36df74957118",
+   "qa": "ok"
+  },
+  {
+   "slot": "08 gift box",
+   "n": "08",
+   "job_id": "1830d15a-83ce-4a80-9fb0-2500535a2de0",
+   "file": "public/artifact/silver/S13/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/19dfcdea-bc1b-4061-91c5-53612988fe6c.jpg",
+   "md5": "01e255b65cb64a00ce0bf8c6199cb425",
+   "qa": "flaw: a loose duplicated clasp piece sits in the middle of the gift box"
+  },
+  {
+   "slot": "09 clasp",
+   "n": "09",
+   "job_id": "677c1209-6c11-49f3-8470-3db1910e8efc",
+   "file": "public/artifact/silver/S13/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/c976091f-f566-4ae5-aaa3-822819341661.jpg",
+   "md5": "329b173771290370ba45d472ea03f3f2",
+   "qa": "ok"
+  },
+  {
+   "slot": "10 editorial",
+   "n": "10",
+   "job_id": "e5d38707-0a54-4611-8123-fed8de1bdefb",
+   "file": "public/artifact/silver/S13/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/204fca25-cf4e-4f49-afb6-13c4beb651e0.jpg",
+   "md5": "21c822bc1a7aff880f3c670095369766",
+   "qa": "flaw: chain reads finer than 6 mm"
+  }
+ ],
+ "video": {
+  "job_id": "25c48102-66c4-4a3c-9d8d-f75080a4d355",
+  "file": "docs/artifact-studio/silver-chains/round2/media/S13/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/0ad0a835-276d-4050-a5b0-1dcbb8e8253e.mp4",
+  "md5": "03b20336a310009bb63b3dc260894edc",
+  "qa": "pass",
+  "note": "four cuts, same double link chain, no text; cut 2 loop reads bracelet-short; faint mark on the end tag in cut 1",
+  "cut_boundaries_s": [
+   0,
+   2.5,
+   5.0,
+   7.5,
+   10.0
+  ]
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": [
+  "08: flaw: a loose duplicated clasp piece sits in the middle of the gift box",
+  "10: flaw: chain reads finer than 6 mm"
+ ],
+ "exclude_slots": [
+  "08"
+ ]
+}

@@ -9,11 +9,12 @@ PP = "1516269491381"
 
 def alt(l, slot):
     base = l["title"].split(",")[0]
-    return {"01 hero": f"{base} in 925 sterling silver on black slate", "02 worn": f"Man wearing the {base.lower()}",
+    d = {"01 hero": f"{base} in 925 sterling silver on black slate", "02 worn": f"Man wearing the {base.lower()}",
             "03 everyday": f"{base} worn with a linen shirt", "04 plinth": f"{base} shown on a stone plinth",
             "05 scale": f"{base} across a hand for scale", "06 macro": f"Close up of the {base.lower()} links",
             "07 still life": f"{base} on a stone slab", "08 gift box": f"{base} in its gift box",
-            "09 clasp": f"Clasp of the {base.lower()} stamped 925", "10 editorial": f"{base} worn with a tailored jacket"}[slot]
+            "09 clasp": f"Clasp of the {base.lower()} stamped 925", "10 editorial": f"{base} worn with a tailored jacket"}
+    return next(v for k, v in d.items() if k[:2] == slot[:2])
 
 
 def payload(lid, media=True):
@@ -35,8 +36,8 @@ def payload(lid, media=True):
                             sku_on_property=["513", "514"]))
     if media:
         job = json.load(open(os.path.join(HERE, "media", lid, "job.json")))
-        skip = set(job.get("exclude_slots", []))
-        frames = sorted((f for f in job["frames"] if f["slot"] not in skip), key=lambda f: f["slot"])
+        skip = {x[:2] for x in job.get("exclude_slots", [])}
+        frames = sorted((f for f in job["frames"] if f["slot"][:2] not in skip), key=lambda f: f["slot"])
         p["images"] = [dict(url=f["public_url"], alt_text=alt(l, f["slot"])) for f in frames]
         if job.get("video", {}).get("public_url") and not job["video"].get("exclude"):
             p["videos"] = [dict(url=job["video"]["public_url"])]
