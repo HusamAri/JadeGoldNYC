@@ -1,0 +1,155 @@
+{
+ "id": "S20",
+ "model": "RBIS",
+ "piece": "bracelet",
+ "reference_media_ids": {
+  "macro": "3cc3183a-c59b-4424-9194-8eb76e1c2a3c",
+  "whole": "922f523d-59be-43ba-97bb-d0cb6c60fa50"
+ },
+ "image_params": {
+  "model": "nano_banana_2",
+  "resolution": "2k",
+  "aspect_ratio": "1:1",
+  "count": 1,
+  "use_unlim": false
+ },
+ "frames": [
+  {
+   "slot": "01 hero",
+   "job_id": "31625b7b-a1ce-405d-aa8d-2a830fefb480",
+   "file": "public/artifact/silver/S20/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/86f7cc5a-34d4-447c-9481-bc52e7ef00d7.jpg",
+   "media_id": "86f7cc5a-34d4-447c-9481-bc52e7ef00d7",
+   "md5": "dd6aac958d77be9bb5ddeb089b9eec56",
+   "qa": "ok"
+  },
+  {
+   "slot": "02 worn",
+   "job_id": "5fa7f890-6ca0-4a24-a3b1-3401fe5b2567",
+   "file": "public/artifact/silver/S20/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/dcba48f5-8166-4947-8755-531581866815.jpg",
+   "media_id": "dcba48f5-8166-4947-8755-531581866815",
+   "md5": "a35237492c869a31d29eeeab415a17f9",
+   "qa": "ok"
+  },
+  {
+   "slot": "03 everyday",
+   "job_id": "e8125bf8-b507-4ba3-92e4-f4dde45405cc",
+   "file": "public/artifact/silver/S20/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/8f319976-eae0-4b7f-a441-da458d0b1cad.jpg",
+   "media_id": "8f319976-eae0-4b7f-a441-da458d0b1cad",
+   "md5": "78dfd55db16b4e747fb9872fdda5c940",
+   "qa": "ok"
+  },
+  {
+   "slot": "04 plinth",
+   "job_id": "0cfa3594-80bd-408a-a076-41f9ba7aa4e3",
+   "file": "public/artifact/silver/S20/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/b479398a-6674-48f5-a34a-5a5e184d40d4.jpg",
+   "media_id": "b479398a-6674-48f5-a34a-5a5e184d40d4",
+   "md5": "c4a966a28c625999f2e0e65f350896ad",
+   "qa": "ok"
+  },
+  {
+   "slot": "05 scale",
+   "job_id": "1c7ba89e-5c47-4198-9b05-123ecb5e4bfb",
+   "file": "public/artifact/silver/S20/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/c6f5b64b-0fba-427f-b8f9-8c3939b6b2e8.jpg",
+   "media_id": "c6f5b64b-0fba-427f-b8f9-8c3939b6b2e8",
+   "md5": "a1270e2271d60dda13bb8a1c4b66ad65",
+   "qa": "ok; both ends leave the frame, length not readable"
+  },
+  {
+   "slot": "06 macro",
+   "job_id": "0aca847d-0067-49d5-acbd-15b8a26dc1ab",
+   "file": "public/artifact/silver/S20/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/bb999104-7081-494a-84f3-c5023185439e.jpg",
+   "media_id": "bb999104-7081-494a-84f3-c5023185439e",
+   "md5": "9c26500ae4109c52315e7e013a4ad968",
+   "qa": "FLAW: wrong link pattern (single row double curb, not the four-row Bismarck mesh)"
+  },
+  {
+   "slot": "07 still life",
+   "job_id": "3c5ad3d1-a1bb-4c0f-94ad-c72f2c8068b1",
+   "file": "public/artifact/silver/S20/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/f708b142-0ddc-464f-9661-3b36251041dd.jpg",
+   "media_id": "f708b142-0ddc-464f-9661-3b36251041dd",
+   "md5": "17c9709ed274ad568b0a46ad06210f05",
+   "qa": "FLAW: two lobster clasps and four end caps on one bracelet"
+  },
+  {
+   "slot": "08 gift box",
+   "job_id": "9594d335-8787-4d99-832d-8fde73526f5e",
+   "file": "public/artifact/silver/S20/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/13ce796e-921f-496f-b503-9c44bdeee3b0.jpg",
+   "media_id": "13ce796e-921f-496f-b503-9c44bdeee3b0",
+   "md5": "4a4ca3de55a19a382d4e0a56116ebd00",
+   "qa": "ok"
+  },
+  {
+   "slot": "09 clasp",
+   "job_id": "17348b96-bed4-477e-bc96-ab910ac16afe",
+   "file": "public/artifact/silver/S20/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/f25c7260-741b-4bdc-9af9-117d1c3c979a.jpg",
+   "media_id": "f25c7260-741b-4bdc-9af9-117d1c3c979a",
+   "md5": "72f47eb0ed7178f7a9d6f99868f0af42",
+   "qa": "ok"
+  },
+  {
+   "slot": "10 editorial",
+   "job_id": "dccdf3db-ab07-40cb-a2ee-8a52573bb5e6",
+   "file": "public/artifact/silver/S20/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/e531d9ba-f212-4672-adb6-0e7e85587cc2.jpg",
+   "media_id": "e531d9ba-f212-4672-adb6-0e7e85587cc2",
+   "md5": "41c9fa9cf7c0be94c3e05367905dc1f6",
+   "qa": "ok"
+  }
+ ],
+ "video": {
+  "job_id": "5de2fe45-b7b3-44d8-83b5-464585cde6bc",
+  "file": "docs/artifact-studio/silver-chains/round2/media/S20/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/5d2bc325-0e68-46e5-aeca-f6b400342c0a.mp4",
+  "media_id": "5d2bc325-0e68-46e5-aeca-f6b400342c0a",
+  "md5": "74e11dcbf44fcca0aaa446da4cc0e987",
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "duration": 10,
+   "aspect_ratio": "1:1",
+   "generate_audio": false,
+   "resolution": "720p",
+   "reference_jobs": [
+    "31625b7b-a1ce-405d-aa8d-2a830fefb480",
+    "0aca847d-0067-49d5-acbd-15b8a26dc1ab",
+    "5fa7f890-6ca0-4a24-a3b1-3401fe5b2567"
+   ]
+  },
+  "qa": "flaw in cut 3 (5.0-7.5 s): only small clasp ends between the fingers, the wide band is not visible; cut 2 shows the band as a closed loop with the clasp hidden. Cuts 1, 2, 4 correct. Contiguous good part 0.0-5.0 s (5.0 s). Not trimmed.",
+  "cuts": [
+   0,
+   2.5,
+   5,
+   7.5,
+   10
+  ],
+  "bad_cut": {
+   "index": 3,
+   "start_s": 5.0,
+   "end_s": 7.5
+  },
+  "good_contiguous": {
+   "start_s": 0.0,
+   "end_s": 5.0
+  }
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": [
+  "06 macro: FLAW: wrong link pattern (single row double curb, not the four-row Bismarck mesh)",
+  "07 still life: FLAW: two lobster clasps and four end caps on one bracelet",
+  "video: flaw in cut 3 (5.0-7.5 s): only small clasp ends between the fingers, the wide band is not visible; cut 2 shows the band as a closed loop with the clasp hidden. Cuts 1, 2, 4 correct. Contiguous good part 0.0-5.0 s (5.0 s). Not trimmed."
+ ]
+}

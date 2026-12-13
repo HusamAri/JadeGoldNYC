@@ -1,0 +1,144 @@
+{
+ "id": "S24",
+ "model": "MOON",
+ "piece": "bracelet",
+ "reference_media_ids": {
+  "macro": "ad3ade0f-3ec9-41e1-b007-d2c3837fb3a7",
+  "whole": "b372f7c7-d862-40f1-8ad2-b1e961d30d6e"
+ },
+ "image_params": {
+  "model": "nano_banana_2",
+  "resolution": "2k",
+  "aspect_ratio": "1:1",
+  "count": 1,
+  "use_unlim": false
+ },
+ "frames": [
+  {
+   "slot": "01 hero",
+   "job_id": "0adb7ea4-4582-45dc-91c9-22f2e5b2681c",
+   "file": "public/artifact/silver/S24/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/dfe09601-6ead-4fc1-8ff7-1c351d6268fd.jpg",
+   "media_id": "dfe09601-6ead-4fc1-8ff7-1c351d6268fd",
+   "md5": "5df9b801b3a76014a04fc631763137d0",
+   "qa": "ok"
+  },
+  {
+   "slot": "02 worn",
+   "job_id": "aefc5de5-28db-42b9-bec5-f7609f5684d8",
+   "file": "public/artifact/silver/S24/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/cb4deb11-1bde-454f-b534-e937adb0d434.jpg",
+   "media_id": "cb4deb11-1bde-454f-b534-e937adb0d434",
+   "md5": "02fe044c229d799b68647132b963fb11",
+   "qa": "ok"
+  },
+  {
+   "slot": "03 everyday",
+   "job_id": "f43913d6-06f6-4cc3-bab7-adb9f4233241",
+   "file": "public/artifact/silver/S24/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/b7b42cc0-d133-4b85-a53d-a3d71a47d290.jpg",
+   "media_id": "b7b42cc0-d133-4b85-a53d-a3d71a47d290",
+   "md5": "a878af2ed63dee29e0286493c8aa4b56",
+   "qa": "ok"
+  },
+  {
+   "slot": "04 plinth",
+   "job_id": "e9040b9e-a11f-4ff5-af7b-aff28c959c56",
+   "file": "public/artifact/silver/S24/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/1e2d81fc-e611-4abe-8dc1-3d55eccc27cf.jpg",
+   "media_id": "1e2d81fc-e611-4abe-8dc1-3d55eccc27cf",
+   "md5": "6366f7fccb61acd1d9aa8b44d4e73260",
+   "qa": "ok; raised hand behind plinth, bracelet small in frame"
+  },
+  {
+   "slot": "05 scale",
+   "job_id": "123fb844-8f49-4134-8633-f0f153316f21",
+   "file": "public/artifact/silver/S24/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/4f6bc79b-f2fd-46ef-9b33-55c3f9377af8.jpg",
+   "media_id": "4f6bc79b-f2fd-46ef-9b33-55c3f9377af8",
+   "md5": "d55ef0ab2f6b5f26af498abc26112fcb",
+   "qa": "minor flaw: strand leaves the frame, reads longer than wrist length"
+  },
+  {
+   "slot": "06 macro",
+   "job_id": "15e9141d-87f6-4357-9b5a-6d49268db196",
+   "file": "public/artifact/silver/S24/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/7e271bda-aa57-45b4-860f-d19ddeb2f90a.jpg",
+   "media_id": "7e271bda-aa57-45b4-860f-d19ddeb2f90a",
+   "md5": "b4515cfbcc030bf16745b9835dc294a7",
+   "qa": "ok"
+  },
+  {
+   "slot": "07 still life",
+   "job_id": "0fc2c237-bc80-441b-b972-9a977a6f3661",
+   "file": "public/artifact/silver/S24/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/4a8f5384-5576-4a26-8a2e-ce09279f3f79.jpg",
+   "media_id": "4a8f5384-5576-4a26-8a2e-ce09279f3f79",
+   "md5": "c006cf2dd37b820e185346342372a66f",
+   "qa": "ok"
+  },
+  {
+   "slot": "08 gift box",
+   "job_id": "eba89473-4efa-4c00-8cb9-f226c6046033",
+   "file": "public/artifact/silver/S24/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/ca3a892b-1519-46b7-befd-a3e223cee6b0.jpg",
+   "media_id": "ca3a892b-1519-46b7-befd-a3e223cee6b0",
+   "md5": "9b9105d3f1b76e293d9ef8af4bd66d71",
+   "qa": "ok"
+  },
+  {
+   "slot": "09 clasp",
+   "job_id": "11c0ef67-dd21-4ecb-b9f3-958402eab523",
+   "file": "public/artifact/silver/S24/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/533e76d6-c6fa-4e3f-9081-f6801e2e2226.jpg",
+   "media_id": "533e76d6-c6fa-4e3f-9081-f6801e2e2226",
+   "md5": "1aa4b23d247344b9b28d007c4fbbcc17",
+   "qa": "ok"
+  },
+  {
+   "slot": "10 editorial",
+   "job_id": "9bb89149-a93a-420b-90db-5642e09ab245",
+   "file": "public/artifact/silver/S24/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/8521ecc0-cb4d-4835-ba20-60a8863d25f1.jpg",
+   "media_id": "8521ecc0-cb4d-4835-ba20-60a8863d25f1",
+   "md5": "6d6ce5f74bc620c27de57dd7fd223b43",
+   "qa": "ok"
+  }
+ ],
+ "video": {
+  "job_id": "6d972a42-d6d3-4e59-ad88-561c840b6fa9",
+  "file": "docs/artifact-studio/silver-chains/round2/media/S24/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/f62c6cb7-b43c-40c0-856d-f4a80908dca8.mp4",
+  "media_id": "f62c6cb7-b43c-40c0-856d-f4a80908dca8",
+  "md5": "ee4231bc78f00d7717c841565a2d3f89",
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "duration": 10,
+   "aspect_ratio": "1:1",
+   "generate_audio": false,
+   "resolution": "720p",
+   "reference_jobs": [
+    "0adb7ea4-4582-45dc-91c9-22f2e5b2681c",
+    "15e9141d-87f6-4357-9b5a-6d49268db196",
+    "aefc5de5-28db-42b9-bec5-f7609f5684d8"
+   ]
+  },
+  "qa": "pass: four cuts, same bead and bar pattern, no text",
+  "cuts": [
+   0,
+   2.5,
+   5,
+   7.5,
+   10
+  ]
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": [
+  "05 scale: minor flaw: strand leaves the frame, reads longer than wrist length"
+ ]
+}

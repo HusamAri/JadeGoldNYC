@@ -1,0 +1,142 @@
+{
+ "id": "S21",
+ "model": "DMIL",
+ "piece": "necklace",
+ "reference_media_ids": {
+  "macro": "a823462d-cd72-4e6e-a324-96fd32cdcd74",
+  "whole": "1151c0b3-8c42-43c0-91f4-48419e4c6503"
+ },
+ "image_params": {
+  "model": "nano_banana_2",
+  "resolution": "2k",
+  "aspect_ratio": "1:1",
+  "count": 1,
+  "use_unlim": false
+ },
+ "frames": [
+  {
+   "slot": "01 hero",
+   "job_id": "d57386ce-60e4-41a8-bd91-1453df468ac6",
+   "file": "public/artifact/silver/S21/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/06f2a052-26cf-4264-99b5-7cc8e37c3b19.jpg",
+   "media_id": "06f2a052-26cf-4264-99b5-7cc8e37c3b19",
+   "md5": "86f78aea9ff6e220ed90649256595bd9",
+   "qa": "ok"
+  },
+  {
+   "slot": "02 worn",
+   "job_id": "028c3dd6-3d8a-4017-a121-516b4d149182",
+   "file": "public/artifact/silver/S21/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/8b0fe3d4-9243-4185-8464-f6fe4eb83639.jpg",
+   "media_id": "8b0fe3d4-9243-4185-8464-f6fe4eb83639",
+   "md5": "faed607e161d128fa2ce2b67439bd6ef",
+   "qa": "ok"
+  },
+  {
+   "slot": "03 everyday",
+   "job_id": "a3180415-af78-4455-9964-7c9b9d35eb12",
+   "file": "public/artifact/silver/S21/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/7f4bc8ff-c1f7-4e52-8d00-13dc9fec3aac.jpg",
+   "media_id": "7f4bc8ff-c1f7-4e52-8d00-13dc9fec3aac",
+   "md5": "8622939b885618bd10f540f30085467a",
+   "qa": "ok"
+  },
+  {
+   "slot": "04 plinth",
+   "job_id": "23c61402-397f-4542-93a7-3306e6bab53b",
+   "file": "public/artifact/silver/S21/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/01695023-86dd-444b-8120-219515b0db8b.jpg",
+   "media_id": "01695023-86dd-444b-8120-219515b0db8b",
+   "md5": "fe1e33ac0710a44ed9c84b89faec0922",
+   "qa": "ok"
+  },
+  {
+   "slot": "05 scale",
+   "job_id": "12cfa2cd-b6b7-493b-9338-cf84cf0c039e",
+   "file": "public/artifact/silver/S21/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/d53a36d0-c69f-4a40-b445-79376987c288.jpg",
+   "media_id": "d53a36d0-c69f-4a40-b445-79376987c288",
+   "md5": "9f366781803385e0d973bfec304dddc5",
+   "qa": "ok"
+  },
+  {
+   "slot": "06 macro",
+   "job_id": "d161b523-467d-410c-b0f8-0f2dfdeae488",
+   "file": "public/artifact/silver/S21/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/d0fbeb06-97cd-4051-8ca2-bbd703bc320e.jpg",
+   "media_id": "d0fbeb06-97cd-4051-8ca2-bbd703bc320e",
+   "md5": "ff4409d0bbca72bc920b79d61e949fc3",
+   "qa": "ok"
+  },
+  {
+   "slot": "07 still life",
+   "job_id": "e6a004c5-5f9e-4513-bf71-95383112a8db",
+   "file": "public/artifact/silver/S21/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/2f9e81a8-23fb-4597-878a-2732253e0aa7.jpg",
+   "media_id": "2f9e81a8-23fb-4597-878a-2732253e0aa7",
+   "md5": "0e34dd658e6667a9bd752dd25a737084",
+   "qa": "ok"
+  },
+  {
+   "slot": "08 gift box",
+   "job_id": "5e08dbed-4449-4045-a83b-e52248c56acf",
+   "file": "public/artifact/silver/S21/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/3cfb00f0-7e30-45ea-b8a7-9cc4eec07676.jpg",
+   "media_id": "3cfb00f0-7e30-45ea-b8a7-9cc4eec07676",
+   "md5": "6fb3047e042a6ca2394ad9cf98fdec73",
+   "qa": "ok"
+  },
+  {
+   "slot": "09 clasp",
+   "job_id": "fd728cb7-a67a-4e7b-ab8f-e8cb0af2be14",
+   "file": "public/artifact/silver/S21/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/b3b2d636-a56f-456e-af38-27a34a39252c.jpg",
+   "media_id": "b3b2d636-a56f-456e-af38-27a34a39252c",
+   "md5": "9037e506148f7b830fe364a48c90405a",
+   "qa": "ok"
+  },
+  {
+   "slot": "10 editorial",
+   "job_id": "a9347adb-0c70-4330-8269-c116bd061067",
+   "file": "public/artifact/silver/S21/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/0cf68b49-5bbc-4b7f-bf43-8f527f9aadb7.jpg",
+   "media_id": "0cf68b49-5bbc-4b7f-bf43-8f527f9aadb7",
+   "md5": "40bddc13a8369c949479b1eda92e260f",
+   "qa": "ok"
+  }
+ ],
+ "video": {
+  "job_id": "fbc5ec62-725f-4797-b178-2e4ead724a01",
+  "file": "docs/artifact-studio/silver-chains/round2/media/S21/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/c8d7c54b-4dec-4835-b877-dee3842e9131.mp4",
+  "media_id": "c8d7c54b-4dec-4835-b877-dee3842e9131",
+  "md5": "8f079c8adaac401f6c01c50ef1ee72bb",
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "duration": 10,
+   "aspect_ratio": "1:1",
+   "generate_audio": false,
+   "resolution": "720p",
+   "reference_jobs": [
+    "d57386ce-60e4-41a8-bd91-1453df468ac6",
+    "d161b523-467d-410c-b0f8-0f2dfdeae488",
+    "028c3dd6-3d8a-4017-a121-516b4d149182"
+   ]
+  },
+  "qa": "pass: four cuts, same link pattern, no text; cut 2 loop reads small for a necklace",
+  "cuts": [
+   0,
+   2.5,
+   5,
+   7.5,
+   10
+  ]
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": []
+}

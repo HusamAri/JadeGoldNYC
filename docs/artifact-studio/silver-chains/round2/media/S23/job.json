@@ -1,0 +1,145 @@
+{
+ "id": "S23",
+ "model": "MOON",
+ "piece": "necklace",
+ "reference_media_ids": {
+  "macro": "ad3ade0f-3ec9-41e1-b007-d2c3837fb3a7",
+  "whole": "01114676-12a2-47dd-b67b-efcc80c4041c"
+ },
+ "image_params": {
+  "model": "nano_banana_2",
+  "resolution": "2k",
+  "aspect_ratio": "1:1",
+  "count": 1,
+  "use_unlim": false
+ },
+ "frames": [
+  {
+   "slot": "01 hero",
+   "job_id": "89341b2f-b595-4892-bc97-0b481825e5e9",
+   "file": "public/artifact/silver/S23/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/de831475-a4cc-4836-b4ac-312c36f798df.jpg",
+   "media_id": "de831475-a4cc-4836-b4ac-312c36f798df",
+   "md5": "38b48e1d8eb9987bf95bf5ec119705ce",
+   "qa": "ok"
+  },
+  {
+   "slot": "02 worn",
+   "job_id": "a48b86ac-1def-4f98-9b4a-031b34b098b8",
+   "file": "public/artifact/silver/S23/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/a87ae82b-7b10-46f5-919f-f0ba8a5c1d6f.jpg",
+   "media_id": "a87ae82b-7b10-46f5-919f-f0ba8a5c1d6f",
+   "md5": "f058c58700e8354e0573fe8d50b9e2da",
+   "qa": "ok"
+  },
+  {
+   "slot": "03 everyday",
+   "job_id": "884d7b48-1415-44a0-8c3a-7cc896ba645c",
+   "file": "public/artifact/silver/S23/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/a5689eb1-e404-46a4-903d-fe1fdee60a03.jpg",
+   "media_id": "a5689eb1-e404-46a4-903d-fe1fdee60a03",
+   "md5": "bdfc54088d3b0205488450c35ab5b5ef",
+   "qa": "minor flaw: chain reads longer (about 65-70 cm) and thinner than 4 mm"
+  },
+  {
+   "slot": "04 plinth",
+   "job_id": "0743aaca-7081-4cb5-9cd8-5f283424df47",
+   "file": "public/artifact/silver/S23/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/0bbf35cb-ab65-47e8-ae06-aca3325ccfa1.jpg",
+   "media_id": "0bbf35cb-ab65-47e8-ae06-aca3325ccfa1",
+   "md5": "ca51de871068ad198fa093e08b5bceb7",
+   "qa": "minor flaw: short draped piece, reads bracelet length"
+  },
+  {
+   "slot": "05 scale",
+   "job_id": "afa49656-60d2-4d0d-aab5-784a3e1b5c68",
+   "file": "public/artifact/silver/S23/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/9154ac1d-97e7-4a74-9920-4c26fdf6f0c0.jpg",
+   "media_id": "9154ac1d-97e7-4a74-9920-4c26fdf6f0c0",
+   "md5": "f4d3bbaee05662436fb883429a323230",
+   "qa": "ok"
+  },
+  {
+   "slot": "06 macro",
+   "job_id": "250a4e19-645b-403c-a595-6c67cf8146b4",
+   "file": "public/artifact/silver/S23/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/83c1b50e-87d7-40c2-8131-42ae28f17cf8.jpg",
+   "media_id": "83c1b50e-87d7-40c2-8131-42ae28f17cf8",
+   "md5": "d745a8a7f92f25fed436654fd8835bde",
+   "qa": "ok"
+  },
+  {
+   "slot": "07 still life",
+   "job_id": "18d4bdb4-feeb-4a57-99d6-c7718ffb73df",
+   "file": "public/artifact/silver/S23/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/b0e82df2-99b1-4763-99e2-2094f5d1fe99.jpg",
+   "media_id": "b0e82df2-99b1-4763-99e2-2094f5d1fe99",
+   "md5": "b6f1ba4444658f34e1fcfeaea4e008a0",
+   "qa": "ok"
+  },
+  {
+   "slot": "08 gift box",
+   "job_id": "b55a2af6-88ca-45f2-94a5-7ad1ad90c999",
+   "file": "public/artifact/silver/S23/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/cc8b9984-9e6e-412b-8400-ed2daa213a6d.jpg",
+   "media_id": "cc8b9984-9e6e-412b-8400-ed2daa213a6d",
+   "md5": "e9ed483ea11deae851998f5afc04d0e8",
+   "qa": "ok"
+  },
+  {
+   "slot": "09 clasp",
+   "job_id": "32f9292a-aea8-4d56-91ef-b3041551d90b",
+   "file": "public/artifact/silver/S23/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/4a51f7b0-b2ea-4fec-91ce-b27fd11773f6.jpg",
+   "media_id": "4a51f7b0-b2ea-4fec-91ce-b27fd11773f6",
+   "md5": "62bc19f82f39f98070dfa8affeb44ecb",
+   "qa": "ok"
+  },
+  {
+   "slot": "10 editorial",
+   "job_id": "8af28568-49fd-4de9-afe8-04b0438a4572",
+   "file": "public/artifact/silver/S23/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/ea836f8b-380e-469e-9c30-df1af8f45cf7.jpg",
+   "media_id": "ea836f8b-380e-469e-9c30-df1af8f45cf7",
+   "md5": "4bc7b5e2d89ec397ccaf25905f6c841a",
+   "qa": "ok"
+  }
+ ],
+ "video": {
+  "job_id": "99f2184c-2393-4651-8019-afbe8d5237fa",
+  "file": "docs/artifact-studio/silver-chains/round2/media/S23/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/e6caf383-f624-426d-a6ae-1bc1295f62d9.mp4",
+  "media_id": "e6caf383-f624-426d-a6ae-1bc1295f62d9",
+  "md5": "243b497ddde56fc821c99382b47f2ebd",
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "duration": 10,
+   "aspect_ratio": "1:1",
+   "generate_audio": false,
+   "resolution": "720p",
+   "reference_jobs": [
+    "89341b2f-b595-4892-bc97-0b481825e5e9",
+    "250a4e19-645b-403c-a595-6c67cf8146b4",
+    "a48b86ac-1def-4f98-9b4a-031b34b098b8"
+   ]
+  },
+  "qa": "pass: four cuts, same bead and bar pattern, no text",
+  "cuts": [
+   0,
+   2.5,
+   5,
+   7.5,
+   10
+  ]
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": [
+  "03 everyday: minor flaw: chain reads longer (about 65-70 cm) and thinner than 4 mm",
+  "04 plinth: minor flaw: short draped piece, reads bracelet length"
+ ]
+}

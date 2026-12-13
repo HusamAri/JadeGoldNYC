@@ -1,0 +1,146 @@
+{
+ "id": "S22",
+ "model": "DMIL",
+ "piece": "bracelet",
+ "reference_media_ids": {
+  "macro": "a823462d-cd72-4e6e-a324-96fd32cdcd74",
+  "whole": "cf85b854-24b6-4e52-8048-e8a8c9864d06"
+ },
+ "image_params": {
+  "model": "nano_banana_2",
+  "resolution": "2k",
+  "aspect_ratio": "1:1",
+  "count": 1,
+  "use_unlim": false
+ },
+ "frames": [
+  {
+   "slot": "01 hero",
+   "job_id": "048016e4-612b-4a3b-a378-6267fb2c1db1",
+   "file": "public/artifact/silver/S22/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/58234ae2-504b-47a1-866b-3622f3ab7ed8.jpg",
+   "media_id": "58234ae2-504b-47a1-866b-3622f3ab7ed8",
+   "md5": "35c0ef648406abfdf2bf9228508b0e44",
+   "qa": "ok"
+  },
+  {
+   "slot": "02 worn",
+   "job_id": "6eb95864-241e-4448-958b-cd40d75a47fb",
+   "file": "public/artifact/silver/S22/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/86e6b698-e366-4b64-8e5c-c5375dcad56e.jpg",
+   "media_id": "86e6b698-e366-4b64-8e5c-c5375dcad56e",
+   "md5": "2d2aebd5015fbd3f9fc2c4754f80186d",
+   "qa": "ok"
+  },
+  {
+   "slot": "03 everyday",
+   "job_id": "ad4ceee5-85ec-4ec2-b18f-ad03c3c2ce65",
+   "file": "public/artifact/silver/S22/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/34dceb1d-d44a-4d9c-a81b-5ef57bf0bdfb.jpg",
+   "media_id": "34dceb1d-d44a-4d9c-a81b-5ef57bf0bdfb",
+   "md5": "b7a81bc41ba7bef282fdfeec70d69162",
+   "qa": "minor flaw: loose tail with clasp and tag dangling past the wrist"
+  },
+  {
+   "slot": "04 plinth",
+   "job_id": "12ac2f4b-50ce-4a52-947e-30cf08c5b03d",
+   "file": "public/artifact/silver/S22/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/f6b3d7ec-f3c4-45a1-9011-876809610f6b.jpg",
+   "media_id": "f6b3d7ec-f3c4-45a1-9011-876809610f6b",
+   "md5": "f1a1d451abb2b3d6d537774ae907a540",
+   "qa": "FLAW: forearm rises out of a hollow plinth (surreal composition); bracelet itself correct"
+  },
+  {
+   "slot": "05 scale",
+   "job_id": "9ec63b58-be80-49a0-944d-a2b7f0b65abd",
+   "file": "public/artifact/silver/S22/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/ed31e5bb-ccac-49f4-a9ae-ab472c607a98.jpg",
+   "media_id": "ed31e5bb-ccac-49f4-a9ae-ab472c607a98",
+   "md5": "efeed2759df6527581d0651a24d403be",
+   "qa": "ok"
+  },
+  {
+   "slot": "06 macro",
+   "job_id": "046427ba-dbe9-4445-9dd9-937857cd231f",
+   "file": "public/artifact/silver/S22/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/29cd0a87-2294-4ec7-8012-b52185834e84.jpg",
+   "media_id": "29cd0a87-2294-4ec7-8012-b52185834e84",
+   "md5": "9cfcab349c3a43e955041cb30a59131c",
+   "qa": "ok"
+  },
+  {
+   "slot": "07 still life",
+   "job_id": "234f757d-7f0d-4550-b336-f919fcf9a627",
+   "file": "public/artifact/silver/S22/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/66daed39-d8d5-4bb9-80bb-be2083a78837.jpg",
+   "media_id": "66daed39-d8d5-4bb9-80bb-be2083a78837",
+   "md5": "d04104d6663f7338325af545a6c3a501",
+   "qa": "ok"
+  },
+  {
+   "slot": "08 gift box",
+   "job_id": "9982df84-abaa-45e9-ad87-4a5d4d80a618",
+   "file": "public/artifact/silver/S22/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/7028cd41-596d-497e-ad98-8019eee815ce.jpg",
+   "media_id": "7028cd41-596d-497e-ad98-8019eee815ce",
+   "md5": "50d9b779158acc50433dcdfd260aef82",
+   "qa": "minor flaw: coiled in two loops, reads longer than wrist length"
+  },
+  {
+   "slot": "09 clasp",
+   "job_id": "13e1b3b4-75ff-471f-95de-273c1ac8fe0c",
+   "file": "public/artifact/silver/S22/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/7270a158-697b-47e5-946a-fb01e0ff3be5.jpg",
+   "media_id": "7270a158-697b-47e5-946a-fb01e0ff3be5",
+   "md5": "9d0d628b417cf84910db1219028befdb",
+   "qa": "ok"
+  },
+  {
+   "slot": "10 editorial",
+   "job_id": "251f27c9-447f-462d-aa7e-20975ccd6a85",
+   "file": "public/artifact/silver/S22/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/01d636eb-b52f-4ea0-90e6-0d8904a5fd77.jpg",
+   "media_id": "01d636eb-b52f-4ea0-90e6-0d8904a5fd77",
+   "md5": "ffb0a54cb694387d59c5c79482a0fa4c",
+   "qa": "ok"
+  }
+ ],
+ "video": {
+  "job_id": "37e1b219-f303-43a6-bf5f-585af306550e",
+  "file": "docs/artifact-studio/silver-chains/round2/media/S22/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/bc5d74c5-c6a8-4f01-8be4-ab31d76217cb.mp4",
+  "media_id": "bc5d74c5-c6a8-4f01-8be4-ab31d76217cb",
+  "md5": "63b825af847f0e495b914a5b782dbb82",
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "duration": 10,
+   "aspect_ratio": "1:1",
+   "generate_audio": false,
+   "resolution": "720p",
+   "reference_jobs": [
+    "048016e4-612b-4a3b-a378-6267fb2c1db1",
+    "046427ba-dbe9-4445-9dd9-937857cd231f",
+    "6eb95864-241e-4448-958b-cd40d75a47fb"
+   ]
+  },
+  "qa": "pass: four cuts, same link pattern, no text; cut 3 clasp is closed in the hands, not on the wrist",
+  "cuts": [
+   0,
+   2.5,
+   5,
+   7.5,
+   10
+  ]
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": [
+  "03 everyday: minor flaw: loose tail with clasp and tag dangling past the wrist",
+  "04 plinth: FLAW: forearm rises out of a hollow plinth (surreal composition); bracelet itself correct",
+  "08 gift box: minor flaw: coiled in two loops, reads longer than wrist length"
+ ]
+}

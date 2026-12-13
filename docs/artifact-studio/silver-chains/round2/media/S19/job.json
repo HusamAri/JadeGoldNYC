@@ -1,0 +1,145 @@
+{
+ "id": "S19",
+ "model": "RBIS",
+ "piece": "necklace",
+ "reference_media_ids": {
+  "macro": "3cc3183a-c59b-4424-9194-8eb76e1c2a3c",
+  "whole": "ab420e78-fb1d-4c45-8632-6efe67569aa5"
+ },
+ "image_params": {
+  "model": "nano_banana_2",
+  "resolution": "2k",
+  "aspect_ratio": "1:1",
+  "count": 1,
+  "use_unlim": false
+ },
+ "frames": [
+  {
+   "slot": "01 hero",
+   "job_id": "e4b7b1ac-2968-44fb-ab8f-6deb287a55c1",
+   "file": "public/artifact/silver/S19/01.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/1fe17421-6033-465d-8d03-9d5ebb7a87c6.jpg",
+   "media_id": "1fe17421-6033-465d-8d03-9d5ebb7a87c6",
+   "md5": "b0863647d7275d74ac1429cacfeb1569",
+   "qa": "ok"
+  },
+  {
+   "slot": "02 worn",
+   "job_id": "eea1dfe0-44b3-4704-9616-3bc3f63582c8",
+   "file": "public/artifact/silver/S19/02.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/b19f03b0-624f-4da7-8eff-1dc4b89026b4.jpg",
+   "media_id": "b19f03b0-624f-4da7-8eff-1dc4b89026b4",
+   "md5": "f10f3d7bdbe3209000e7d68956c13085",
+   "qa": "ok"
+  },
+  {
+   "slot": "03 everyday",
+   "job_id": "1f637776-1d7c-48b9-9154-afc84b3772b6",
+   "file": "public/artifact/silver/S19/03.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/1d8430bf-cddc-4eb4-a15f-5493a9ce58ce.jpg",
+   "media_id": "1d8430bf-cddc-4eb4-a15f-5493a9ce58ce",
+   "md5": "54dc6424a1666211414e894762fac549",
+   "qa": "ok; chain hangs to mid-chest, reads a little longer than 50 cm"
+  },
+  {
+   "slot": "04 plinth",
+   "job_id": "3271cd22-34f6-4e32-96a9-19465c1b0f21",
+   "file": "public/artifact/silver/S19/04.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/085cd46c-edca-4483-8e83-b35ec347b7df.jpg",
+   "media_id": "085cd46c-edca-4483-8e83-b35ec347b7df",
+   "md5": "c19671f51968fb29c3fcfa99c0ec21bb",
+   "qa": "ok; draped open over the block, reads as two strands"
+  },
+  {
+   "slot": "05 scale",
+   "job_id": "ce062b51-1728-4c1d-9c2d-6d505a9309eb",
+   "file": "public/artifact/silver/S19/05.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/b2a321fd-2235-42a1-a757-00b7d8a8b10f.jpg",
+   "media_id": "b2a321fd-2235-42a1-a757-00b7d8a8b10f",
+   "md5": "d2520b6ad4b4c6605f7b708d94af1ac5",
+   "qa": "minor flaw: closed loop in the palm plus a loose strand end without end cap"
+  },
+  {
+   "slot": "06 macro",
+   "job_id": "4af228d9-892f-47d3-889f-f97d8aa5d305",
+   "file": "public/artifact/silver/S19/06.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/7ca8aa48-0e0a-4b6c-bab8-570a46645e12.jpg",
+   "media_id": "7ca8aa48-0e0a-4b6c-bab8-570a46645e12",
+   "md5": "4cd8c698c6d28625c56245ab4b4c673c",
+   "qa": "ok"
+  },
+  {
+   "slot": "07 still life",
+   "job_id": "c736069d-a0af-43e9-8e33-6737b50fc0e7",
+   "file": "public/artifact/silver/S19/07.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/9bd14fbb-2ccd-4041-b526-de577c87e54e.jpg",
+   "media_id": "9bd14fbb-2ccd-4041-b526-de577c87e54e",
+   "md5": "71b73379434d9bd7ca8858428536b5f7",
+   "qa": "FLAW: three end caps (one extra next to the clasp); open S shape reads bracelet length"
+  },
+  {
+   "slot": "08 gift box",
+   "job_id": "8cab3e8e-eabf-41dc-836c-1fb8f89ca839",
+   "file": "public/artifact/silver/S19/08.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/e0eb2923-8d27-418d-bb5f-cac6605ade46.jpg",
+   "media_id": "e0eb2923-8d27-418d-bb5f-cac6605ade46",
+   "md5": "b635830ffeb8c9405fd96ebf2d124857",
+   "qa": "ok"
+  },
+  {
+   "slot": "09 clasp",
+   "job_id": "a72c0c5d-e911-442f-a3f7-1957474ab04f",
+   "file": "public/artifact/silver/S19/09.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/859d991a-8f9e-447c-90b5-be35d46a8557.jpg",
+   "media_id": "859d991a-8f9e-447c-90b5-be35d46a8557",
+   "md5": "93c0785d000becd47fb5aae903c083c2",
+   "qa": "ok"
+  },
+  {
+   "slot": "10 editorial",
+   "job_id": "f98d2bf3-26ac-40ef-aa44-a308056088d7",
+   "file": "public/artifact/silver/S19/10.jpg",
+   "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/d18c11eb-1d5a-4258-ab0f-3e06146290ae.jpg",
+   "media_id": "d18c11eb-1d5a-4258-ab0f-3e06146290ae",
+   "md5": "8e6d604814081f10b3ec088b3b802c05",
+   "qa": "ok"
+  }
+ ],
+ "video": {
+  "job_id": "8c879ffc-b689-48ab-bb4d-20bcf5baaf0f",
+  "file": "docs/artifact-studio/silver-chains/round2/media/S19/video.mp4",
+  "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/e8876b68-7b8c-4632-a9f0-20bf6791eaea.mp4",
+  "media_id": "e8876b68-7b8c-4632-a9f0-20bf6791eaea",
+  "md5": "5c15e4288ec89904dd0762e90b3a8815",
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "duration": 10,
+   "aspect_ratio": "1:1",
+   "generate_audio": false,
+   "resolution": "720p",
+   "reference_jobs": [
+    "e4b7b1ac-2968-44fb-ab8f-6deb287a55c1",
+    "4af228d9-892f-47d3-889f-f97d8aa5d305",
+    "eea1dfe0-44b3-4704-9616-3bc3f63582c8"
+   ]
+  },
+  "qa": "pass: four cuts, same Bismarck band in every cut, no text",
+  "cuts": [
+   0,
+   2.5,
+   5,
+   7.5,
+   10
+  ]
+ },
+ "credits_spent": {
+  "images": 20,
+  "video": 70,
+  "total": 90
+ },
+ "flaws": [
+  "05 scale: minor flaw: closed loop in the palm plus a loose strand end without end cap",
+  "07 still life: FLAW: three end caps (one extra next to the clasp); open S shape reads bracelet length"
+ ]
+}
