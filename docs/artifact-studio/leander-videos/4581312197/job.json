@@ -1,0 +1,42 @@
+{
+ "listing_id": "4581312197",
+ "title": "14K Yellow Gold Diamond Pave Open Circle Bezel Bracelet",
+ "date": "2026-12-15",
+ "round": 3,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/d2c5/851aa9cf-fdbd-4090-9089-2c7251d544d7/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "f41388ffc76ce227e967aa4ed8e3c5d2",
+  "shows": "5 s slideshow of 5 gallery stills, 1 s each, hard cuts: clasp and circle macro on sandstone, bracelet loop on ivory boucle, worn with cream knit sleeve, fingertip holding the circle, bracelet on burgundy velvet with candles."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8568583322",
+   "media_id": "ba080151-c69e-4555-8c65-f43947f6348b",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8616429353",
+   "media_id": "272b21e3-5133-4d6a-9869-eb72c9e22c71",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8616429505",
+   "media_id": "c68bff27-7aca-46e5-87fb-19fa93beac6b",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this bracelet from the reference images: a very fine solid yellow gold cable chain bracelet with one open circle about 10 mm wide at its centre, a flat gold ring whose front face is set all the way around with one single row of tiny round white diamonds, linked in line into the chain; directly beside the circle on one side sits one single small round white diamond in a plain round gold bezel cup, also linked in line; the rest of the chain is plain gold and it closes with a small round spring ring clasp. Cut 1 (0 to 2.5 s): extreme macro gliding slowly around the diamond-set circle and on to the single bezel stone as the bracelet lies on matte warm ivory sandstone (#E9E0D2), a soft beam of light travels across the gold and the stones sparkle softly. Cut 2 (2.5 to 5 s): the bracelet lies in one open curve on the same ivory stone, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a woman's wrist with light warm skin and a cream knit sleeve; her other hand draws the fine chain around the wrist and closes the spring ring clasp in one natural movement. Cut 4 (7.5 to 10 s): worn, her hand rests on ivory wool and the wrist turns slightly so the open circle lies flat on top of the wrist and its stones catch the light, a gentle rack focus from the sleeve to the circle, then hold. Clean straight cuts, no transition effects. Only this one thin bracelet, never redesigned, in every cut the same single open circle with one row of tiny stones and exactly one single bezel stone beside it; the centre of the circle is empty, and there are no stones anywhere else on the chain; no second bracelet, no other jewelry, no rings, no watch, five fingers, natural skin texture. Colour world warm ivory and cream and their tints and shades only, with the gold only in the bracelet; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "d0038655-8367-46e9-adad-09a4ea8ccd93",
+ "credits": 70,
+ "qa": "pass: 4 cuts (macro of the pave circle and the single bezel stone on ivory stone 0-2.4 s, whole bracelet in an open curve with half orbit 2.4-4.7 s, two hands fastening it on a woman's wrist with cream knit sleeve 4.7-7.25 s, worn close-up 7.25-10 s); one open circle with a single row of stones, exactly one bezel stone beside it, plain chain with no other stones, spring ring clasp, same in every cut; no second bracelet, no text. Minor: in cut 3 the bracelet is fastened by two hands that do not belong to the wearing arm (reads as someone else helping).",
+ "public_media_id": "c5041caf-cd60-4a5a-b02f-fc21cafb2eaf",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/c5041caf-cd60-4a5a-b02f-fc21cafb2eaf.mp4",
+ "md5": "507153d58b18fd7896477b88f7f1c9bc"
+}

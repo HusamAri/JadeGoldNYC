@@ -1,0 +1,49 @@
+{
+ "listing_id": "4582948003",
+ "title": "Custom Engraved Oval Pinky Signet Ring, 10K 14K 18K Solid Gold",
+ "date": "2026-12-15",
+ "round": 3,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/b4c4/0f0bc079-d2eb-4de6-a7d2-56bc793a445b/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "2d28df4145ad92ddf6994b0b6581cbbb",
+  "shows": "5 s slideshow of 5 gallery stills, 1 s each, hard cuts: signet standing on black slate, face engraved AR, top view through the band, three-colour trio, signet lying on slate."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8580881352",
+   "media_id": "4039005e-64b1-48b6-84e5-968d3ff672e2",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8582870594",
+   "media_id": "7eeebc5a-e944-4155-8214-926cb28b43ce",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8582870546",
+   "media_id": "da75d3b3-756a-4075-83df-a623dd56f90b",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this pinky signet ring from the reference images: a solid yellow gold signet with a flat, plain, mirror polished oval face that sits lengthwise along the finger, heavy smooth shoulders that taper down from the oval into a slim rounded band, all high polish, the face completely blank. Cut 1 (0 to 2.5 s): extreme macro gliding slowly over the oval face and down one tapering shoulder of the ring lying on matte charcoal black slate (#2A2A2C), a soft beam of light travels across the gold. Cut 2 (2.5 to 5 s): the ring stands upright on its band on the same black slate, the camera makes a slow half orbit from the blank oval face to the side profile, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a woman's hand with light skin and short natural nails over the black slate; her other hand slides the signet onto her smallest, outermost finger, the little finger at the edge of the hand, in one natural movement. Cut 4 (7.5 to 10 s): worn on the little finger, her hand rests flat on the slate and turns slightly so the polished oval catches the light, a gentle rack focus from the knuckles to the ring, then hold. Clean straight cuts, no transition effects. Only this one ring, never redesigned, the same blank flat oval face in every cut (an oval, not a round face, not a square or cushion face; no engraving, no letters, no stone); the ring finger, middle finger and index finger stay completely bare, no other jewelry, five fingers on each hand, natural skin texture. Colour world charcoal black slate and its tints and shades only, with the warm gold only in the ring; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "2d0135b7-c79e-44b3-b10b-da4c529a5b99",
+ "credits": 70,
+ "qa": "flaw, not trimmed: cuts 3 and 4 (4.9-10 s) show the signet on the RING finger (a finger on each side of it), not on the little finger as prompted for this pinky signet; in cut 4 the oval face also reads large and nearly round. Cuts 1 and 2 (0-4.9 s: macro over the blank oval face and shoulder on black slate, ring standing on slate with half orbit) are correct: blank oval face, tapering shoulders, no engraving. Good cuts total 4.9 s, under the 5.2 s minimum, so no trim was possible; full 10 s file kept. Hands natural, five fingers, no text, no other jewelry.",
+ "public_media_id": "3b6f930d-16fd-4ff2-83f6-a045fb7a8915",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/c3540dfc-4153-4aa9-92fe-b45146d152af.mp4",
+ "md5": "38eaab97abf27bfc1484050d9aa1cf59",
+ "trim": {
+  "reason": "cuts 3-4 showed the pinky signet on the ring finger",
+  "kept": "cuts 1-2 (0-4.80 s) slowed 1.17x to 5.67 s",
+  "original_file": "original.mp4",
+  "original_public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/3b6f930d-16fd-4ff2-83f6-a045fb7a8915.mp4",
+  "credits": 0
+ }
+}

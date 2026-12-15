@@ -2250,6 +2250,10 @@ repodaki hedefidir.
   kesim sınırlarını kayda geç ve önce kırp. Etsy tek video alır: değiştirmeden önce eskisini `old.mp4` olarak arşivle,
   yazım tek çağrıda `remove` + `add`. Eski videoların 14'ü de 5 sn'lik fotoğraf slaytıydı; "en iyi satanın videosu
   dokunulmaz" varsayımı yerine önce eski videoyu izlemek değişimi kolay karar yaptı.
+  **Güçlendirme-2 (2026-12-15, 3. tur):** tarama ajanı kendi artık klasörlerini temizlerken izlenen 16 dosyayı sildi
+  (git'ten geri alındı, çalışma ağacı temizdi). Ajan brief'ine "yalnız sana verilen klasörlere dokun, başka hiçbir şeyi
+  silme" cümlesini ilk turdan yaz ve ajan başlamadan önce çalışma ağacını commit'le. Serçe parmak yüzüğü videoda yine
+  yüzük parmağına gitti (09-26 dersi); takılı kesimler atıldı, kalan 4,8 sn 1,17 kat yavaşlatılıp 5,67 sn yapıldı.
 
 - **Paralel ajanlara aynı brief'i vermek aynı ŞEMAYI vermez; ortak dosyanın biçimini kelimeyle değil örnekle sabitle (2026-12-13, gümüş zincir 2. tur, 18 taslak):**
   Üç ajan 180 görsel ve 18 videoyu tek brief'ten üretti; ikisi `job.json`'da slot'u `"01 hero"`, biri `"01"` yazdı ve payload

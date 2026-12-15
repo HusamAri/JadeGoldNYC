@@ -1,0 +1,42 @@
+{
+ "listing_id": "4590691531",
+ "title": "Half Round Band Dome Wedding 3mm Solid Gold Ring in 10K, 14K or 18K",
+ "date": "2026-12-15",
+ "round": 3,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/c586/d7f4e5d4-7b9b-499b-bda1-faffdd738d76/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "993b4aaa5c25fa031eb1669e31e73ffc",
+  "shows": "5 s slideshow of 5 gallery stills, 1 s each, hard cuts: band leaning on a navy book, man's hand on a navy table edge, extreme macro of the dome, band in a navy box, three-colour trio standing."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8688067961",
+   "media_id": "e48e68a1-b1e9-4ac0-8452-6bf41f303be9",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8640253166",
+   "media_id": "17029953-ea1f-4201-bb80-d754323542c6",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8640252876",
+   "media_id": "2d74b4c5-fb8b-4c9f-ba50-fc75880fe92f",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this men's wedding band from the reference images: a plain 3 mm solid yellow gold ring, half round in shape, so the outside is one smooth gently rounded dome from edge to edge and the inside is flat, mirror polished all over, the same narrow width all the way around. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the rounded outer curve of the band lying on matte deep navy leather (#1E2A44), a soft beam of light travels across the polished gold. Cut 2 (2.5 to 5 s): the band stands upright on its edge on the same navy surface, the camera makes a slow half orbit from the open circle to the side profile, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's left hand with warm tanned skin and a blue linen cuff over the navy surface; his other hand slides the band onto the ring finger, the finger next to the little finger, and seats it at the base in one natural movement. Cut 4 (7.5 to 10 s): worn on the ring finger, his hand rests flat on the navy surface and turns slightly so the rounded gold catches the light, a gentle rack focus from the cuff to the band, then hold. Clean straight cuts, no transition effects. Only this one ring, never redesigned, the same slim plain rounded band in every cut (rounded outside, not flat, not wide, no stones, no engraving, no grooves, no bevelled edges, no brushed finish); all other fingers bare, no other jewelry, no watch, five fingers on each hand, natural skin texture. Colour world deep navy and its tints and shades only, with the warm gold only in the ring; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "c9f1ba61-4555-4765-b947-1fc0ad6531ae",
+ "credits": 70,
+ "qa": "pass: 4 cuts (macro of the band lying flat on navy leather 0-2 s, band standing on edge with half orbit 2-4.9 s, other hand sliding it onto a finger of a man's hand with blue linen cuff 4.9-7.3 s, worn with the hand flat on navy 7.3-10 s); same slim plain polished half round band in every cut, no stones or grooves, five fingers, no text, no other jewelry. Minor: in cut 3 the extended finger reads as the index finger, while in cut 4 the band sits on the ring finger; in cut 1 the band looks wider than 3 mm because of the macro.",
+ "public_media_id": "a7e7cd61-72c1-4945-b17b-44e204c66e97",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/a7e7cd61-72c1-4945-b17b-44e204c66e97.mp4",
+ "md5": "6c4e8091a4f1ad060e841a34967763e3"
+}

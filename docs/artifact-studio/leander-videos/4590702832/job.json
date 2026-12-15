@@ -1,0 +1,42 @@
+{
+ "listing_id": "4590702832",
+ "title": "Brushed Hexagon Stud Earrings, 5mm Geometric, 10K 14K 18K Solid Gold",
+ "date": "2026-12-15",
+ "round": 3,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/7bd8/4a8b9874-4b81-4f7c-be48-0cc413ebc4dc/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "d867c4daf2b0a09dcf1c6c88e3ec52b1",
+  "shows": "5 s slideshow of 5 gallery stills, 1 s each, hard cuts: pair on grey stone, man's ear with brown coat collar, pair on a brown block, pair in a brown box, three-colour trio on stone."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8640242318",
+   "media_id": "f4847f57-0801-4b48-8f1e-02e2fefff114",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8640242886",
+   "media_id": "9bd20072-1541-4bbf-93e3-6edf67b3e170",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8640242440",
+   "media_id": "a00f96c6-609e-4917-a506-3300870dc3de",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this pair of men's stud earrings from the reference images: two identical small 5 mm solid yellow gold studs, each a flat six-sided hexagon plate with a fine straight brushed satin face, a narrow mirror polished bevel running around all six edges, a straight gold post at the back and a small gold screw-on back. Cut 1 (0 to 2.5 s): extreme macro gliding slowly across the two hexagon studs lying side by side on matte warm umber brown stone (#5C4433), a soft beam of light travels across the brushed gold faces. Cut 2 (2.5 to 5 s): the two studs stand on the same brown stone, one facing the camera and one turned to show its post, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close profile of a man with short dark hair, light stubble and a brown wool collar; his fingers bring one hexagon stud to his earlobe and set it in place in one natural movement. Cut 4 (7.5 to 10 s): worn, one small hexagon stud sits flat on his earlobe, he turns his head slightly so the brushed gold catches the light, a gentle rack focus from the collar to the stud, then hold. Clean straight cuts, no transition effects. Only this one pair, exactly two studs and never more, never redesigned, the same flat brushed hexagon with six straight sides in every cut (a hexagon, not a circle, not a square, no stone, no engraving); no other jewelry, one stud per ear, five fingers, natural skin texture. Colour world warm umber brown and its tints and shades only, with the gold only in the studs; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "8fe86390-2c9f-4cf7-8e41-6bcb509be4bc",
+ "credits": 70,
+ "qa": "pass: 4 cuts (macro of the two brushed hexagon studs on umber brown stone 0-4.7 s incl. half orbit showing post and screw back, fingers setting one stud in a man's earlobe 4.7-6.8 s, worn profile with brown knit collar and slight head turn 6.8-10 s); exactly two studs, same flat brushed hexagon with polished bevel every cut, hands natural, no text. Minor: cuts 1 and 2 read as one continuous shot with a reframing cut at 4.7 s.",
+ "public_media_id": "f6df919b-284b-47d3-88b5-eb4c58bbf04a",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/f6df919b-284b-47d3-88b5-eb4c58bbf04a.mp4",
+ "md5": "0c5d5ca1cfdd78958c4fe73ea58a7c1c"
+}

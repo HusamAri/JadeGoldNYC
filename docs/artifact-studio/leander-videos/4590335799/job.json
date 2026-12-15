@@ -1,0 +1,42 @@
+{
+ "listing_id": "4590335799",
+ "title": "Festive Jewelry Snowflake Bracelet, Three 6mm Sculpted Flakes, 10K 14K Solid Gold Chain",
+ "date": "2026-12-15",
+ "round": 3,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/4d18/7748e183-f951-45a2-ae7b-afb4450d6cfb/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "8a30791e80d954ea096b56bc09098cee",
+  "shows": "5 s slideshow of 5 gallery stills, 1 s each, hard cuts: bracelet loop on pale blue paper, single snowflake macro on paper waves, bracelet hung in a teal paper ring, bracelet on a white card with gift box, worn with teal velvet jacket."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8685311573",
+   "media_id": "915436e8-7bd0-4cf1-89a5-9dae248e50d6",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8637491674",
+   "media_id": "238853f7-ca57-41e3-8092-3d4de2e881ea",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8637491592",
+   "media_id": "7669a600-b0c1-42db-9aaf-09f0aef0b1bf",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this bracelet from the reference images: a very fine solid yellow gold cable chain bracelet carrying exactly three small flat 6 mm gold snowflakes, each with six branched arms and a polished face, linked in line into the chain and spaced evenly along it, closed with a small round spring ring clasp. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the chain from one snowflake to the next as it lies straight on matte deep teal paper (#1F4E5A), a soft beam of light travels across the gold. Cut 2 (2.5 to 5 s): the bracelet lies in one open curve on the same teal surface with all three snowflakes in view, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a woman's wrist with warm medium skin and a teal knit sleeve; her other hand draws the chain around the wrist and closes the spring ring clasp in one natural movement. Cut 4 (7.5 to 10 s): worn, her hand rests on teal velvet and the wrist turns slightly so the three snowflakes catch the light, a gentle rack focus from the sleeve to the bracelet, then hold. Clean straight cuts, no transition effects. Only this one thin bracelet, never redesigned, exactly three snowflakes in every cut, never four, never five, never one (flat gold snowflakes with six arms, not stars, not flowers, no stones); no other jewelry, no rings, no watch, five fingers, natural skin texture. Colour world deep teal and pale ice blue tints only, with the warm gold only in the bracelet; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "3aeeb819-bdda-451c-a668-4dcce09b1d24",
+ "credits": 70,
+ "qa": "pass: 4 cuts (macro along chain and snowflake on deep teal 0-2.4 s, whole bracelet in an open curve with exactly three snowflakes and spring ring clasp 2.4-4.9 s, other hand closing it on a woman's wrist with teal knit sleeve 4.9-7.2 s, worn close-up on the wrist 7.2-10 s); exactly three six-armed gold snowflakes in every cut where the whole bracelet shows, hands natural, no text, no other jewelry. Minor: in cut 1 a second snowflake is partly visible at the frame edge; teal surface reads as suede rather than paper.",
+ "public_media_id": "716eff1f-2447-4a04-80ec-3b03397cbfb3",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/716eff1f-2447-4a04-80ec-3b03397cbfb3.mp4",
+ "md5": "0e8d3dcfb1c23853803319bc168048c5"
+}

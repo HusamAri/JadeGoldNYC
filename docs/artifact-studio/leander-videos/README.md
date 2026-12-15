@@ -57,3 +57,31 @@ was a 5 s slideshow of the listing photos; each is archived as `<id>/old.mp4` be
 
 Next candidates (old slideshow videos, by views): Brushed Flat Band 4590700108, Octagon Band 4591189545,
 Bar Signet 4590691861, Bell Charm Bracelet 4590336235, Silver Figaro Necklace 4604339755.
+
+## Round 3 (2026-12-15): next 14 slideshow videos replaced
+
+Owner asked to replace only the Alura slideshow videos on the most viewed Leander listings, budget 1000
+credits. 24 next listings by views scanned: 21 slideshows (5.00 s, 5 gallery stills), 3 real videos left
+alone (Mobius 4574630211, Reeded Ring 4635427425, Meander Ring 4635011075). Top 14 slideshows replaced,
+980 credits, one generation each, no regenerations. Old videos archived as `<id>/old.mp4`.
+
+| Listing | Piece | Views | New Etsy video | Note |
+|---|---|---|---|---|
+| 4591189545 | Octagon Band 3.5mm | 65 | 860637351 | worn on index finger |
+| 4590700108 | Brushed Flat Band 4mm | 56 | 860604798 | |
+| 4590691861 | Bar Signet | 53 | 860637413 | index finger, then middle finger |
+| 4590336235 | Bell Charm Bracelet | 44 | 860637439 | |
+| 4581302864 | Lab Diamond V Pendant | 41 | 860637467 | cut 1 drew an oversized stone; trimmed to 7.33 s |
+| 4604339755 | Silver Figaro Necklace | 38 | 860637493 | |
+| 4590690451 | Pyramid Studs 4mm | 37 | 860637509 | |
+| 4590702832 | Hexagon Studs 5mm | 33 | 860637875 | |
+| 4582948003 | Oval Pinky Signet | 30 | 860637895 | worn cuts put it on the ring finger; kept cuts 1-2, slowed to 5.67 s |
+| 4590703614 | Square Hoops 14mm | 30 | 860605302 | |
+| 4585878694 | Purple Enamel Button Necklace | 28 | 860605338 | |
+| 4590335799 | Snowflake Bracelet | 24 | 860638003 | |
+| 4581312197 | Pave Open Circle Bracelet | 22 | 860605382 | |
+| 4590691531 | Half Round Band 3mm | 21 | 860605408 | cut 3 index finger, cut 4 ring finger |
+
+Still slideshows (scanned, `old.mp4` + `listing.json` ready): Molten Cuff 4595934362, Initial Signet
+4578893291, Infinity Bracelet 4576455789, Orange Capsule Signet 4583765514 (also has internal alt texts
+on images 2-10), Pink Heart Ring 4585880790, Milgrain Band 4576009060, Wide Infinity Pendant 4579027067.

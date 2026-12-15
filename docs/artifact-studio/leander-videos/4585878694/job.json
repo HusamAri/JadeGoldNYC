@@ -1,0 +1,42 @@
+{
+ "listing_id": "4585878694",
+ "title": "Purple Enamel Button Necklace, 12mm Pendant, 10K 14K Solid Gold, 16-20 Inch",
+ "date": "2026-12-15",
+ "round": 3,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/abc1/7d2f5aa7-4ff0-4db0-99a6-74423ba3a4ab/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "3295743bb33e7b5d0817c52246ccdb54",
+  "shows": "5 s slideshow of 5 gallery stills, 1 s each, hard cuts: pendant on ivory paper, worn on bare collarbone, macro on ivory linen, three-colour trio, set with ring, studs and bracelet."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8603140876",
+   "media_id": "2edef702-8376-4dbf-bc3a-b7528fa4ea4d",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8603141182",
+   "media_id": "671248ed-e462-41b3-b269-ad3338432694",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8650980429",
+   "media_id": "510536ce-4120-4c84-aeb6-5f54e8f4d68a",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this pendant necklace from the reference images: a small 12 mm round pendant shaped like a sewing button, a flat disc filled with glossy violet purple enamel (#7B4FB0) inside a raised polished yellow gold rim, with four small round gold-rimmed holes arranged in a square at its centre; one gold ring passes through one of the four holes and hangs the button on a fine gold cable chain. Cut 1 (0 to 2.5 s): extreme macro gliding slowly across the purple enamel and the four gold-rimmed holes of the pendant lying on matte cream ivory linen (#EDE6D8), a soft beam of light travels across the gold rim. Cut 2 (2.5 to 5 s): the necklace lies on the same ivory linen with its chain in one loose open curve, the camera makes a slow half orbit around the button pendant, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on the neck and collarbones of a woman with light skin in a cream knit top; her hands close the fine chain behind her neck and the purple button settles just below the hollow of her throat in one natural movement. Cut 4 (7.5 to 10 s): worn, she turns her shoulders slightly so the gold rim catches the light and the button sways a little, a gentle rack focus from the knit to the pendant, then hold. Clean straight cuts, no transition effects. Only this one necklace with one single pendant, never redesigned, the same round purple enamel button with exactly four holes and a gold rim in every cut (a flat button, not a gemstone, not a coin, not a locket; exactly four holes, never two); no other jewelry, no earrings, five fingers, natural skin texture. Colour world cream ivory and its tints and shades only, with violet purple only in the enamel and gold only in the necklace; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "782020bc-cb2b-49bd-b031-bc4048324207",
+ "credits": 70,
+ "qa": "pass: 4 cuts (macro across the purple enamel button and its four gold-rimmed holes on ivory 0-2.5 s, necklace in an open curve with half orbit 2.5-4.6 s, hands settling the chain at a woman's neck 4.6-6 s, worn at the collarbone with cream knit and slight turn 6-10 s); one pendant, round purple enamel disc with gold rim, exactly four holes and the ring through one hole in every cut, hands natural, no text. Minor: cut 3 is short and the hands are partly out of focus.",
+ "public_media_id": "8036be6d-fe3c-4d6e-a024-d3407d34aa91",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/8036be6d-fe3c-4d6e-a024-d3407d34aa91.mp4",
+ "md5": "b4a50fc241a02cb74d621adcdb4de31f"
+}

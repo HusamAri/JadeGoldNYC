@@ -1,0 +1,42 @@
+{
+ "listing_id": "4590703614",
+ "title": "Square Gold Hoops, 14mm Solid Profile Earrings",
+ "date": "2026-12-15",
+ "round": 3,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/7bf7/bf4c3e4d-38f6-4233-8942-6949e512c463/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "d44c6100f803b6a330e667d1bc84c87b",
+  "shows": "5 s slideshow of 5 gallery stills, 1 s each, hard cuts: pair on grey stone, two ear close-ups with rust collar, pair overlapping on terracotta, three-colour trio."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8688063541",
+   "media_id": "ceac80bf-be39-4e3e-b776-e3f9a4fae75c",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8640248834",
+   "media_id": "0ed646bf-a33c-4aaa-b366-b2c6f99e5f06",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8688063643",
+   "media_id": "689d5883-57a7-46fa-8ebe-6cd80b4b3751",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this pair of men's hoop earrings from the reference images: two identical small 14 mm solid yellow gold hoops, each a perfect circle made from a slim bar with a square cross-section, so the hoop has flat polished side walls, a flat outer wall and crisp straight edges, closed by a hinge and a thin click post at the top. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the flat walls and sharp edges of the two hoops lying on matte terracotta clay (#B4654A), a soft beam of light travels across the gold. Cut 2 (2.5 to 5 s): on the same terracotta surface one hoop lies flat and the other stands upright leaning against it, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close profile of a man with very short dark hair, light stubble and a rust knit collar; his fingers close one small hoop through his earlobe with a small click in one natural movement. Cut 4 (7.5 to 10 s): worn, one small hoop hangs close under his earlobe, he turns his head slightly so the flat gold wall catches the light, a gentle rack focus from the collar to the hoop, then hold. Clean straight cuts, no transition effects. Only this one pair, exactly two hoops and never more, never redesigned, the same small round hoop with flat square-edged walls in every cut (the hoop is a circle, not a square shape; the bar is flat-sided, not a round tube, not twisted, no stones, no texture); no other jewelry, one hoop per ear, five fingers, natural skin texture. Colour world terracotta and its tints and shades only, with the gold only in the hoops; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "95cf38f4-221a-4939-a4f6-cc3f5e0c34b9",
+ "credits": 70,
+ "qa": "pass: 4 cuts (macro of the two flat-walled hoops overlapping on terracotta 0-2.4 s, one hoop flat and one standing with half orbit 2.4-4.7 s, fingers closing one hoop through a man's earlobe 4.7-7.2 s, worn close-up with rust knit collar 7.2-10 s); exactly two hoops, round hoop with flat square-edged walls and hinge in the product cuts and in the worn cut, hands natural, no text. Minor: while the fingers close it (cut 3) the hoop reads as a thin round wire for about 2 s.",
+ "public_media_id": "7ce26b5c-5cf6-4eee-9784-696efa7b5bb5",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/7ce26b5c-5cf6-4eee-9784-696efa7b5bb5.mp4",
+ "md5": "f8e7cfdb9b3ccd7c7e7bfbec2d0a3fc7"
+}
