@@ -1,0 +1,42 @@
+{
+ "listing_id": "4590690451",
+ "title": "Pyramid Stud Earrings, 4mm Geometric, 10K 14K 18K Solid Gold",
+ "date": "2026-12-15",
+ "round": 3,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/40f8/4da64bf7-9450-45d1-adcc-b78323cbe0de/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "4bdce6ec5dc83166abf09e8ab1842d1e",
+  "shows": "5 s slideshow of five gallery stills, 1 s each, hard cuts: the pair on warm grey stone, man's ear with a fingertip at the lobe, macro of the pair on a black block, the pair in a small wooden box on linen, three metal colours on grey stone."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8640243566",
+   "media_id": "43dad359-41eb-4154-a3f4-384198511f38",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8640244016",
+   "media_id": "63283ab6-40d7-45ae-9ca7-efd670588cac",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8640243642",
+   "media_id": "27fe01ba-2785-40bf-b0b8-27c6b4497d7d",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this pair of men's stud earrings from the reference images: two identical small solid yellow gold studs, each a low four-sided pyramid on a 4 mm square base, four flat mirror-polished triangular faces meeting in one sharp point at the centre, with a straight gold post at the back and a small gold butterfly back. Cut 1 (0 to 2.5 s): extreme macro gliding slowly past the two pyramids lying side by side on a matte charcoal black stone block (#2B2B2A), a soft beam of light travels across the gold so the four triangular faces of each stud light up one after another. Cut 2 (2.5 to 5 s): the pair sits on the same black stone, one stud facing the camera and one turned to show its post and butterfly back, the camera makes a slow half orbit, two long soft shadows turn with the light. Cut 3 (5 to 7.5 s): close profile of a man's left ear, short dark hair, light stubble, light skin, black roll-neck collar; his fingertips press the small butterfly back onto the post behind his earlobe in one natural movement, the square pyramid sitting flat on the front of the lobe. Cut 4 (7.5 to 10 s): worn, the same close profile, he turns his head slightly so the four faces of the tiny pyramid catch the light, a gentle rack focus from the collar to the stud, then hold. Clean straight cuts, no transition effects. Only this one pair of studs, never redesigned, the same small sharp square pyramid in every cut (a pyramid, not a round ball, not a flat square, not a cone, no stone); one stud per earlobe, no other piercings, no other jewelry, five fingers, natural ear and skin texture. Colour world charcoal black and its tints and shades only, with the warm gold only in the studs; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "a7b82c62-6d54-4231-97af-0bc0d5cafebc",
+ "credits": 70,
+ "qa": "pass: 4 cuts (macro of the pair on a black block, pair with one stud showing post and butterfly back, fingers seating the stud in a man's earlobe, worn profile with black roll-neck); same pair of small square pyramids, one stud on the lobe, ear and hands natural, no text. Minor: cut 3 shows the fingers pressing the stud from the front, the butterfly back is not seen going on.",
+ "public_media_id": "65e5b85b-2dee-4dc5-acb1-d68d6a05421b",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/65e5b85b-2dee-4dc5-acb1-d68d6a05421b.mp4",
+ "md5": "4a1898b27f869f412f6868361f17a6e4"
+}

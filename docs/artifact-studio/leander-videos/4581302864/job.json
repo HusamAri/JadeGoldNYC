@@ -1,0 +1,42 @@
+{
+ "listing_id": "4581302864",
+ "title": "14K Gold Necklace With Square-Cut Lab-Grown Diamond, 18-Inch V Pendant",
+ "date": "2026-12-15",
+ "round": 3,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/c9c5/e0d30bc1-f502-4d29-b2aa-1d6641a65c04/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "80cca8b3b7d872afede6d5a0f1f0f63f",
+  "shows": "5 s slideshow of five gallery stills, 1 s each, hard cuts, all Christmas-dressed: necklace hung over a cream plaster arch with a tree behind, pendant and clasp on dark wood with red velvet and pine, worn on a woman in a white V-neck knit before a lit tree, on cream stone by a green gift box with red velvet bow, on black satin in a brass tray."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8568469012",
+   "media_id": "faf6ac5b-5b90-469d-9d87-22180f325dd5",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8568468110",
+   "media_id": "1e63546a-bd9e-4f37-ae1d-89bd99e2ba96",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8568469720",
+   "media_id": "4be6f456-11e2-45d9-a8f8-c2de24d750e8",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this women's necklace from the reference images: a very fine 14K yellow gold cable chain of tiny links with a small lobster clasp, joined at both ends to one solid polished gold pendant shaped like a wide open letter V, two slim smooth arms that curve gently like a bird's wings and taper to fine tips where the chain attaches, meeting in a soft point at the bottom; exactly one small square-cut lab-grown diamond is set at that point, turned on its corner so it reads as a tiny clear white diamond shape. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along one curved gold arm down to the single lab-grown diamond, the necklace lying on matte warm ivory plaster (#EFE6D6), a soft beam of light travels across the gold and the stone gives one small clean sparkle. Cut 2 (2.5 to 5 s): the necklace lies in an open teardrop loop on the same ivory plaster, the V pendant at the bottom, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): seen from behind, a woman with light warm skin and brown hair pinned up, in an ivory knit top, brings the two chain ends together at the nape of her neck and closes the small clasp in one natural movement. Cut 4 (7.5 to 10 s): worn, close on her collarbone above the V neckline of the ivory knit, face out of frame, the V pendant resting centred below the hollow of her throat; she turns slightly so the gold catches the light, a gentle rack focus from the knit to the pendant, then hold. Clean straight cuts, no transition effects. Only this one necklace, never redesigned, the same curved V pendant with one single stone at its point in every cut (one stone only, not a row of stones, not a heart, not a straight bar); no other jewelry, no earrings, five fingers, natural skin texture. Colour world warm ivory and cream and their tints and shades only, with the warm gold only in the necklace; no Christmas decoration, no candles, no pine; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "7a2acbce-c97a-4007-837e-537a3333e112",
+ "credits": 70,
+ "qa": "trimmed: cut 1 (0 to 2.71 s, macro) redesigns the piece: the stone is a large four-prong solitaire wider than the gold arm, several times the listing's small stone, with starburst flares; removed. video.mp4 = cuts 2 to 4, 7.33 s (necklace loop with extender on ivory plaster, woman closing the lobster clasp at her nape with the extender chain hanging down, worn above an ivory V-neck knit); original.mp4 = untrimmed 10.04 s. Kept cuts: same curved V pendant with one small stone, hands natural, no text, no Christmas decor. Minor: a small starburst glint on the stone in cut 4.",
+ "public_media_id": "8091f814-365e-40ed-9d35-b3e362e3056b",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/8091f814-365e-40ed-9d35-b3e362e3056b.mp4",
+ "md5": "f24702b6f65801a2d08febc5e6ffc193"
+}

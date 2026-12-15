@@ -1,0 +1,42 @@
+{
+ "listing_id": "4604339755",
+ "title": "Silver Figaro Chain, 925 Sterling Necklace, 3.4 to 10.3mm Flat Links",
+ "date": "2026-12-15",
+ "round": 3,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/5ee3/1fd0da10-4188-41ab-8747-6dca52e85744/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "01cf4d3046529a3a7ea6893c1b2eb124",
+  "shows": "5 s slideshow of five gallery stills, 1 s each, hard cuts: chain coiled on blue-grey concrete with clasp and oval tag, worn at the open collar of a white shirt, macro of the links on grey, lobster clasp with 925 stamp on grey, two chain ends beside a white shirt collar and a concrete dish."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8752339784",
+   "media_id": "cab2abe3-acb0-45cb-9c18-9a014170906d",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8800160401",
+   "media_id": "a656eb97-aed8-433f-b54b-ad0b89458bd9",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8800252047",
+   "media_id": "efb52c3c-dc28-4578-b775-7ca3e090b695",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this men's necklace from the reference images: a sterling silver figaro chain of flat, bevel-cut, mirror-polished links in a repeating rhythm of three short oval links followed by one long oval link about three times as long, all lying flat, closed with a silver lobster clasp that carries one small plain oval silver tag. The metal is bright cool white sterling silver everywhere. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the flat links lying straight on matte black slate (#2E3338), a soft beam of light travels across the silver so the three short links and then the long link flash in turn. Cut 2 (2.5 to 5 s): the chain lies in one loose open coil on the same black slate with the lobster clasp and oval tag at the front, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): seen from behind, a young man with short dark hair and light skin in a charcoal crew-neck sweater brings the two chain ends together at the back of his neck and closes the lobster clasp in one natural movement. Cut 4 (7.5 to 10 s): worn, close on his chest and collarbone over the charcoal sweater, face out of frame, the chain lying flat around the base of his neck; he turns slightly so the flat silver links catch the light, a gentle rack focus from the knit to the chain, then hold. Clean straight cuts, no transition effects. Only this one chain, never redesigned, the same three-short-one-long flat link rhythm in every cut (a figaro chain, not a plain curb chain, not a rope chain, not a cable chain); no pendant, no other jewelry, no watch, five fingers, natural skin texture. Colour world black slate and cool charcoal grey and their tints and shades only, the silver stays neutral white, never yellow, never warm; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "a80e25b1-4ce2-451e-ad3c-5f90aa720e75",
+ "credits": 70,
+ "qa": "pass: 4 cuts (macro along the flat links on black slate, coiled chain with lobster clasp and oval tag on slate, man closing the clasp at the back of his neck over a charcoal sweater, worn at the collarbone); sterling silver throughout, three-short-one-long figaro rhythm every cut, hands natural, no text. Minor: cuts 3 and 4 have a soft blurred room behind the model, not slate; for a few frames near 7.4 s a short stretch of chain at the nape picks up a warm skin reflection.",
+ "public_media_id": "a32b259b-4d58-4dbd-9558-a4c714d57c83",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/a32b259b-4d58-4dbd-9558-a4c714d57c83.mp4",
+ "md5": "f006239f5a5b913ea5ef63fe473bb0b1"
+}

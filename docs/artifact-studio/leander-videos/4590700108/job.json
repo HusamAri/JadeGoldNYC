@@ -1,0 +1,42 @@
+{
+ "listing_id": "4590700108",
+ "title": "Solid Gold Band, 4mm Brushed Flat Wedding in 10k, 14k or 18k",
+ "date": "2026-12-15",
+ "round": 3,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/9c74/cced8648-9b81-4174-aeb5-6f15df12cda1/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "e43ab2ef83dde8dcf9f31ad53f8fda4d",
+  "shows": "5 s slideshow of five gallery stills, 1 s each, hard cuts: band standing on warm grey stone, band lying on a charcoal block, band leaning by a dark leather fold, three metal colours side by side, man's hand on a grey-green jacket lapel."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8688037053",
+   "media_id": "bb33f56b-70d1-44dc-98b4-e40c1e14ef4d",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8688037553",
+   "media_id": "8bc8e681-fc3e-41d4-8456-fe628b10cbff",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8688037179",
+   "media_id": "ccec6fb7-b8c2-45be-b2c3-ea78970799b7",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this men's wedding band from the reference images: a plain solid yellow gold band 4 mm wide with a flat outer face and straight sides, the outer face finished matte with fine straight brushed hairlines running across the width of the band, a thin bright polished rim on each edge and a smooth polished inside; no stones, no engraving, no pattern. Cut 1 (0 to 2.5 s): extreme macro gliding slowly around the brushed face of the band lying on a matte charcoal grey stone block (#3A3D42), a soft beam of light travels across the gold so the fine hairlines glow and the polished rims flash. Cut 2 (2.5 to 5 s): the band lies flat like a coin on the same charcoal stone, the camera makes a slow half orbit low over it, the polished inside mirrors the light, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's left hand with light warm skin over charcoal grey wool trousers; his right fingertips slide the band down onto his left ring finger in one natural movement. Cut 4 (7.5 to 10 s): worn, his hand rests on a charcoal grey wool jacket and turns slightly so the brushed face catches the light, a gentle rack focus from the fabric to the band, then hold. Clean straight cuts, no transition effects. Only this one band, never redesigned, the same flat matte brushed face with thin polished rims in every cut (a flat band, not a domed band, not a mirror-polished face, not hammered); no other jewelry, no watch, five fingers, natural skin texture. Colour world charcoal grey and its tints and shades only, with the warm gold only in the band; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "17431be8-05c6-4979-8339-fc4d7c7ec267",
+ "credits": 70,
+ "qa": "pass: 4 cuts (brushed band lying on a charcoal block, same band lying flat from a second angle with a slow move, man's hands over charcoal trousers with the band on the ring finger, close on the band on the finger); same flat brushed band with polished rims every cut, hands natural, no text. Minor: cuts 1 and 2 are similar (both lying flat); cut 3 shows the band already on the finger with the other hand cupped under it rather than a clear sliding-on movement; gold reads slightly rosy in cut 4.",
+ "public_media_id": "f7be00f1-0521-4e36-9403-77ffa4cd809f",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/f7be00f1-0521-4e36-9403-77ffa4cd809f.mp4",
+ "md5": "f2adea6e464c989b9f79cdff81d34c47"
+}

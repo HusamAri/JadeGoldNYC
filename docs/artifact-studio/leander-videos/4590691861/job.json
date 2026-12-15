@@ -1,0 +1,42 @@
+{
+ "listing_id": "4590691861",
+ "title": "Bar Signet Ring in Solid Gold, 12 x 4 mm Flat Face, 10k 14k or 18k",
+ "date": "2026-12-15",
+ "round": 3,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/7101/9da462ea-f218-4bbd-b3da-316480d51112/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "e7a1917eaafc19678ed78c97809e3197",
+  "shows": "5 s slideshow of five gallery stills, 1 s each, hard cuts: signet lying on warm grey stone, man's hand on slate blue trousers, hand on a slate blue table with a blue shirt sleeve, hand form on a slate blue plinth, hand flat on slate blue felt."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8640255344",
+   "media_id": "af1c17e2-a4a3-4824-8d3e-972ed0bced05",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8640255880",
+   "media_id": "3aa20f06-6496-4dbe-bb35-41152dbf592d",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8640255468",
+   "media_id": "ad9764d4-485b-4c02-8513-ab38f5f42d88",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this men's signet ring from the reference images: a solid yellow gold ring whose top is one long narrow flat bar, about 12 mm long and 4 mm wide, lying across the finger, a rectangle with its four corners clipped off; the flat face is matte with a fine straight brushed grain and is framed by a thin raised mirror-polished border, and smooth polished shoulders taper down from the two short ends into a slim plain band; the face is blank, no engraving, no stones. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the long flat face of the ring lying on matte slate blue stone (#3F5068), a soft beam of light travels across the gold so the brushed face glows and the polished border flashes. Cut 2 (2.5 to 5 s): the ring stands upright on its band on the same slate blue stone, flat face toward the camera, the camera makes a slow half orbit past the tapering shoulders, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's left hand with light skin over slate blue wool trousers; his right fingertips slide the ring down onto his left ring finger in one natural movement, the long bar lying across the finger. Cut 4 (7.5 to 10 s): worn, his hand rests on the lapel of a slate blue wool jacket and turns slightly so the flat face catches the light, a gentle rack focus from the fabric to the ring, then hold. Clean straight cuts, no transition effects. Only this one ring, never redesigned, the same long narrow clipped-corner bar face with brushed centre and polished border in every cut (a slim bar, not a round signet, not an oval, not a square); no other jewelry, no watch, five fingers, natural skin texture. Colour world slate blue and its tints and shades only, with the warm gold only in the ring; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "522177e4-2fe7-442f-90e5-9087cfea1fb0",
+ "credits": 70,
+ "qa": "pass: 4 cuts (macro along the brushed bar face on slate blue, ring standing with half orbit, fingers seating the ring on the hand over slate blue wool, fist at a slate blue lapel); same clipped-corner bar signet with brushed face and polished border every cut, bar lies across the finger, hands natural, no text. Minor: the ring sits on the index finger in cut 3 and on the middle finger in cut 4 (listing photo shows the ring finger).",
+ "public_media_id": "794cd029-9695-4543-abe5-93a585c59ec6",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/794cd029-9695-4543-abe5-93a585c59ec6.mp4",
+ "md5": "5d55eceed9228bb90435f09a0305561f"
+}

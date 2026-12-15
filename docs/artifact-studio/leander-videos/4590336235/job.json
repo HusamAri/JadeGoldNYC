@@ -1,0 +1,42 @@
+{
+ "listing_id": "4590336235",
+ "title": "Bell Charm Bracelet, Sculpted Bells, 10K 14K Solid Gold Chain",
+ "date": "2026-12-15",
+ "round": 3,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/cd6b/01888312-25a7-4612-8304-d3501fbb3595/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "e29f25e29f1939d3107632c9808d9e6d",
+  "shows": "5 s slideshow of five gallery stills, 1 s each, hard cuts: bracelet loop on blush paper with a pine sprig, wrist beside a burgundy gift box with satin bow, macro of the two bells over a burgundy paper wave, bracelet hanging inside a burgundy paper ring with a velvet bow, three metal colours on blush paper."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8685314989",
+   "media_id": "bd59320b-18e1-45c1-8a8b-09b09a87d881",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8685315411",
+   "media_id": "1fda5573-58fe-4423-9b2d-7daa678479c5",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8685315107",
+   "media_id": "095a111b-4e64-4015-a7d6-5ef47b5cc526",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this women's bracelet from the reference images: a very fine solid yellow gold cable chain of tiny round links closed with a small round spring ring clasp, and at its centre two small sculpted gold bells hanging side by side, each a smooth polished rounded bell with a flared rim, a tiny ball clapper inside and a small gold ribbon bow on top where it hooks to the chain. Cut 1 (0 to 2.5 s): extreme macro gliding slowly along the fine chain to the two bells lying on matte deep burgundy paper (#6B1F2E), a soft beam of light travels across the gold and rounds the polished bells. Cut 2 (2.5 to 5 s): the bracelet lies open in one soft curve on the same burgundy paper, the two bells resting together in the middle, the camera makes a slow half orbit, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a woman's left wrist with light skin and the cuff of a burgundy knit sweater; her right hand draws the chain around the wrist and closes the small round clasp in one natural movement. Cut 4 (7.5 to 10 s): worn, her wrist turns slightly and the two little bells swing gently and catch the light, a gentle rack focus from the knit cuff to the bells, then hold. Clean straight cuts, no transition effects. Only this one thin bracelet, never redesigned, the same two small bells with bows on the same fine chain in every cut (exactly two bells, not one, not three, no other charms); no other jewelry, no rings, five fingers, natural skin texture. Colour world deep burgundy and its tints and shades only, with the warm gold only in the bracelet; no gift box, no ribbon, no pine; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "d43cfcb0-911b-462b-af7e-8b3a32ec8978",
+ "credits": 70,
+ "qa": "pass: 4 cuts (macro along the chain to the two bells on burgundy paper, closed bracelet loop on burgundy paper, fingers closing the clasp at a wrist with burgundy knit cuff, two bells swinging on the wrist); same fine chain with exactly two bow-topped bells every cut, hands natural, no text. Minor: cut 3 shows only the chain (bells hidden under the wrist); in cut 4 a small clasp ring hangs loose at the cuff edge.",
+ "public_media_id": "57c39dc6-e2c5-487b-8432-4b83f39b5d19",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/57c39dc6-e2c5-487b-8432-4b83f39b5d19.mp4",
+ "md5": "865b0a9c48665e4a2e64a754d7d7cf6b"
+}

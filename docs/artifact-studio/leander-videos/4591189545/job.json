@@ -1,0 +1,42 @@
+{
+ "listing_id": "4591189545",
+ "title": "Octagon Band Ring, 3.5mm Faceted Solid Gold in 10K, 14K or 18K",
+ "date": "2026-12-15",
+ "round": 3,
+ "old_video": {
+  "url": "https://v.etsystatic.com/e/videos/b567/70bbe5d0-b849-4337-be97-7b3b5dd714df/vid_v1.mp4",
+  "file": "old.mp4",
+  "md5": "3fd0042e7548576fcd45567de2e1c3a3",
+  "shows": "5 s slideshow of five gallery stills, 1 s each, hard cuts: ring standing on warm grey stone, man's hand on dark brown trousers, hand on a dark wood table with a linen sleeve, hand form on a brown plinth, hand flat on dark brown felt."
+ },
+ "model": "seedance_2_5",
+ "mode": "omni_reference",
+ "duration": 10,
+ "aspect_ratio": "1:1",
+ "resolution": "720p (delivered 960x960), upscaled to 1080x1080 locally (lanczos), audio stripped",
+ "generate_audio": false,
+ "references": [
+  {
+   "etsy_image_id": "8644182844",
+   "media_id": "f1094cb0-fc8b-4df8-b638-31fcdfc22941",
+   "role": "hero"
+  },
+  {
+   "etsy_image_id": "8692003149",
+   "media_id": "98beeb69-956b-422d-9313-2495fc69cc37",
+   "role": "macro"
+  },
+  {
+   "etsy_image_id": "8692002741",
+   "media_id": "f156223b-56b9-4788-b1d5-eabda70ea182",
+   "role": "worn"
+  }
+ ],
+ "prompt": "A 10 second silent jewelry commercial in four cuts, natural and unhurried, for exactly this men's ring from the reference images: a solid yellow gold band about 3.5 mm wide whose outside is cut into eight equal flat mirror-polished sides with crisp corners, so seen from the side it is an octagon like a hex nut with eight sides, while the inside is a smooth round hole; plain metal, no stones, no engraving. Cut 1 (0 to 2.5 s): extreme macro gliding slowly around the flat sides of the ring lying on matte dark espresso brown stone (#3B2A22), a soft beam of light travels across the gold so each flat side flashes in turn. Cut 2 (2.5 to 5 s): the ring stands upright on its edge on the same brown stone, the camera makes a slow half orbit, the eight corners stay sharp, one long soft shadow turns with the light. Cut 3 (5 to 7.5 s): close on a man's left hand with warm tan skin over dark brown wool trousers; his right fingertips slide the ring down onto his left ring finger in one natural movement. Cut 4 (7.5 to 10 s): worn, his hand rests on the dark brown wool and turns slightly so the flat sides catch the light, a gentle rack focus from the fabric to the ring, then hold. Clean straight cuts, no transition effects. Only this one ring, never redesigned, the same eight flat polished sides and sharp corners in every cut (an octagon outside, not a round band, not a hexagon); no other jewelry, no watch, five fingers, natural skin texture. Colour world dark espresso brown and its tints and shades only, with the warm gold only in the ring; soft directional key light from the upper left, true colour, fine film grain. No text, no logo, no watermark, no music, no sound.",
+ "job_id": "852d165d-ec46-4ac7-968f-ea0af15a1942",
+ "credits": 70,
+ "qa": "pass: 4 cuts (ring lying flat on dark brown stone, ring standing on edge with half orbit, fingers sliding the ring onto a finger over dark brown wool, hand resting on brown wool); same eight-sided polished ring in every cut, hands natural, five fingers, no text. Minor: worn on the index finger (as in the listing's own worn photo), the prompt said ring finger.",
+ "public_media_id": "46d7ac47-70f8-4f60-bb78-70fa0a516f8d",
+ "public_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2y2d8GaiZx1n1TAQvt4Zj3UOc3e/46d7ac47-70f8-4f60-bb78-70fa0a516f8d.mp4",
+ "md5": "49954edc84afdf6dd1029f466d2f9257"
+}
