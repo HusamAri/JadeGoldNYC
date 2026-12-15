@@ -1,0 +1,61 @@
+{
+ "id": "4590690451",
+ "title": "Pyramid Stud Earrings, 4mm Geometric, 10K 14K 18K Solid Gold",
+ "views": 37,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "847183430",
+  "url": "https://v.etsystatic.com/e/videos/40f8/4da64bf7-9450-45d1-adcc-b78323cbe0de/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8640243566",
+   "url": "https://i.etsystatic.com/68033014/r/il/0893e4/8640243566/il_fullxfull.8640243566_c8e2.jpg"
+  },
+  {
+   "id": "8640243642",
+   "url": "https://i.etsystatic.com/68033014/r/il/af5aeb/8640243642/il_fullxfull.8640243642_2ahy.jpg"
+  },
+  {
+   "id": "8688059023",
+   "url": "https://i.etsystatic.com/68033014/r/il/3c4aa2/8688059023/il_fullxfull.8688059023_2w1a.jpg"
+  },
+  {
+   "id": "8640243806",
+   "url": "https://i.etsystatic.com/68033014/r/il/9f3aea/8640243806/il_fullxfull.8640243806_ebfo.jpg"
+  },
+  {
+   "id": "8640243922",
+   "url": "https://i.etsystatic.com/68033014/r/il/34b675/8640243922/il_fullxfull.8640243922_l8a7.jpg"
+  },
+  {
+   "id": "8640244016",
+   "url": "https://i.etsystatic.com/68033014/r/il/a62d21/8640244016/il_fullxfull.8640244016_p81u.jpg"
+  },
+  {
+   "id": "8688059377",
+   "url": "https://i.etsystatic.com/68033014/r/il/c8b043/8688059377/il_fullxfull.8688059377_slvy.jpg"
+  },
+  {
+   "id": "8688059475",
+   "url": "https://i.etsystatic.com/68033014/r/il/4cb003/8688059475/il_fullxfull.8688059475_gar1.jpg"
+  },
+  {
+   "id": "8688059649",
+   "url": "https://i.etsystatic.com/68033014/r/il/0c8cc4/8688059649/il_fullxfull.8688059649_oaye.jpg"
+  },
+  {
+   "id": "8640244442",
+   "url": "https://i.etsystatic.com/68033014/r/il/86358a/8640244442/il_fullxfull.8640244442_c5g6.jpg"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "4576455789",
+ "title": "14K Solid Gold Infinity Bracelet, Dainty Twisted Cable Chain",
+ "views": 18,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "842809130",
+  "url": "https://v.etsystatic.com/e/videos/db94/dc6b06b1-b6ce-4bc9-9c0c-d4e4db291036/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8580217595",
+   "url": "https://i.etsystatic.com/68033014/r/il/eed721/8580217595/il_fullxfull.8580217595_d71i.jpg"
+  },
+  {
+   "id": "8580217757",
+   "url": "https://i.etsystatic.com/68033014/r/il/2bb211/8580217757/il_fullxfull.8580217757_69e3.jpg"
+  },
+  {
+   "id": "8532355546",
+   "url": "https://i.etsystatic.com/68033014/r/il/28732f/8532355546/il_fullxfull.8532355546_pol5.jpg"
+  },
+  {
+   "id": "8532355692",
+   "url": "https://i.etsystatic.com/68033014/r/il/3e29ae/8532355692/il_fullxfull.8532355692_3p8x.jpg"
+  },
+  {
+   "id": "8532355860",
+   "url": "https://i.etsystatic.com/68033014/r/il/68ad31/8532355860/il_fullxfull.8532355860_les4.jpg"
+  },
+  {
+   "id": "8532355960",
+   "url": "https://i.etsystatic.com/68033014/r/il/50fa76/8532355960/il_fullxfull.8532355960_ttwe.jpg"
+  },
+  {
+   "id": "8580218533",
+   "url": "https://i.etsystatic.com/68033014/r/il/3b8cba/8580218533/il_fullxfull.8580218533_9uv2.jpg"
+  },
+  {
+   "id": "8580218735",
+   "url": "https://i.etsystatic.com/68033014/r/il/dfb8de/8580218735/il_fullxfull.8580218735_ow3g.jpg"
+  },
+  {
+   "id": "8532356402",
+   "url": "https://i.etsystatic.com/68033014/r/il/1fccc0/8532356402/il_fullxfull.8532356402_1rgi.jpg"
+  },
+  {
+   "id": "8580219095",
+   "url": "https://i.etsystatic.com/68033014/r/il/9d2dfc/8580219095/il_fullxfull.8580219095_rmf6.jpg"
+  }
+ ]
+}

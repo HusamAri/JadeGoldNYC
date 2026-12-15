@@ -1,0 +1,61 @@
+{
+ "id": "4578893291",
+ "title": "Personalized 14K Gold Signet Ring with Recessed Initial",
+ "views": 19,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "843436335",
+  "url": "https://v.etsystatic.com/e/videos/fd8a/3aa400e7-df49-4980-9f5c-9b77642f81ec/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8550440788",
+   "url": "https://i.etsystatic.com/68033014/r/il/0a548c/8550440788/il_fullxfull.8550440788_31y0.jpg"
+  },
+  {
+   "id": "8550440850",
+   "url": "https://i.etsystatic.com/68033014/r/il/195eb1/8550440850/il_fullxfull.8550440850_h8dt.jpg"
+  },
+  {
+   "id": "8550440918",
+   "url": "https://i.etsystatic.com/68033014/r/il/246553/8550440918/il_fullxfull.8550440918_gnwt.jpg"
+  },
+  {
+   "id": "8550440974",
+   "url": "https://i.etsystatic.com/68033014/r/il/b76a04/8550440974/il_fullxfull.8550440974_sbvh.jpg"
+  },
+  {
+   "id": "8598312933",
+   "url": "https://i.etsystatic.com/68033014/r/il/12e494/8598312933/il_fullxfull.8598312933_3u03.jpg"
+  },
+  {
+   "id": "8550441110",
+   "url": "https://i.etsystatic.com/68033014/r/il/cb26df/8550441110/il_fullxfull.8550441110_1irc.jpg"
+  },
+  {
+   "id": "8598313077",
+   "url": "https://i.etsystatic.com/68033014/r/il/2f858a/8598313077/il_fullxfull.8598313077_nvpy.jpg"
+  },
+  {
+   "id": "8598313227",
+   "url": "https://i.etsystatic.com/68033014/r/il/ca5a27/8598313227/il_fullxfull.8598313227_phzo.jpg"
+  },
+  {
+   "id": "8550441392",
+   "url": "https://i.etsystatic.com/68033014/r/il/d82b03/8550441392/il_fullxfull.8550441392_6woa.jpg"
+  },
+  {
+   "id": "8598313343",
+   "url": "https://i.etsystatic.com/68033014/r/il/241979/8598313343/il_fullxfull.8598313343_pzo5.jpg"
+  }
+ ]
+}

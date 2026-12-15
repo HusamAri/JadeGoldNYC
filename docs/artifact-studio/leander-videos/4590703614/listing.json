@@ -1,0 +1,61 @@
+{
+ "id": "4590703614",
+ "title": "Square Gold Hoops, 14mm Solid Profile Earrings",
+ "views": 30,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "854156171",
+  "url": "https://v.etsystatic.com/e/videos/7bf7/bf4c3e4d-38f6-4233-8942-6949e512c463/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8688063541",
+   "url": "https://i.etsystatic.com/68033014/r/il/803935/8688063541/il_fullxfull.8688063541_s4j4.jpg"
+  },
+  {
+   "id": "8688063643",
+   "url": "https://i.etsystatic.com/68033014/r/il/a0d738/8688063643/il_fullxfull.8688063643_jrmt.jpg"
+  },
+  {
+   "id": "8688063729",
+   "url": "https://i.etsystatic.com/68033014/r/il/93bbe2/8688063729/il_fullxfull.8688063729_ncu2.jpg"
+  },
+  {
+   "id": "8688063883",
+   "url": "https://i.etsystatic.com/68033014/r/il/0998f3/8688063883/il_fullxfull.8688063883_3h42.jpg"
+  },
+  {
+   "id": "8688063989",
+   "url": "https://i.etsystatic.com/68033014/r/il/194f2c/8688063989/il_fullxfull.8688063989_b3am.jpg"
+  },
+  {
+   "id": "8640248834",
+   "url": "https://i.etsystatic.com/68033014/r/il/95769a/8640248834/il_fullxfull.8640248834_hm36.jpg"
+  },
+  {
+   "id": "8640248954",
+   "url": "https://i.etsystatic.com/68033014/r/il/a0d857/8640248954/il_fullxfull.8640248954_4ws8.jpg"
+  },
+  {
+   "id": "8688064359",
+   "url": "https://i.etsystatic.com/68033014/r/il/d9367c/8688064359/il_fullxfull.8688064359_m33u.jpg"
+  },
+  {
+   "id": "8640249144",
+   "url": "https://i.etsystatic.com/68033014/r/il/6011bb/8640249144/il_fullxfull.8640249144_hsuc.jpg"
+  },
+  {
+   "id": "8640249252",
+   "url": "https://i.etsystatic.com/68033014/r/il/4230d0/8640249252/il_fullxfull.8640249252_2aad.jpg"
+  }
+ ]
+}

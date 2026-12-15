@@ -1,0 +1,61 @@
+{
+ "id": "4590335799",
+ "title": "Festive Jewelry Snowflake Bracelet, Three 6mm Sculpted Flakes, 10K 14K Solid Gold Chain",
+ "views": 24,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "847002483",
+  "url": "https://v.etsystatic.com/e/videos/4d18/7748e183-f951-45a2-ae7b-afb4450d6cfb/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8685311573",
+   "url": "https://i.etsystatic.com/68033014/r/il/b06174/8685311573/il_fullxfull.8685311573_kvzt.jpg"
+  },
+  {
+   "id": "8637491352",
+   "url": "https://i.etsystatic.com/68033014/r/il/618454/8637491352/il_fullxfull.8637491352_ivw5.jpg"
+  },
+  {
+   "id": "8685311717",
+   "url": "https://i.etsystatic.com/68033014/r/il/821b0a/8685311717/il_fullxfull.8685311717_3xny.jpg"
+  },
+  {
+   "id": "8637491516",
+   "url": "https://i.etsystatic.com/68033014/r/il/cffc26/8637491516/il_fullxfull.8637491516_hmcm.jpg"
+  },
+  {
+   "id": "8637491592",
+   "url": "https://i.etsystatic.com/68033014/r/il/33634f/8637491592/il_fullxfull.8637491592_65ub.jpg"
+  },
+  {
+   "id": "8637491674",
+   "url": "https://i.etsystatic.com/68033014/r/il/592573/8637491674/il_fullxfull.8637491674_fhb4.jpg"
+  },
+  {
+   "id": "8685311999",
+   "url": "https://i.etsystatic.com/68033014/r/il/84e442/8685311999/il_fullxfull.8685311999_7qkb.jpg"
+  },
+  {
+   "id": "8685312077",
+   "url": "https://i.etsystatic.com/68033014/r/il/0cf583/8685312077/il_fullxfull.8685312077_o63d.jpg"
+  },
+  {
+   "id": "8637491906",
+   "url": "https://i.etsystatic.com/68033014/r/il/ee2cc8/8637491906/il_fullxfull.8637491906_gj4q.jpg"
+  },
+  {
+   "id": "8685312231",
+   "url": "https://i.etsystatic.com/68033014/r/il/64e258/8685312231/il_fullxfull.8685312231_207b.jpg"
+  }
+ ]
+}

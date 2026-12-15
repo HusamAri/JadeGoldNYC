@@ -1,0 +1,61 @@
+{
+ "id": "4635011075",
+ "title": "Meander Wire Ring in 10K, 14K or 18K Solid Gold, Open Wave Band",
+ "views": 20,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "859030521",
+  "url": "https://v.etsystatic.com/e/videos/07f9/518f1d51-f120-4859-9fb1-91b617d2dd34/vid_v1.mp4",
+  "duration": 10.041667,
+  "width": 1080,
+  "height": 1080,
+  "fps": "24/1",
+  "frames": 241,
+  "local": "old.mp4"
+ },
+ "verdict": "generated",
+ "reason": "continuous motion in every cut, 3 cuts, includes a hand putting the ring on (10.04 s, 24 fps)",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "9049868857",
+   "url": "https://i.etsystatic.com/68033014/r/il/bfedca/9049868857/il_fullxfull.9049868857_3gty.jpg"
+  },
+  {
+   "id": "9049868981",
+   "url": "https://i.etsystatic.com/68033014/r/il/b20c37/9049868981/il_fullxfull.9049868981_72nb.jpg"
+  },
+  {
+   "id": "9049869053",
+   "url": "https://i.etsystatic.com/68033014/r/il/6bd774/9049869053/il_fullxfull.9049869053_pur4.jpg"
+  },
+  {
+   "id": "9049869141",
+   "url": "https://i.etsystatic.com/68033014/r/il/e8bcdc/9049869141/il_fullxfull.9049869141_pqd7.jpg"
+  },
+  {
+   "id": "9049869261",
+   "url": "https://i.etsystatic.com/68033014/r/il/e85215/9049869261/il_fullxfull.9049869261_3vgd.jpg"
+  },
+  {
+   "id": "9049869339",
+   "url": "https://i.etsystatic.com/68033014/r/il/59fb48/9049869339/il_fullxfull.9049869339_aku7.jpg"
+  },
+  {
+   "id": "9049869447",
+   "url": "https://i.etsystatic.com/68033014/r/il/27cfc8/9049869447/il_fullxfull.9049869447_241u.jpg"
+  },
+  {
+   "id": "9049869513",
+   "url": "https://i.etsystatic.com/68033014/r/il/fb7e58/9049869513/il_fullxfull.9049869513_5yue.jpg"
+  },
+  {
+   "id": "9049869627",
+   "url": "https://i.etsystatic.com/68033014/r/il/d2b102/9049869627/il_fullxfull.9049869627_sau8.jpg"
+  },
+  {
+   "id": "9002051488",
+   "url": "https://i.etsystatic.com/68033014/r/il/89c27d/9002051488/il_fullxfull.9002051488_b9m0.jpg"
+  }
+ ]
+}

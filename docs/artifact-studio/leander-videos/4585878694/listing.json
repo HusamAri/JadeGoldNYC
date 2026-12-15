@@ -1,0 +1,61 @@
+{
+ "id": "4585878694",
+ "title": "Purple Enamel Button Necklace, 12mm Pendant, 10K 14K Solid Gold, 16-20 Inch",
+ "views": 28,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "846985411",
+  "url": "https://v.etsystatic.com/e/videos/abc1/7d2f5aa7-4ff0-4db0-99a6-74423ba3a4ab/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8603140876",
+   "url": "https://i.etsystatic.com/68033014/r/il/9e006f/8603140876/il_fullxfull.8603140876_55nq.jpg"
+  },
+  {
+   "id": "8650980429",
+   "url": "https://i.etsystatic.com/68033014/r/il/738cf4/8650980429/il_fullxfull.8650980429_kl6h.jpg"
+  },
+  {
+   "id": "8603141084",
+   "url": "https://i.etsystatic.com/68033014/r/il/047e73/8603141084/il_fullxfull.8603141084_cob1.jpg"
+  },
+  {
+   "id": "8603141182",
+   "url": "https://i.etsystatic.com/68033014/r/il/ad3bb7/8603141182/il_fullxfull.8603141182_fzky.jpg"
+  },
+  {
+   "id": "8603141258",
+   "url": "https://i.etsystatic.com/68033014/r/il/c0e062/8603141258/il_fullxfull.8603141258_cbqa.jpg"
+  },
+  {
+   "id": "8650980821",
+   "url": "https://i.etsystatic.com/68033014/r/il/6331ea/8650980821/il_fullxfull.8650980821_4uz6.jpg"
+  },
+  {
+   "id": "8603141450",
+   "url": "https://i.etsystatic.com/68033014/r/il/6b8dee/8603141450/il_fullxfull.8603141450_em5o.jpg"
+  },
+  {
+   "id": "8650981011",
+   "url": "https://i.etsystatic.com/68033014/r/il/b469b5/8650981011/il_fullxfull.8650981011_axpx.jpg"
+  },
+  {
+   "id": "8603141614",
+   "url": "https://i.etsystatic.com/68033014/r/il/6d4171/8603141614/il_fullxfull.8603141614_i4bp.jpg"
+  },
+  {
+   "id": "8650981131",
+   "url": "https://i.etsystatic.com/68033014/r/il/8ee35b/8650981131/il_fullxfull.8650981131_d5vi.jpg"
+  }
+ ]
+}

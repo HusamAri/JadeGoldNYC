@@ -1,0 +1,61 @@
+{
+ "id": "4604339755",
+ "title": "Silver Figaro Chain, 925 Sterling Necklace, 3.4 to 10.3mm Flat Links",
+ "views": 38,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "850442498",
+  "url": "https://v.etsystatic.com/e/videos/5ee3/1fd0da10-4188-41ab-8747-6dca52e85744/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8752339784",
+   "url": "https://i.etsystatic.com/68033014/r/il/55b6ab/8752339784/il_fullxfull.8752339784_bsz9.jpg"
+  },
+  {
+   "id": "8800160279",
+   "url": "https://i.etsystatic.com/68033014/r/il/c6173e/8800160279/il_fullxfull.8800160279_e0kx.jpg"
+  },
+  {
+   "id": "8800160401",
+   "url": "https://i.etsystatic.com/68033014/r/il/4db6d3/8800160401/il_fullxfull.8800160401_ozdj.jpg"
+  },
+  {
+   "id": "8800160527",
+   "url": "https://i.etsystatic.com/68033014/r/il/028ef8/8800160527/il_fullxfull.8800160527_k39t.jpg"
+  },
+  {
+   "id": "8800160669",
+   "url": "https://i.etsystatic.com/68033014/r/il/1afa3a/8800160669/il_fullxfull.8800160669_erqx.jpg"
+  },
+  {
+   "id": "8800252047",
+   "url": "https://i.etsystatic.com/68033014/r/il/33cb16/8800252047/il_fullxfull.8800252047_mxla.jpg"
+  },
+  {
+   "id": "8800252133",
+   "url": "https://i.etsystatic.com/68033014/r/il/0dbbc5/8800252133/il_fullxfull.8800252133_kne5.jpg"
+  },
+  {
+   "id": "8752433372",
+   "url": "https://i.etsystatic.com/68033014/r/il/1db1ac/8752433372/il_fullxfull.8752433372_7f8d.jpg"
+  },
+  {
+   "id": "8752433510",
+   "url": "https://i.etsystatic.com/68033014/r/il/3e4e04/8752433510/il_fullxfull.8752433510_l7cd.jpg"
+  },
+  {
+   "id": "8826950417",
+   "url": "https://i.etsystatic.com/68033014/r/il/f5a2ec/8826950417/il_fullxfull.8826950417_obx3.jpg"
+  }
+ ]
+}

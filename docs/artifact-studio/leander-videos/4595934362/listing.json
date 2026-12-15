@@ -1,0 +1,61 @@
+{
+ "id": "4595934362",
+ "title": "Solid Gold Cuff Molten Open Bracelet, 4mm Band, 10K 14K 18K Two Tone",
+ "views": 20,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "848983744",
+  "url": "https://v.etsystatic.com/e/videos/111d/5bffe1ec-04ce-4bc4-a2c6-742bf7c7a4a2/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8729538491",
+   "url": "https://i.etsystatic.com/68033014/r/il/fa746f/8729538491/il_fullxfull.8729538491_d9nv.jpg"
+  },
+  {
+   "id": "8729538609",
+   "url": "https://i.etsystatic.com/68033014/r/il/437daa/8729538609/il_fullxfull.8729538609_eqzb.jpg"
+  },
+  {
+   "id": "8681719302",
+   "url": "https://i.etsystatic.com/68033014/r/il/556281/8681719302/il_fullxfull.8681719302_ff4c.jpg"
+  },
+  {
+   "id": "8681719368",
+   "url": "https://i.etsystatic.com/68033014/r/il/fd6cf2/8681719368/il_fullxfull.8681719368_p60d.jpg"
+  },
+  {
+   "id": "8681719448",
+   "url": "https://i.etsystatic.com/68033014/r/il/aeabfd/8681719448/il_fullxfull.8681719448_tmae.jpg"
+  },
+  {
+   "id": "8681719522",
+   "url": "https://i.etsystatic.com/68033014/r/il/c4f659/8681719522/il_fullxfull.8681719522_beja.jpg"
+  },
+  {
+   "id": "8729539033",
+   "url": "https://i.etsystatic.com/68033014/r/il/e82d76/8729539033/il_fullxfull.8729539033_7zfc.jpg"
+  },
+  {
+   "id": "8681719778",
+   "url": "https://i.etsystatic.com/68033014/r/il/c13e14/8681719778/il_fullxfull.8681719778_rsrt.jpg"
+  },
+  {
+   "id": "8681719822",
+   "url": "https://i.etsystatic.com/68033014/r/il/da6fd0/8681719822/il_fullxfull.8681719822_nu47.jpg"
+  },
+  {
+   "id": "8681719878",
+   "url": "https://i.etsystatic.com/68033014/r/il/43a6ca/8681719878/il_fullxfull.8681719878_rb3a.jpg"
+  }
+ ]
+}

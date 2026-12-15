@@ -1,0 +1,61 @@
+{
+ "id": "4585880790",
+ "title": "Gold Enamel Ring, Berry Pink Heart in 10k 14k or 18k Solid",
+ "views": 18,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "854804043",
+  "url": "https://v.etsystatic.com/e/videos/1580/cf0d11c4-5416-496f-800c-5e4484f1b557/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8603155518",
+   "url": "https://i.etsystatic.com/68033014/r/il/b2ba75/8603155518/il_fullxfull.8603155518_bqx3.jpg"
+  },
+  {
+   "id": "8650995281",
+   "url": "https://i.etsystatic.com/68033014/r/il/d4ee3c/8650995281/il_fullxfull.8650995281_19yl.jpg"
+  },
+  {
+   "id": "8603155706",
+   "url": "https://i.etsystatic.com/68033014/r/il/391205/8603155706/il_fullxfull.8603155706_4f84.jpg"
+  },
+  {
+   "id": "8603155792",
+   "url": "https://i.etsystatic.com/68033014/r/il/aa5329/8603155792/il_fullxfull.8603155792_o7v4.jpg"
+  },
+  {
+   "id": "8650995565",
+   "url": "https://i.etsystatic.com/68033014/r/il/042b99/8650995565/il_fullxfull.8650995565_7asg.jpg"
+  },
+  {
+   "id": "8650995647",
+   "url": "https://i.etsystatic.com/68033014/r/il/57f882/8650995647/il_fullxfull.8650995647_7k20.jpg"
+  },
+  {
+   "id": "8650995739",
+   "url": "https://i.etsystatic.com/68033014/r/il/276a4b/8650995739/il_fullxfull.8650995739_e15c.jpg"
+  },
+  {
+   "id": "8650995885",
+   "url": "https://i.etsystatic.com/68033014/r/il/05ff83/8650995885/il_fullxfull.8650995885_esmm.jpg"
+  },
+  {
+   "id": "8650996017",
+   "url": "https://i.etsystatic.com/68033014/r/il/7beb40/8650996017/il_fullxfull.8650996017_5iib.jpg"
+  },
+  {
+   "id": "8603156608",
+   "url": "https://i.etsystatic.com/68033014/r/il/c43685/8603156608/il_fullxfull.8603156608_pwrv.jpg"
+  }
+ ]
+}

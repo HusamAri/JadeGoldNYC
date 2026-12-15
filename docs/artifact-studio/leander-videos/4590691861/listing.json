@@ -1,0 +1,61 @@
+{
+ "id": "4590691861",
+ "title": "Bar Signet Ring in Solid Gold, 12 x 4 mm Flat Face, 10k 14k or 18k",
+ "views": 53,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "849634614",
+  "url": "https://v.etsystatic.com/e/videos/7101/9da462ea-f218-4bbd-b3da-316480d51112/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8640255344",
+   "url": "https://i.etsystatic.com/68033014/r/il/44b080/8640255344/il_fullxfull.8640255344_h8ry.jpg"
+  },
+  {
+   "id": "8640255468",
+   "url": "https://i.etsystatic.com/68033014/r/il/6297ec/8640255468/il_fullxfull.8640255468_90r0.jpg"
+  },
+  {
+   "id": "8640255538",
+   "url": "https://i.etsystatic.com/68033014/r/il/8816d0/8640255538/il_fullxfull.8640255538_s5rj.jpg"
+  },
+  {
+   "id": "8640255640",
+   "url": "https://i.etsystatic.com/68033014/r/il/5141b6/8640255640/il_fullxfull.8640255640_s889.jpg"
+  },
+  {
+   "id": "8640255786",
+   "url": "https://i.etsystatic.com/68033014/r/il/21ba1d/8640255786/il_fullxfull.8640255786_g6s2.jpg"
+  },
+  {
+   "id": "8640255880",
+   "url": "https://i.etsystatic.com/68033014/r/il/d6fa37/8640255880/il_fullxfull.8640255880_g8ex.jpg"
+  },
+  {
+   "id": "8688071347",
+   "url": "https://i.etsystatic.com/68033014/r/il/49337b/8688071347/il_fullxfull.8688071347_a6bd.jpg"
+  },
+  {
+   "id": "8640256116",
+   "url": "https://i.etsystatic.com/68033014/r/il/60620b/8640256116/il_fullxfull.8640256116_4qxt.jpg"
+  },
+  {
+   "id": "8640256194",
+   "url": "https://i.etsystatic.com/68033014/r/il/612505/8640256194/il_fullxfull.8640256194_7i1s.jpg"
+  },
+  {
+   "id": "8688071631",
+   "url": "https://i.etsystatic.com/68033014/r/il/5868f0/8688071631/il_fullxfull.8688071631_xb60.jpg"
+  }
+ ]
+}

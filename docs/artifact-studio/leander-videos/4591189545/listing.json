@@ -1,0 +1,61 @@
+{
+ "id": "4591189545",
+ "title": "Octagon Band Ring, 3.5mm Faceted Solid Gold in 10K, 14K or 18K",
+ "views": 65,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "854106483",
+  "url": "https://v.etsystatic.com/e/videos/b567/70bbe5d0-b849-4337-be97-7b3b5dd714df/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8644182844",
+   "url": "https://i.etsystatic.com/68033014/r/il/df509c/8644182844/il_fullxfull.8644182844_2xu9.jpg"
+  },
+  {
+   "id": "8692002741",
+   "url": "https://i.etsystatic.com/68033014/r/il/b693fb/8692002741/il_fullxfull.8692002741_tuai.jpg"
+  },
+  {
+   "id": "8644183042",
+   "url": "https://i.etsystatic.com/68033014/r/il/7fd894/8644183042/il_fullxfull.8644183042_brqf.jpg"
+  },
+  {
+   "id": "8644183132",
+   "url": "https://i.etsystatic.com/68033014/r/il/2f2c73/8644183132/il_fullxfull.8644183132_anbv.jpg"
+  },
+  {
+   "id": "8644183236",
+   "url": "https://i.etsystatic.com/68033014/r/il/9655d5/8644183236/il_fullxfull.8644183236_j186.jpg"
+  },
+  {
+   "id": "8692003149",
+   "url": "https://i.etsystatic.com/68033014/r/il/9d034e/8692003149/il_fullxfull.8692003149_my65.jpg"
+  },
+  {
+   "id": "8644183418",
+   "url": "https://i.etsystatic.com/68033014/r/il/85a346/8644183418/il_fullxfull.8644183418_nrzv.jpg"
+  },
+  {
+   "id": "8692003337",
+   "url": "https://i.etsystatic.com/68033014/r/il/5d1047/8692003337/il_fullxfull.8692003337_ha19.jpg"
+  },
+  {
+   "id": "8644183550",
+   "url": "https://i.etsystatic.com/68033014/r/il/98bab8/8644183550/il_fullxfull.8644183550_gjti.jpg"
+  },
+  {
+   "id": "8692003465",
+   "url": "https://i.etsystatic.com/68033014/r/il/877e1c/8692003465/il_fullxfull.8692003465_4xk5.jpg"
+  }
+ ]
+}

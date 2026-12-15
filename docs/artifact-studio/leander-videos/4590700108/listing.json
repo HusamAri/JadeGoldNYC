@@ -1,0 +1,61 @@
+{
+ "id": "4590700108",
+ "title": "Solid Gold Band, 4mm Brushed Flat Wedding in 10k, 14k or 18k",
+ "views": 56,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "851452147",
+  "url": "https://v.etsystatic.com/e/videos/9c74/cced8648-9b81-4174-aeb5-6f15df12cda1/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8688037053",
+   "url": "https://i.etsystatic.com/68033014/r/il/454076/8688037053/il_fullxfull.8688037053_iff8.jpg"
+  },
+  {
+   "id": "8688037179",
+   "url": "https://i.etsystatic.com/68033014/r/il/f441f1/8688037179/il_fullxfull.8688037179_fv09.jpg"
+  },
+  {
+   "id": "8640221992",
+   "url": "https://i.etsystatic.com/68033014/r/il/502012/8640221992/il_fullxfull.8640221992_gtwy.jpg"
+  },
+  {
+   "id": "8640222102",
+   "url": "https://i.etsystatic.com/68033014/r/il/24a419/8640222102/il_fullxfull.8640222102_fiei.jpg"
+  },
+  {
+   "id": "8688037457",
+   "url": "https://i.etsystatic.com/68033014/r/il/de99ee/8688037457/il_fullxfull.8688037457_p6p9.jpg"
+  },
+  {
+   "id": "8688037553",
+   "url": "https://i.etsystatic.com/68033014/r/il/fa10f2/8688037553/il_fullxfull.8688037553_bk6e.jpg"
+  },
+  {
+   "id": "8640222406",
+   "url": "https://i.etsystatic.com/68033014/r/il/13ca8a/8640222406/il_fullxfull.8640222406_9w86.jpg"
+  },
+  {
+   "id": "8640222520",
+   "url": "https://i.etsystatic.com/68033014/r/il/e62da2/8640222520/il_fullxfull.8640222520_3l7n.jpg"
+  },
+  {
+   "id": "8688037839",
+   "url": "https://i.etsystatic.com/68033014/r/il/936da3/8688037839/il_fullxfull.8688037839_doox.jpg"
+  },
+  {
+   "id": "8688037913",
+   "url": "https://i.etsystatic.com/68033014/r/il/df9c92/8688037913/il_fullxfull.8688037913_lwuh.jpg"
+  }
+ ]
+}

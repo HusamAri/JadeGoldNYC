@@ -1,0 +1,61 @@
+{
+ "id": "4590336235",
+ "title": "Bell Charm Bracelet, Sculpted Bells, 10K 14K Solid Gold Chain",
+ "views": 44,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "847002687",
+  "url": "https://v.etsystatic.com/e/videos/cd6b/01888312-25a7-4612-8304-d3501fbb3595/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8685314989",
+   "url": "https://i.etsystatic.com/68033014/r/il/3ab177/8685314989/il_fullxfull.8685314989_1pvc.jpg"
+  },
+  {
+   "id": "8685315107",
+   "url": "https://i.etsystatic.com/68033014/r/il/0a0407/8685315107/il_fullxfull.8685315107_6jhb.jpg"
+  },
+  {
+   "id": "8685315173",
+   "url": "https://i.etsystatic.com/68033014/r/il/2b3da7/8685315173/il_fullxfull.8685315173_40fa.jpg"
+  },
+  {
+   "id": "8685315239",
+   "url": "https://i.etsystatic.com/68033014/r/il/7fff81/8685315239/il_fullxfull.8685315239_m12p.jpg"
+  },
+  {
+   "id": "8637495026",
+   "url": "https://i.etsystatic.com/68033014/r/il/06ee03/8637495026/il_fullxfull.8637495026_il6r.jpg"
+  },
+  {
+   "id": "8685315411",
+   "url": "https://i.etsystatic.com/68033014/r/il/9ee49c/8685315411/il_fullxfull.8685315411_fmbm.jpg"
+  },
+  {
+   "id": "8637495160",
+   "url": "https://i.etsystatic.com/68033014/r/il/9e58d3/8637495160/il_fullxfull.8637495160_m8lo.jpg"
+  },
+  {
+   "id": "8685315529",
+   "url": "https://i.etsystatic.com/68033014/r/il/9f37d0/8685315529/il_fullxfull.8685315529_tqch.jpg"
+  },
+  {
+   "id": "8637495300",
+   "url": "https://i.etsystatic.com/68033014/r/il/29918b/8637495300/il_fullxfull.8637495300_poxn.jpg"
+  },
+  {
+   "id": "8685315665",
+   "url": "https://i.etsystatic.com/68033014/r/il/3fec42/8685315665/il_fullxfull.8685315665_9tnb.jpg"
+  }
+ ]
+}

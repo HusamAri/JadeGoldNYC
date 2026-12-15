@@ -1,0 +1,61 @@
+{
+ "id": "4581302864",
+ "title": "14K Gold Necklace With Square-Cut Lab-Grown Diamond, 18-Inch V Pendant",
+ "views": 41,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "843977512",
+  "url": "https://v.etsystatic.com/e/videos/c9c5/e0d30bc1-f502-4d29-b2aa-1d6641a65c04/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8616314629",
+   "url": "https://i.etsystatic.com/68033014/r/il/1ec4cd/8616314629/il_fullxfull.8616314629_e5cu.jpg"
+  },
+  {
+   "id": "8568469012",
+   "url": "https://i.etsystatic.com/68033014/r/il/8f3129/8568469012/il_fullxfull.8568469012_sark.jpg"
+  },
+  {
+   "id": "8568468300",
+   "url": "https://i.etsystatic.com/68033014/r/il/4b928c/8568468300/il_fullxfull.8568468300_eqov.jpg"
+  },
+  {
+   "id": "8568468110",
+   "url": "https://i.etsystatic.com/68033014/r/il/6b0f11/8568468110/il_fullxfull.8568468110_lc7n.jpg"
+  },
+  {
+   "id": "8568469720",
+   "url": "https://i.etsystatic.com/68033014/r/il/8cd066/8568469720/il_fullxfull.8568469720_8tlg.jpg"
+  },
+  {
+   "id": "8616315239",
+   "url": "https://i.etsystatic.com/68033014/r/il/5f1913/8616315239/il_fullxfull.8616315239_qgks.jpg"
+  },
+  {
+   "id": "8568468454",
+   "url": "https://i.etsystatic.com/68033014/r/il/58a62d/8568468454/il_fullxfull.8568468454_dmtu.jpg"
+  },
+  {
+   "id": "8568469142",
+   "url": "https://i.etsystatic.com/68033014/r/il/54babe/8568469142/il_fullxfull.8568469142_4d49.jpg"
+  },
+  {
+   "id": "8568469356",
+   "url": "https://i.etsystatic.com/68033014/r/il/b8aaaf/8568469356/il_fullxfull.8568469356_y2vl.jpg"
+  },
+  {
+   "id": "8568468614",
+   "url": "https://i.etsystatic.com/68033014/r/il/99d8a2/8568468614/il_fullxfull.8568468614_gbfo.jpg"
+  }
+ ]
+}

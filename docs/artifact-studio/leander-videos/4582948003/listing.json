@@ -1,0 +1,61 @@
+{
+ "id": "4582948003",
+ "title": "Custom Engraved Oval Pinky Signet Ring, 10K 14K 18K Solid Gold",
+ "views": 30,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "844470906",
+  "url": "https://v.etsystatic.com/e/videos/b4c4/0f0bc079-d2eb-4de6-a7d2-56bc793a445b/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8580881352",
+   "url": "https://i.etsystatic.com/68033014/r/il/5d48e4/8580881352/il_fullxfull.8580881352_la5c.jpg"
+  },
+  {
+   "id": "8580881508",
+   "url": "https://i.etsystatic.com/68033014/r/il/e40a2c/8580881508/il_fullxfull.8580881508_r5f7.jpg"
+  },
+  {
+   "id": "8580881606",
+   "url": "https://i.etsystatic.com/68033014/r/il/e35ba6/8580881606/il_fullxfull.8580881606_kmkc.jpg"
+  },
+  {
+   "id": "8628722865",
+   "url": "https://i.etsystatic.com/68033014/r/il/e5af76/8628722865/il_fullxfull.8628722865_3xwv.jpg"
+  },
+  {
+   "id": "8628722983",
+   "url": "https://i.etsystatic.com/68033014/r/il/75c68f/8628722983/il_fullxfull.8628722983_5jj6.jpg"
+  },
+  {
+   "id": "8628723111",
+   "url": "https://i.etsystatic.com/68033014/r/il/50bea1/8628723111/il_fullxfull.8628723111_gevf.jpg"
+  },
+  {
+   "id": "8628723235",
+   "url": "https://i.etsystatic.com/68033014/r/il/39b023/8628723235/il_fullxfull.8628723235_347c.jpg"
+  },
+  {
+   "id": "8628723355",
+   "url": "https://i.etsystatic.com/68033014/r/il/7cbd7a/8628723355/il_fullxfull.8628723355_cd5t.jpg"
+  },
+  {
+   "id": "8582870546",
+   "url": "https://i.etsystatic.com/68033014/r/il/5d5666/8582870546/il_fullxfull.8582870546_jkce.jpg"
+  },
+  {
+   "id": "8582870594",
+   "url": "https://i.etsystatic.com/68033014/r/il/cc6d69/8582870594/il_fullxfull.8582870594_w71k.jpg"
+  }
+ ]
+}

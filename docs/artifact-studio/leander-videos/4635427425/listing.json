@@ -1,0 +1,61 @@
+{
+ "id": "4635427425",
+ "title": "Reeded Ring in 10K, 14K or 18K Solid Gold, Ribbed Stacking Band",
+ "views": 22,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "859143453",
+  "url": "https://v.etsystatic.com/e/videos/d497/06c16f68-76dd-4d77-a1cd-48ec92e7d595/vid_v1.mp4",
+  "duration": 10.041667,
+  "width": 1080,
+  "height": 1080,
+  "fps": "24/1",
+  "frames": 241,
+  "local": "old.mp4"
+ },
+ "verdict": "generated",
+ "reason": "continuous motion in every cut, 3 cuts, includes a hand putting the ring on (10.04 s, 24 fps)",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "9053066371",
+   "url": "https://i.etsystatic.com/68033014/r/il/804c71/9053066371/il_fullxfull.9053066371_akh7.jpg"
+  },
+  {
+   "id": "9053066553",
+   "url": "https://i.etsystatic.com/68033014/r/il/c4aa34/9053066553/il_fullxfull.9053066553_rdta.jpg"
+  },
+  {
+   "id": "9053066663",
+   "url": "https://i.etsystatic.com/68033014/r/il/dbe1a6/9053066663/il_fullxfull.9053066663_dqz3.jpg"
+  },
+  {
+   "id": "9005248412",
+   "url": "https://i.etsystatic.com/68033014/r/il/8af118/9005248412/il_fullxfull.9005248412_kfgw.jpg"
+  },
+  {
+   "id": "9053066975",
+   "url": "https://i.etsystatic.com/68033014/r/il/a4d88d/9053066975/il_fullxfull.9053066975_lzmb.jpg"
+  },
+  {
+   "id": "9053067181",
+   "url": "https://i.etsystatic.com/68033014/r/il/866a21/9053067181/il_fullxfull.9053067181_42un.jpg"
+  },
+  {
+   "id": "9005249014",
+   "url": "https://i.etsystatic.com/68033014/r/il/c48975/9005249014/il_fullxfull.9005249014_gpun.jpg"
+  },
+  {
+   "id": "9053067551",
+   "url": "https://i.etsystatic.com/68033014/r/il/022236/9053067551/il_fullxfull.9053067551_z16s.jpg"
+  },
+  {
+   "id": "9005249332",
+   "url": "https://i.etsystatic.com/68033014/r/il/4a0251/9005249332/il_fullxfull.9005249332_h24y.jpg"
+  },
+  {
+   "id": "9005249526",
+   "url": "https://i.etsystatic.com/68033014/r/il/00da5c/9005249526/il_fullxfull.9005249526_groe.jpg"
+  }
+ ]
+}

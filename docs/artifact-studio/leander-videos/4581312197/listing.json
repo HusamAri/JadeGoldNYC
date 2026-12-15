@@ -1,0 +1,61 @@
+{
+ "id": "4581312197",
+ "title": "14K Yellow Gold Diamond Pave Open Circle Bezel Bracelet",
+ "views": 22,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "844006451",
+  "url": "https://v.etsystatic.com/e/videos/d2c5/851aa9cf-fdbd-4090-9089-2c7251d544d7/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8568583322",
+   "url": "https://i.etsystatic.com/68033014/r/il/a686c7/8568583322/il_fullxfull.8568583322_2yq0.jpg"
+  },
+  {
+   "id": "8616430005",
+   "url": "https://i.etsystatic.com/68033014/r/il/08022b/8616430005/il_fullxfull.8616430005_swc6.jpg"
+  },
+  {
+   "id": "8616429353",
+   "url": "https://i.etsystatic.com/68033014/r/il/56016b/8616429353/il_fullxfull.8616429353_qtjt.jpg"
+  },
+  {
+   "id": "8616429505",
+   "url": "https://i.etsystatic.com/68033014/r/il/485602/8616429505/il_fullxfull.8616429505_dy8p.jpg"
+  },
+  {
+   "id": "8616429643",
+   "url": "https://i.etsystatic.com/68033014/r/il/5e8159/8616429643/il_fullxfull.8616429643_c7zn.jpg"
+  },
+  {
+   "id": "8568583954",
+   "url": "https://i.etsystatic.com/68033014/r/il/ea7ea9/8568583954/il_fullxfull.8568583954_dqj5.jpg"
+  },
+  {
+   "id": "8616430183",
+   "url": "https://i.etsystatic.com/68033014/r/il/b6375f/8616430183/il_fullxfull.8616430183_dl56.jpg"
+  },
+  {
+   "id": "8616430287",
+   "url": "https://i.etsystatic.com/68033014/r/il/1725fe/8616430287/il_fullxfull.8616430287_nlj6.jpg"
+  },
+  {
+   "id": "8568584542",
+   "url": "https://i.etsystatic.com/68033014/r/il/7c0268/8568584542/il_fullxfull.8568584542_4jz1.jpg"
+  },
+  {
+   "id": "8568615206",
+   "url": "https://i.etsystatic.com/68033014/r/il/e46d6a/8568615206/il_fullxfull.8568615206_qdhl.jpg"
+  }
+ ]
+}

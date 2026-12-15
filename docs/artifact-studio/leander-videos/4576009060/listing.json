@@ -1,0 +1,61 @@
+{
+ "id": "4576009060",
+ "title": "14K Gold Wedding Band, Satin Center, Milgrain Beading, Comfort Fit",
+ "views": 17,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "842759959",
+  "url": "https://v.etsystatic.com/e/videos/ec0a/b45e0f95-1a88-47f8-a269-3f0bfe2a6b4b/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8528835336",
+   "url": "https://i.etsystatic.com/68033014/r/il/7ce7d2/8528835336/il_fullxfull.8528835336_cpv9.jpg"
+  },
+  {
+   "id": "8576698563",
+   "url": "https://i.etsystatic.com/68033014/r/il/ca036f/8576698563/il_fullxfull.8576698563_olbu.jpg"
+  },
+  {
+   "id": "8576698779",
+   "url": "https://i.etsystatic.com/68033014/r/il/2d7ab3/8576698779/il_fullxfull.8576698779_54m6.jpg"
+  },
+  {
+   "id": "8528836464",
+   "url": "https://i.etsystatic.com/68033014/r/il/aa3de4/8528836464/il_fullxfull.8528836464_cgxi.jpg"
+  },
+  {
+   "id": "8528836722",
+   "url": "https://i.etsystatic.com/68033014/r/il/e8e5e8/8528836722/il_fullxfull.8528836722_bpog.jpg"
+  },
+  {
+   "id": "8528836878",
+   "url": "https://i.etsystatic.com/68033014/r/il/887859/8528836878/il_fullxfull.8528836878_43an.jpg"
+  },
+  {
+   "id": "8576699665",
+   "url": "https://i.etsystatic.com/68033014/r/il/1a1cb6/8576699665/il_fullxfull.8576699665_jx9t.jpg"
+  },
+  {
+   "id": "8528837300",
+   "url": "https://i.etsystatic.com/68033014/r/il/5ca1b4/8528837300/il_fullxfull.8528837300_1es6.jpg"
+  },
+  {
+   "id": "8576700089",
+   "url": "https://i.etsystatic.com/68033014/r/il/a45a39/8576700089/il_fullxfull.8576700089_a106.jpg"
+  },
+  {
+   "id": "8528837698",
+   "url": "https://i.etsystatic.com/68033014/r/il/f1f655/8528837698/il_fullxfull.8528837698_moap.jpg"
+  }
+ ]
+}

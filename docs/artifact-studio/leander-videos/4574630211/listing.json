@@ -1,0 +1,61 @@
+{
+ "id": "4574630211",
+ "title": "14K Gold Mobius Ribbon Pendant Necklace, Sculptural Twist Design",
+ "views": 36,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "842389420",
+  "url": "https://v.etsystatic.com/e/videos/10ab/a1dd5da7-89d1-4714-9909-98b514f5ae3c/vid_v1.mp4",
+  "duration": 7.041667,
+  "width": 1280,
+  "height": 1280,
+  "fps": "24/1",
+  "frames": 169,
+  "local": "old.mp4"
+ },
+ "verdict": "generated",
+ "reason": "continuous slow orbit of one scene, no cuts, no static frames (7.04 s, 1280 px, 24 fps)",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8518693706",
+   "url": "https://i.etsystatic.com/68033014/r/il/09fada/8518693706/il_fullxfull.8518693706_notp.jpg"
+  },
+  {
+   "id": "8566565355",
+   "url": "https://i.etsystatic.com/68033014/r/il/752109/8566565355/il_fullxfull.8566565355_jfk4.jpg"
+  },
+  {
+   "id": "8566565481",
+   "url": "https://i.etsystatic.com/68033014/r/il/e40ad2/8566565481/il_fullxfull.8566565481_jesy.jpg"
+  },
+  {
+   "id": "8518694088",
+   "url": "https://i.etsystatic.com/68033014/r/il/cfae84/8518694088/il_fullxfull.8518694088_3bgt.jpg"
+  },
+  {
+   "id": "8566565781",
+   "url": "https://i.etsystatic.com/68033014/r/il/49d4ae/8566565781/il_fullxfull.8566565781_ljc1.jpg"
+  },
+  {
+   "id": "8518694394",
+   "url": "https://i.etsystatic.com/68033014/r/il/ca4aa8/8518694394/il_fullxfull.8518694394_62gm.jpg"
+  },
+  {
+   "id": "8566566183",
+   "url": "https://i.etsystatic.com/68033014/r/il/2199e8/8566566183/il_fullxfull.8566566183_r7p4.jpg"
+  },
+  {
+   "id": "8566566667",
+   "url": "https://i.etsystatic.com/68033014/r/il/f7d0f1/8566566667/il_fullxfull.8566566667_la2r.jpg"
+  },
+  {
+   "id": "8566566851",
+   "url": "https://i.etsystatic.com/68033014/r/il/246202/8566566851/il_fullxfull.8566566851_6uj5.jpg"
+  },
+  {
+   "id": "8518695578",
+   "url": "https://i.etsystatic.com/68033014/r/il/6407e9/8518695578/il_fullxfull.8518695578_6xk3.jpg"
+  }
+ ]
+}

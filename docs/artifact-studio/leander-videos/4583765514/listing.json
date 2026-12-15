@@ -1,0 +1,61 @@
+{
+ "id": "4583765514",
+ "title": "14K Yellow Gold Enamel Signet Ring, Orange Capsule, Custom Engraving",
+ "views": 18,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "844618624",
+  "url": "https://v.etsystatic.com/e/videos/b00c/50119cb6-fcf2-425c-b07e-22706c97f1ad/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8587274348",
+   "url": "https://i.etsystatic.com/68033014/r/il/fc3606/8587274348/il_fullxfull.8587274348_dgug.jpg"
+  },
+  {
+   "id": "8635113445",
+   "url": "https://i.etsystatic.com/68033014/r/il/362da8/8635113445/il_fullxfull.8635113445_ey2r.jpg"
+  },
+  {
+   "id": "8635113025",
+   "url": "https://i.etsystatic.com/68033014/r/il/e41b21/8635113025/il_fullxfull.8635113025_idlo.jpg"
+  },
+  {
+   "id": "8635112845",
+   "url": "https://i.etsystatic.com/68033014/r/il/780737/8635112845/il_fullxfull.8635112845_byln.jpg"
+  },
+  {
+   "id": "8587275072",
+   "url": "https://i.etsystatic.com/68033014/r/il/53fc0f/8587275072/il_fullxfull.8587275072_t2dy.jpg"
+  },
+  {
+   "id": "8635114015",
+   "url": "https://i.etsystatic.com/68033014/r/il/110e23/8635114015/il_fullxfull.8635114015_n9nt.jpg"
+  },
+  {
+   "id": "8587275542",
+   "url": "https://i.etsystatic.com/68033014/r/il/b41855/8587275542/il_fullxfull.8587275542_4iif.jpg"
+  },
+  {
+   "id": "8587274930",
+   "url": "https://i.etsystatic.com/68033014/r/il/ad613a/8587274930/il_fullxfull.8587274930_fru4.jpg"
+  },
+  {
+   "id": "8635113559",
+   "url": "https://i.etsystatic.com/68033014/r/il/297011/8635113559/il_fullxfull.8635113559_5d48.jpg"
+  },
+  {
+   "id": "8635114139",
+   "url": "https://i.etsystatic.com/68033014/r/il/995f39/8635114139/il_fullxfull.8635114139_2z3m.jpg"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "4590702832",
+ "title": "Brushed Hexagon Stud Earrings, 5mm Geometric, 10K 14K 18K Solid Gold",
+ "views": 33,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "846984975",
+  "url": "https://v.etsystatic.com/e/videos/7bd8/4a8b9874-4b81-4f7c-be48-0cc413ebc4dc/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8640242318",
+   "url": "https://i.etsystatic.com/68033014/r/il/3f7e96/8640242318/il_fullxfull.8640242318_9ux1.jpg"
+  },
+  {
+   "id": "8640242440",
+   "url": "https://i.etsystatic.com/68033014/r/il/584b06/8640242440/il_fullxfull.8640242440_oj1s.jpg"
+  },
+  {
+   "id": "8640242556",
+   "url": "https://i.etsystatic.com/68033014/r/il/dacbe9/8640242556/il_fullxfull.8640242556_4f6i.jpg"
+  },
+  {
+   "id": "8640242676",
+   "url": "https://i.etsystatic.com/68033014/r/il/816717/8640242676/il_fullxfull.8640242676_pgp7.jpg"
+  },
+  {
+   "id": "8640242784",
+   "url": "https://i.etsystatic.com/68033014/r/il/aecb18/8640242784/il_fullxfull.8640242784_dwnh.jpg"
+  },
+  {
+   "id": "8640242886",
+   "url": "https://i.etsystatic.com/68033014/r/il/d92ffa/8640242886/il_fullxfull.8640242886_mxu0.jpg"
+  },
+  {
+   "id": "8640242962",
+   "url": "https://i.etsystatic.com/68033014/r/il/cde427/8640242962/il_fullxfull.8640242962_2z8d.jpg"
+  },
+  {
+   "id": "8640243054",
+   "url": "https://i.etsystatic.com/68033014/r/il/50f96c/8640243054/il_fullxfull.8640243054_jwwg.jpg"
+  },
+  {
+   "id": "8688058381",
+   "url": "https://i.etsystatic.com/68033014/r/il/e6e728/8688058381/il_fullxfull.8688058381_gvbe.jpg"
+  },
+  {
+   "id": "8688058485",
+   "url": "https://i.etsystatic.com/68033014/r/il/0dbd3a/8688058485/il_fullxfull.8688058485_jh5y.jpg"
+  }
+ ]
+}

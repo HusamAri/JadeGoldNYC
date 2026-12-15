@@ -1,0 +1,61 @@
+{
+ "id": "4579027067",
+ "title": "14K Yellow Gold Wide Infinity Pendant Necklace, 16-20 Inch Cable Chain",
+ "views": 15,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "843412590",
+  "url": "https://v.etsystatic.com/e/videos/9f45/a18a4473-0907-445f-94bc-4d84e0522d32/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8599442429",
+   "url": "https://i.etsystatic.com/68033014/r/il/6fce76/8599442429/il_fullxfull.8599442429_2dav.jpg"
+  },
+  {
+   "id": "8551570162",
+   "url": "https://i.etsystatic.com/68033014/r/il/866f55/8551570162/il_fullxfull.8551570162_malp.jpg"
+  },
+  {
+   "id": "8551570236",
+   "url": "https://i.etsystatic.com/68033014/r/il/514a47/8551570236/il_fullxfull.8551570236_8ip1.jpg"
+  },
+  {
+   "id": "8551570284",
+   "url": "https://i.etsystatic.com/68033014/r/il/db2646/8551570284/il_fullxfull.8551570284_7cuy.jpg"
+  },
+  {
+   "id": "8599441775",
+   "url": "https://i.etsystatic.com/68033014/r/il/dcc5a7/8599441775/il_fullxfull.8599441775_rhg0.jpg"
+  },
+  {
+   "id": "8551570416",
+   "url": "https://i.etsystatic.com/68033014/r/il/1dc36d/8551570416/il_fullxfull.8551570416_9ucp.jpg"
+  },
+  {
+   "id": "8599441881",
+   "url": "https://i.etsystatic.com/68033014/r/il/8d0e3b/8599441881/il_fullxfull.8599441881_5ub7.jpg"
+  },
+  {
+   "id": "8599441981",
+   "url": "https://i.etsystatic.com/68033014/r/il/df67c5/8599441981/il_fullxfull.8599441981_9n5d.jpg"
+  },
+  {
+   "id": "8599442043",
+   "url": "https://i.etsystatic.com/68033014/r/il/4008df/8599442043/il_fullxfull.8599442043_hbus.jpg"
+  },
+  {
+   "id": "8551570684",
+   "url": "https://i.etsystatic.com/68033014/r/il/91ccf3/8551570684/il_fullxfull.8551570684_4t21.jpg"
+  }
+ ]
+}

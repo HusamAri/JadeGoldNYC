@@ -1,0 +1,61 @@
+{
+ "id": "4590691531",
+ "title": "Half Round Band Dome Wedding 3mm Solid Gold Ring in 10K, 14K or 18K",
+ "views": 21,
+ "checked_at": "2026-12-15",
+ "video": {
+  "id": "846976130",
+  "url": "https://v.etsystatic.com/e/videos/c586/d7f4e5d4-7b9b-499b-bda1-faffdd738d76/vid_v1.mp4",
+  "duration": 5.0,
+  "width": 1080,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 150,
+  "local": "old.mp4"
+ },
+ "verdict": "slideshow",
+ "reason": "5 still listing photos, 1 s each, hard cuts; 36 of 49 sampled frame intervals have zero pixel change; stills match the gallery photos",
+ "images_note": "first 10 gallery images as returned by Alura get_my_listing (rank order)",
+ "images": [
+  {
+   "id": "8688067961",
+   "url": "https://i.etsystatic.com/68033014/r/il/a402da/8688067961/il_fullxfull.8688067961_jltu.jpg"
+  },
+  {
+   "id": "8640253252",
+   "url": "https://i.etsystatic.com/68033014/r/il/10767d/8640253252/il_fullxfull.8640253252_2mbh.jpg"
+  },
+  {
+   "id": "8640252876",
+   "url": "https://i.etsystatic.com/68033014/r/il/36bf4f/8640252876/il_fullxfull.8640252876_tkim.jpg"
+  },
+  {
+   "id": "8640252934",
+   "url": "https://i.etsystatic.com/68033014/r/il/f29e56/8640252934/il_fullxfull.8640252934_cjqk.jpg"
+  },
+  {
+   "id": "8640253004",
+   "url": "https://i.etsystatic.com/68033014/r/il/3bb7a4/8640253004/il_fullxfull.8640253004_nm9v.jpg"
+  },
+  {
+   "id": "8640253096",
+   "url": "https://i.etsystatic.com/68033014/r/il/70acab/8640253096/il_fullxfull.8640253096_837s.jpg"
+  },
+  {
+   "id": "8640253166",
+   "url": "https://i.etsystatic.com/68033014/r/il/5e94c1/8640253166/il_fullxfull.8640253166_di88.jpg"
+  },
+  {
+   "id": "8688068599",
+   "url": "https://i.etsystatic.com/68033014/r/il/a26ab2/8688068599/il_fullxfull.8688068599_arqn.jpg"
+  },
+  {
+   "id": "8640253446",
+   "url": "https://i.etsystatic.com/68033014/r/il/898749/8640253446/il_fullxfull.8640253446_1vum.jpg"
+  },
+  {
+   "id": "8640253518",
+   "url": "https://i.etsystatic.com/68033014/r/il/38ec86/8640253518/il_fullxfull.8640253518_rezh.jpg"
+  }
+ ]
+}
