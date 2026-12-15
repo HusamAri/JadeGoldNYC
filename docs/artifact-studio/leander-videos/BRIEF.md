@@ -48,3 +48,14 @@ Same recipe as above, plus:
   "sterling silver" in the prompt, never gold.
 - Wedding bands / signets: worn cut on a man's or woman's finger as the listing photos show.
 - Do NOT touch Etsy; the main session swaps the video.
+
+## Round 3 (2026-12-15): replace the next 14 slideshow videos (owner approved 14 videos, 980 credits)
+Same recipe and rules as Round 2. Differences:
+- `old.mp4` and `listing.json` (title, views, old video id, first 10 image ids + urls) already exist in
+  each `<listing_id>/` folder; do not download the old video again.
+- Touch ONLY the folders of the listing ids you were given. Never delete or clean anything else in
+  `leander-videos/` (a cleanup in the scan step removed tracked files; do not repeat that).
+- `job.json` must use exactly the keys of `4590687777/job.json` (read it first and copy its shape).
+- Bad cut: do not regenerate. Report the cut and its time range; if the remaining good cuts give at
+  least 5.2 s, trim with ffmpeg (re-encode, same scale settings), keep the untrimmed file as
+  `original.mp4`, and upload the trimmed `video.mp4`.
