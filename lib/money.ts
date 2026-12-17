@@ -52,7 +52,8 @@ export function formatMoney(
   return new Intl.NumberFormat(locale, {
     style: "currency",
     currency: currency || "USD",
-  }).format((cents ?? 0) / 100);
+    // +0: eksi sıfır (-0) "-$0,00" basılmasın.
+  }).format((cents ?? 0) / 100 + 0);
 }
 
 /**

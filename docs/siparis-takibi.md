@@ -211,3 +211,20 @@ Okunan: sipariş takibi, satış, kalem maliyeti ve üretim ayarı aksiyonları 
 
 Bilinen, dokunulmayan: maliyet girişi yönetici şartı aramaz (her üye girebilir); gümüş kalemde
 işçilik girilmezse kalem "eksik" kalır.
+
+## Görsel ve kullanım kontrolü (2026-12-17)
+
+`scripts/ui-lab` gerçek bileşenleri örnek veriyle çizer (masaüstü, koyu, 390 px telefon). Düzeltilenler:
+
+- Sipariş Takibi'nde ürün adı on karaktere sıkışıyordu ("Mens Hammer..."); kalem kolonu genişledi.
+- Tablo 1440 px'te yatay taşıyor, Not kolonu görünmüyordu; net gelir kâr hücresinin altına indi,
+  adet ve grup dar ekranda ürün adının altına taşındı. Masaüstünde taşma yok.
+- Telefonda aşama seçimi ekran dışındaydı; artık ürün adı ve aşama ilk ekranda.
+- Ürün maliyeti girilmemiş kalemin kârı gerçek kâr gibi görünüyordu; iki tabloda da "maliyet eksik"
+  / "eksik" diye işaretlenir, Satış & Maliyet'te soluk yazılır.
+- Maliyet kutuları noktalı ("520.00"), diğer tutarlar virgüllüydü; kutular da virgüllü. Elle girilen
+  0 kutuda "0" olarak görünür.
+- Elle satış özetinde "-$0,00" basılıyordu; aylık reklamda kırmızı tutarın açıklaması yalnız
+  fareyle üstüne gelince çıkıyordu, artık altında yazıyor.
+
+Sınır: çizim statiktir; tıklama, kaydetme ve gerçek sayfa düzeni (yan menü, süzgeçler) sınanmadı.

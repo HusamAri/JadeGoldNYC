@@ -41,9 +41,11 @@ const EDITABLE: { kind: EditableKind; label: string }[] = [
 const HIDDEN_IN_SUMMARY = 11;
 const DETAIL_KEY = "amuletta.salecost.detail";
 
-function toInput(cents: number, present: boolean): string {
-  if (!present || cents === 0) return "";
-  return centsToDecimal(cents).toFixed(2);
+/** Ekrandaki diğer tutarlar gibi virgüllü ondalık; elle girilmiş 0 görünür kalır. */
+function toInput(cents: number, present: boolean, manual = false): string {
+  if (!present) return "";
+  if (cents === 0) return manual ? "0" : "";
+  return centsToDecimal(cents).toFixed(2).replace(".", ",");
 }
 
 /**
@@ -64,11 +66,11 @@ function CostCells({
   const router = useRouter();
   const [pending, startTransition] = useTransition();
   const initial: Record<EditableKind, string> = {
-    gold: toInput(row.gold_cents, row.has_gold),
-    silver: toInput(row.silver_cents ?? 0, row.has_silver ?? false),
-    labor: toInput(row.labor_cents, row.has_labor),
-    gem: toInput(row.gem_cents, row.has_gem),
-    packaging: toInput(row.packaging_cents, row.has_packaging),
+    gold: toInput(row.gold_cents, row.has_gold, row.gold_manual),
+    silver: toInput(row.silver_cents ?? 0, row.has_silver ?? false, row.silver_manual ?? false),
+    labor: toInput(row.labor_cents, row.has_labor, row.labor_manual),
+    gem: toInput(row.gem_cents, row.has_gem, row.gem_manual),
+    packaging: toInput(row.packaging_cents, row.has_packaging, row.packaging_manual),
     other: toInput(row.other_item_cents ?? 0, (row.other_item_cents ?? 0) !== 0),
   };
   const [vals, setVals] = useState(initial);
@@ -501,15 +503,32 @@ export function SaleCostGrid({
                         <span
                           className={cn(
                             "font-mono text-xs font-semibold tabular-nums",
-                            net < 0 ? "text-[var(--negative)]" : "text-[var(--positive)]",
+                            net < 0
+                              ? "text-[var(--negative)]"
+                              : incomplete && r.net_revenue_cents > 0
+                                ? "text-muted-foreground font-normal italic"
+                                : "text-[var(--positive)]",
                           )}
+                          title={
+                            incomplete && r.net_revenue_cents > 0
+                              ? "Ürün maliyeti eksik: bu kâr olduğundan yüksek görünür"
+                              : undefined
+                          }
                         >
                           {net < 0 ? "−" : ""}
                           {formatMoney(Math.abs(net), r.currency)}
                         </span>
                       </td>
                       <td className="text-muted-foreground px-2 py-2 text-right font-mono text-xs tabular-nums">
-                        {margin == null ? "—" : formatPercent(margin, 0)}
+                        {margin == null ? (
+                          "—"
+                        ) : incomplete && r.net_revenue_cents > 0 ? (
+                          <span className="text-[color:var(--neon-ink)]" title="Ürün maliyeti eksik">
+                            eksik
+                          </span>
+                        ) : (
+                          formatPercent(margin, 0)
+                        )}
                       </td>
                     </tr>
                   </RowGroup>

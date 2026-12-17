@@ -11,7 +11,7 @@ import type { ProductionPatchValues } from "@/lib/validations/production";
 import { setProduction } from "@/app/(dashboard)/siparisler/actions";
 import { formatMoney } from "@/lib/money";
 import { countsInPreviousMonth, formatShopDate } from "@/lib/format";
-import { netAfterAds } from "@/lib/pnl";
+import { isCostIncomplete, netAfterAds } from "@/lib/pnl";
 import { cn } from "@/lib/utils";
 
 type Patch = Omit<ProductionPatchValues, "ids">;
@@ -145,23 +145,22 @@ export function OrderTrackGrid({
       )}
 
       <div className="overflow-x-auto">
-        <table className="ledger w-full min-w-[1080px] border-collapse text-sm">
+        <table className="ledger w-full min-w-[640px] md:min-w-[900px] border-collapse text-sm">
           <thead>
             <tr className="border-b border-[color:var(--rule)] text-left">
               <th className="w-8 py-2">
                 <input type="checkbox" aria-label="Tümünü seç" checked={allSelected} onChange={toggleAll} />
               </th>
-              <th className="py-2 pr-3">Tarih</th>
-              <th className="py-2 pr-3">Sipariş</th>
+              <th className="hidden py-2 pr-3 sm:table-cell">Tarih</th>
+              <th className="hidden py-2 pr-3 sm:table-cell">Sipariş</th>
               <th className="py-2 pr-3">Kalem</th>
-              <th className="py-2 pr-3 text-right">Adet</th>
-              <th className="py-2 pr-3">Grup</th>
+              <th className="hidden py-2 pr-3 text-right 2xl:table-cell">Adet</th>
+              <th className="hidden py-2 pr-3 2xl:table-cell">Grup</th>
               <th className="py-2 pr-3">Aşama</th>
               <th className="py-2 pr-3">Üretici</th>
               <th className="py-2 pr-3">Termin</th>
               <th className="py-2 pr-3 text-right">Gün</th>
-              {canSeeMoney && <th className="py-2 pr-3 text-right">Net gelir</th>}
-              {canSeeMoney && <th className="py-2 pr-3 text-right">Kâr</th>}
+              {canSeeMoney && <th className="py-2 pr-3 text-right">Kâr (reklam sonrası)</th>}
               <th className="py-2">Not</th>
             </tr>
           </thead>
@@ -171,6 +170,7 @@ export function OrderTrackGrid({
               const variation = variationText(r);
               const open = r.stage_kind === "todo" || r.stage_kind === "doing";
               const profit = netAfterAds(r);
+              const noCost = isCostIncomplete(r);
               return (
                 <tr
                   key={id}
@@ -187,7 +187,7 @@ export function OrderTrackGrid({
                       onChange={() => toggle(id)}
                     />
                   </td>
-                  <td className="py-2 pr-3 whitespace-nowrap tabular-nums">
+                  <td className="hidden py-2 pr-3 whitespace-nowrap tabular-nums sm:table-cell">
                     {formatShopDate(r.order_date, "d MMM")}
                     {countsInPreviousMonth(r.order_date) && (
                       <span className="text-muted-foreground block text-[10px]">
@@ -195,7 +195,7 @@ export function OrderTrackGrid({
                       </span>
                     )}
                   </td>
-                  <td className="py-2 pr-3 whitespace-nowrap">
+                  <td className="hidden py-2 pr-3 whitespace-nowrap sm:table-cell">
                     <Link className="ghost-link" href={`/satislar/${r.sale_id}`}>
                       {r.order_no ?? "—"}
                     </Link>
@@ -204,8 +204,18 @@ export function OrderTrackGrid({
                       {r.ship_country ? ` · ${r.ship_country}` : ""}
                     </div>
                   </td>
-                  <td className="max-w-[320px] py-2 pr-3">
-                    <div className="line-clamp-2">{r.title ?? "—"}</div>
+                  <td className="max-w-[340px] min-w-[150px] py-2 pr-3 sm:min-w-[200px]">
+                    <div className="line-clamp-2" title={r.title ?? undefined}>
+                      {r.title ?? "—"}
+                    </div>
+                    {/* Dar ekranda gizlenen kolonların özeti: sipariş, gün, adet, grup. */}
+                    <div className="mono-label mt-0.5 normal-case tracking-normal 2xl:hidden">
+                      <Link className="ghost-link sm:hidden" href={`/satislar/${r.sale_id}`}>
+                        #{r.order_no ?? "—"}
+                      </Link>
+                      <span className="sm:hidden"> · {formatShopDate(r.order_date, "d MMM")} · </span>
+                      {r.quantity} adet{r.group_name ? ` · ${r.group_name}` : ""}
+                    </div>
                     {variation && <div className="mt-0.5 text-xs text-muted-foreground">{variation}</div>}
                     {r.message_from_buyer && (
                       <div className="mt-1 border-l-2 border-[color:var(--hairline)] pl-2 text-xs italic text-muted-foreground">
@@ -213,14 +223,14 @@ export function OrderTrackGrid({
                       </div>
                     )}
                   </td>
-                  <td className="py-2 pr-3 text-right tabular-nums">{r.quantity}</td>
-                  <td className="py-2 pr-3 whitespace-nowrap">{r.group_name ?? "—"}</td>
+                  <td className="hidden py-2 pr-3 text-right tabular-nums 2xl:table-cell">{r.quantity}</td>
+                  <td className="hidden py-2 pr-3 whitespace-nowrap 2xl:table-cell">{r.group_name ?? "—"}</td>
                   <td className="py-2 pr-3">
                     <select
                       aria-label="Aşama"
                       data-col="stage"
                       data-row={i}
-                      className={cn(CELL, "min-w-32")}
+                      className={cn(CELL, "min-w-28")}
                       value={r.stage_id ?? ""}
                       disabled={pending}
                       onKeyDown={(e) => moveRow(e, "stage", i)}
@@ -268,7 +278,7 @@ export function OrderTrackGrid({
                       aria-label="Termin"
                       data-col="due"
                       data-row={i}
-                      className={cn(CELL, "w-36 tabular-nums", r.is_late && "text-[color:var(--negative)]")}
+                      className={cn(CELL, "w-[8.5rem] tabular-nums", r.is_late && "text-[color:var(--negative)]")}
                       defaultValue={r.due_date ?? ""}
                       key={`due:${id}:${r.due_date ?? ""}`}
                       disabled={pending}
@@ -283,11 +293,6 @@ export function OrderTrackGrid({
                     {open ? daysSince(r.order_date, now) : "—"}
                   </td>
                   {canSeeMoney && (
-                    <td className="py-2 pr-3 text-right whitespace-nowrap tabular-nums">
-                      {formatMoney(r.net_revenue_cents, r.currency)}
-                    </td>
-                  )}
-                  {canSeeMoney && (
                     <td
                       className={cn(
                         "py-2 pr-3 text-right whitespace-nowrap tabular-nums",
@@ -295,6 +300,17 @@ export function OrderTrackGrid({
                       )}
                     >
                       {formatMoney(profit, r.currency)}
+                      <div className="mono-label mt-0.5 normal-case tracking-normal">
+                        gelir {formatMoney(r.net_revenue_cents, r.currency)}
+                      </div>
+                      {noCost && r.net_revenue_cents > 0 && (
+                        <div
+                          className="mono-label mt-0.5 normal-case tracking-normal text-[color:var(--neon-ink)]"
+                          title="Ürün maliyeti girilmedi; bu kâr olduğundan yüksek görünür"
+                        >
+                          maliyet eksik
+                        </div>
+                      )}
                     </td>
                   )}
                   <td className="py-2">
@@ -303,7 +319,7 @@ export function OrderTrackGrid({
                       aria-label="Not"
                       data-col="note"
                       data-row={i}
-                      className={cn(CELL, "min-w-40")}
+                      className={cn(CELL, "min-w-28")}
                       placeholder="Not"
                       defaultValue={r.production_note ?? ""}
                       key={`note:${id}:${r.production_note ?? ""}`}

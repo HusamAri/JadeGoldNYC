@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": "../..",
+    "paths": {
+      "next/navigation": ["./scripts/ui-lab/stubs/navigation.ts"],
+      "next/link": ["./scripts/ui-lab/stubs/link.tsx"],
+      "@/app/(dashboard)/siparisler/actions": ["./scripts/ui-lab/stubs/actions.ts"],
+      "@/app/(dashboard)/satislar/maliyet/actions": ["./scripts/ui-lab/stubs/actions.ts"],
+      "@/app/(dashboard)/satislar/actions": ["./scripts/ui-lab/stubs/actions.ts"],
+      "@/*": ["./*"]
+    }
+  },
+  "include": ["./*.tsx", "./stubs/*"]
+}

@@ -88,6 +88,12 @@ export function MonthlyAdsPanel({
           </tbody>
         </table>
       )}
+      {months.some((r) => r.unallocated_cents !== 0 && !r.provisional) && (
+        <p className="mt-2 text-xs text-muted-foreground">
+          Kırmızı tutar: o ay gelir getiren satış olmadığı için hiçbir siparişe yazılamadı. Sipariş
+          kârlarında yok, işletme giderinde var.
+        </p>
+      )}
       {canEdit && (
         <form onSubmit={onSubmit} className="mt-3 grid grid-cols-[1fr_1fr] gap-2">
           <Input
