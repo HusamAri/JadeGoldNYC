@@ -152,3 +152,14 @@ Sahibin indirdiği 12 siparişlik dosya panelle karşılaştırıldı; fikstür 
 
 Açık: kalem düzeyindeki "Sold Order Items" dosyası henüz görülmedi; eşleyicisinin tutar okuması
 (`lib/csv/mappers/etsy-sold-orders.ts`) doğrulanmadı.
+
+## Tam iade ve iptalde maliyet (0210, 2026-12-17)
+
+Sahip kararı: tam iade (`refunded`) ve iptal (`cancelled`) siparişte otomatik altın ve işçilik
+tahmini (`gold_auto`) 0 sayılır; gerçek ödenen kargo etiketi ve elle girilen maliyet kalır. Ürün
+gerçekten gidip dönmediyse maliyet elle girilir. Aylık reklam havuzu net gelire göre paylaşılır.
+
+Leander, uygulama öncesi ve sonrası (14 kalem): COGS 266539 → 215635, net kâr 260213 → 311117.
+#4203830541 −51474 → −570, #4252282576 −573 (değişmedi, yalnız etiket). Net gelir 589091 aynı.
+Yan etki: Ekim 2026'nın tek siparişi tam iade olduğu için o ayın 234,02 USD reklamı hiçbir siparişe
+dağılmaz, aylık reklam tablosunda "dağıtılmamış" kalır; kalemlerdeki reklam toplamı 57962 → 34560.
