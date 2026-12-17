@@ -184,3 +184,15 @@ motor bu durumlara tahmin yazmaz. Canlıda 2 satır (351,47 + 157,57 USD) silind
 
 Anlamlılık notu: gelir yazan 10 siparişin 6'sında hiç ürün maliyeti yok (5 gümüş, 1 SKU'suz altın);
 bu satırlar %81 ile %90 marj gösterir ve toplam kârı olduğundan yüksek gösterir.
+
+## Veri okuma denetimi (0212, 2026-12-17)
+
+Leander'da yanan beş uyarının ikisi gerçek okuma hatası, biri yanlış alarmdı:
+
+- `ledger_cost_drift` Kasım −5,70: iptal edilen kargo etiketinin iadesi (Ekim'de alındı, Kasım'da
+  iade) aylık özetten düşüyordu. Aylık özet artık eksi net tutarı da yazar ("Etsy Kargo (2026-11)" −5,70).
+- `ledger_cost_drift` Eylül 29,00: `seller_onboarding_fee` hiçbir gider kategorisine eşlenmiyordu.
+- `ads_alloc_tieout` (kritik) Ekim: 0210'un yan etkisi olan yanlış alarm; ay artık `ads_unallocated`.
+
+Kalan üç uyarı bilgi düzeyinde ve gerçek: reklam CSV'si yüklenmemiş, geliri olmayan iki ayda 242,08
+USD reklam, siparişe bağlanamayan 5 etiket (43,91 USD).
