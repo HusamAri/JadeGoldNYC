@@ -127,6 +127,7 @@ export async function getAlertCenter(orgId: string): Promise<AlertCenter> {
     stoneRows,
     accountingChecks,
     opsChecks,
+    syncChecks,
   ] = await Promise.all([
       getDataGaps(orgId),
       getEtsyStatus(orgId),
@@ -276,6 +277,21 @@ export async function getAlertCenter(orgId: string): Promise<AlertCenter> {
         },
         (e) => {
           console.error("[alert-center] ops-checks:", e);
+          return null;
+        },
+      ),
+      // ETSY SENKRON DOĞRULAMASI (0207): kalemsiz sipariş, kalem toplamı
+      // kimliği, iade toplamı, gönderi kaydı olmayan kargolanmış sipariş.
+      supabase.rpc("sync_checks", { p_org: orgId }).then(
+        (r) => {
+          if (r.error) {
+            console.error("[alert-center] sync-checks:", r.error.message);
+            return null;
+          }
+          return (r.data ?? []) as AccountingCheckRow[];
+        },
+        (e) => {
+          console.error("[alert-center] sync-checks:", e);
           return null;
         },
       ),
@@ -808,7 +824,7 @@ export async function getAlertCenter(orgId: string): Promise<AlertCenter> {
 
   // 13) Muhasebe kontrol döngüleri (0178): başarısız her kontrol bir uyarı.
   // Tutar yalnız org para birimindeyse bedel olarak taşınır (kur karışmasın).
-  for (const c of [...(accountingChecks ?? []), ...(opsChecks ?? [])]) {
+  for (const c of [...(accountingChecks ?? []), ...(opsChecks ?? []), ...(syncChecks ?? [])]) {
     if (c.ok) continue;
     alerts.push({
       key: c.check_key,

@@ -81,6 +81,27 @@ Kurallar:
 - Elle satış kalemsiz yazılamaz: kalemsiz sipariş `sale_item_pnl`'e girmez, yani kârda, takipte ve reklam paylaştırmasında görünmezdi (eski form böyle yazıyordu). `item_total_cents` indirim SONRASI nettir; gün New York takvimine göre öğlene sabitlenir.
 - 0206 yerel Postgres'te sınandı (2026-12-17): 2 × 40,00 + 120,00, indirim 10,00, kargo 5,00 → kalem gelirleri 78,00 + 117,00 = 195,00; `kalem toplamı = item_total + indirim` tuttu; Kasım reklam havuzu yeni satışla birlikte yine tam dağıldı (15001 / 15001); başka mağazanın ürünü ve kalem toplamını aşan indirim reddedildi.
 
+## Etsy senkron doğrulaması (0207, 2026-12-17)
+
+Mağaza bağlanıp senkron koştuğunda üç kontrol fonksiyonu Uyarı Merkezi'ne düşer: `accounting_checks`
+(14 kontrol: ücret farkı, ledger zinciri, iade kuyruğu ve durumu, etiket bağı, reklam ölçümü),
+`ops_checks` (reklam mutabakatı, geciken sipariş) ve `sync_checks`:
+
+| Kontrol | Ne ölçer |
+| --- | --- |
+| `sync_orders_without_items` | Etsy siparişi var, kalemi yok (kârda ve takipte görünmez) |
+| `sync_line_identity` | Kalem toplamı = `item_total` + indirim (1 cent tolerans) |
+| `sync_refund_sum` | `sales.refunded_cents` = `sale_refunds` toplamı (iadesi okunmuş siparişlerde) |
+| `sync_shipped_no_tracking` | Etsy kargolandı diyor, `sale_shipments` satırı yok |
+
+Canlıda geri alınan sentetik veriyle sınandı: temiz durumda dördü yeşil; bozuk siparişte kimlik farkı
+700, iade farkı 300, kalemsiz 1, gönderisiz 1 olarak yandı; sağlam sipariş ve elle girilen satış
+sayılmadı; test satırları işlemle birlikte geri alındı. GERÇEK Etsy verisiyle henüz koşmadı:
+2026-12-17'de bağlı mağaza yoktu. Sipariş toplamı kimliği (`grand_total`) bilerek eklenmedi: hediye
+paketi ve KDV'nin toplama nasıl girdiği gerçek veriyle ölçülmeden yazılan kontrol yanlış alarm üretir.
+Bu kontroller panelin kendi içindeki tutarlılığı ölçer; Etsy'nin kendi rakamıyla karşılaştırma
+(sipariş sayısı, aylık ödeme dökümü) ilk senkrondan sonra elle yapılır.
+
 ## Kalan işler
 
 - CSV içe aktarma sağlamlaştırması: API'den gelen siparişi ezmeme, kalemleri `etsy_transaction_id` ile upsert, maliyeti olan kalemi koruma, ek kolonlar, indirim sözleşmesinin gerçek dosyayla sabitlenmesi.
