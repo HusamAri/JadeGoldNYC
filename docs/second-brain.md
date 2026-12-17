@@ -2265,6 +2265,18 @@ repodaki hedefidir.
   değerde dursun; (3) seri prompt'ta bir pozu ürün tipi başına birer kareyle okumadan 9 listing'e yayma; (4) Alura create
   görselleri hâlâ sırasız yüklüyor: 18/18 taslakta `image_changes.order` gerekti, alt metin kareyi tanımanın tek yolu.
 
+- **Bir farkı çıkarırken iki tarafın aynı tabanda olduğunu sına; sentetik test kendi varsayımını doğrular,
+  gerçek veri ilk saatte çürütür (2026-12-17):** 0205 ve 0207 yerelde ve canlıda sentetik veriyle sınandı, hepsi
+  yeşildi. İlk gerçek senkronda sahip "iadelerde gelir gösteriyor" dedi: gelir vergi hariç, iade vergi dahildi; tam
+  iadede net gelir −vergi kalıyordu (ekrandaki 52,73 ve 9,89 o siparişlerin vergisiydi). İptal edilen sipariş de gelir
+  gösteriyordu. Benim sentetik iadelerim vergisizdi, o yüzden hiçbir test görmedi. Yakalatan ikinci şey mevcut kontrol
+  döngüsüydü: `order_fee_gap` 134,65 farkı zaten kırmızı yakmıştı (iade edilen Offsite Ads ve işleme ücreti siparişe
+  bağlanmıyordu). Düzeltmenin kanıtı toplam mutabakat oldu: net gelir = PAYMENT_GROSS − REFUND_GROSS − net vergi,
+  kuruşu kuruşuna. Kural: (1) a − b yazarken a ve b'nin vergi, indirim ve kargo tabanını yan yana yaz; (2) sentetik
+  veriyi gerçek bir siparişin şeklinden kur (vergi, indirim, iade birlikte); (3) ilk gerçek senkrondan sonra toplamı
+  dış sistemin kendi dökümüne bağla, kendi iç tutarlılığına değil; (4) 15 KB'lık görünümü elle taşımak yerine canlı
+  tanımı `pg_get_viewdef` + tek eşleşme şartlı `replace` ile değiştir, repo dosyası aynı sonucu sıfırdan kursun.
+
 ## Ürün/UX dersleri
 
 - **Aksiyon sinyali ana sayfada flaglenir (2026-07):** Kullanıcının aksiyon alması

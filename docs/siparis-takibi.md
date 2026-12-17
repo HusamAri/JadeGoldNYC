@@ -102,6 +102,20 @@ paketi ve KDV'nin toplama nasıl girdiği gerçek veriyle ölçülmeden yazılan
 Bu kontroller panelin kendi içindeki tutarlılığı ölçer; Etsy'nin kendi rakamıyla karşılaştırma
 (sipariş sayısı, aylık ödeme dökümü) ilk senkrondan sonra elle yapılır.
 
+## İade, iptal ve ücret düzeltmesi (0208 + 0209, 2026-12-17)
+
+İlk gerçek senkronda (by Artifact Studio Jewelry) sahip "iadelerde gelir gösteriyor" dedi. Üç hata:
+
+1. Gelir vergi hariç, Etsy iade tutarı vergi dahil: tam iadede net gelir −vergi çıkıyordu. Artık iadenin
+   vergi payı (vergi / sipariş toplamı oranıyla) düşülür; ledger `sales_tax_refund` ile 3 siparişte birebir.
+2. İptal edilen sipariş gelir gösteriyordu. İptal = gelirin tamamı iade, net gelir 0.
+3. İade edilen Offsite Ads ücreti, kargo işlem ücreti ve iade edilen işleme ücreti siparişe yazılmıyordu.
+
+Düzeltmeden sonra mutabakat: net gelir 5.890,91 = PAYMENT_GROSS 8.130,63 − REFUND_GROSS 1.797,28 −
+(sales_tax 545,31 − sales_tax_refund 102,87); sipariş ücretleri 575,43 = ledger; `order_fee_gap` yeşil.
+Tam iade edilen sipariş hâlâ zarar gösterir: üretim maliyeti durur. Ürün geri geldiyse satış detayında
+"iade geldi / geri kazanılan değer" girilir.
+
 ## Kalan işler
 
 - CSV içe aktarma sağlamlaştırması: API'den gelen siparişi ezmeme, kalemleri `etsy_transaction_id` ile upsert, maliyeti olan kalemi koruma, ek kolonlar, indirim sözleşmesinin gerçek dosyayla sabitlenmesi.
