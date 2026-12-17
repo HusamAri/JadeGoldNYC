@@ -28,6 +28,10 @@ export interface PnlListOptions {
   /** "eksik" = altın veya işçilik girilmemiş; "iade" = iade/iptal durumları. */
   flag?: "eksik" | "iade" | "kar-negatif";
   productId?: string;
+  /** Ürün grubu / üretici süzgeci: verilirse okuma sale_item_ops'tan yapılır. */
+  groupId?: string;
+  /** Üretici id'si ya da "none" (atanmamış). */
+  producerId?: string;
   limit?: number;
   offset?: number;
 }
@@ -39,7 +43,23 @@ interface PnlBuilder {
   lte(c: string, v: string): PnlBuilder;
   lt(c: string, v: number): PnlBuilder;
   in(c: string, v: string[]): PnlBuilder;
+  is(c: string, v: null): PnlBuilder;
   or(f: string): PnlBuilder;
+}
+
+/**
+ * "Maliyeti eksik" = (altın YOK ve gümüş YOK) ya da işçilik YOK; lib/pnl.ts
+ * `isCostIncomplete` ile aynı tanım (gümüş parça altın girilmedi diye eksik sayılmaz).
+ */
+export const INCOMPLETE_FILTER =
+  "and(has_gold.eq.false,has_silver.eq.false),has_labor.eq.false";
+
+/**
+ * Grup ve üretici kolonları yalnız `sale_item_ops`'ta vardır (pnl.* + üretim).
+ * O süzgeçler yokken daha hafif olan `sale_item_pnl` okunur; kolonlar aynıdır.
+ */
+export function pnlSource(o: Pick<PnlListOptions, "groupId" | "producerId">): string {
+  return o.groupId || o.producerId ? "sale_item_ops" : "sale_item_pnl";
 }
 
 function applyFilters<T>(query: T, orgId: string, o: PnlListOptions): T {
@@ -49,7 +69,10 @@ function applyFilters<T>(query: T, orgId: string, o: PnlListOptions): T {
   if (o.from) q = q.gte("order_date", o.from);
   if (o.to) q = q.lte("order_date", o.to);
   if (o.productId) q = q.eq("product_id", o.productId);
-  if (o.flag === "eksik") q = q.or("has_gold.eq.false,has_labor.eq.false");
+  if (o.groupId) q = q.eq("group_id", o.groupId);
+  if (o.producerId === "none") q = q.is("producer_id", null);
+  else if (o.producerId) q = q.eq("producer_id", o.producerId);
+  if (o.flag === "eksik") q = q.or(INCOMPLETE_FILTER);
   if (o.flag === "iade")
     q = q.in("status", ["refunded", "partially_refunded", "cancelled"]);
   if (o.flag === "kar-negatif") q = q.lt("net_profit_cents", 0);
@@ -68,7 +91,7 @@ export async function listSaleItemPnl(orgId: string, opts: PnlListOptions = {}) 
   const limit = opts.limit ?? 50;
   const offset = opts.offset ?? 0;
   const query = applyFilters(
-    supabase.from("sale_item_pnl").select("*", { count: "exact" }),
+    supabase.from(pnlSource(opts)).select("*", { count: "exact" }),
     orgId,
     opts,
   )
@@ -102,7 +125,7 @@ export async function getSaleItemPnlTotals(
   type Row = Parameters<typeof summarizePnl>[0][number] & { currency: string };
   const read = (cols: string) =>
     fetchAllPages<Row>((from, to) =>
-      applyFilters(supabase.from("sale_item_pnl").select(cols), orgId, opts)
+      applyFilters(supabase.from(pnlSource(opts)).select(cols), orgId, opts)
         .order("order_date", { ascending: false })
         .order("sale_item_id", { ascending: true })
         .range(from, to) as unknown as PromiseLike<{
@@ -338,4 +361,45 @@ export async function countRefundBacklog(orgId: string): Promise<number> {
     return 0;
   }
   return count ?? 0;
+}
+
+export interface AdsMonthRow {
+  month: string;
+  currency: string;
+  pool_cents: number;
+  etsy_ads_cents: number;
+  manual_cents: number;
+  allocated_cents: number;
+  unallocated_cents: number;
+  items: number;
+  provisional: boolean;
+}
+
+/** Son ayların reklam havuzu: Etsy Ads + elle girilen, dağıtılan ve dağıtılamayan. */
+export async function getAdsMonths(orgId: string, limit = 6): Promise<AdsMonthRow[]> {
+  const supabase = await createClient();
+  const { data, error } = await supabase
+    .from("ads_month_summary")
+    .select(
+      "month, currency, pool_cents, etsy_ads_cents, manual_cents, allocated_cents, unallocated_cents, items, provisional",
+    )
+    .eq("org_id", orgId)
+    .order("month", { ascending: false })
+    .limit(limit);
+  if (error) {
+    console.error("[sale-costs] ads_month_summary:", error.message);
+    return [];
+  }
+  // bigint kolonlar PostgREST'ten metin gelebilir.
+  return ((data ?? []) as Record<string, unknown>[]).map((r) => ({
+    month: String(r.month),
+    currency: String(r.currency ?? "USD"),
+    pool_cents: Number(r.pool_cents ?? 0),
+    etsy_ads_cents: Number(r.etsy_ads_cents ?? 0),
+    manual_cents: Number(r.manual_cents ?? 0),
+    allocated_cents: Number(r.allocated_cents ?? 0),
+    unallocated_cents: Number(r.unallocated_cents ?? 0),
+    items: Number(r.items ?? 0),
+    provisional: Boolean(r.provisional),
+  }));
 }

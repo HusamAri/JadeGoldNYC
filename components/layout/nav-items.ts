@@ -9,6 +9,7 @@ import {
   Boxes,
   MessageSquareText,
   Receipt,
+  ClipboardList,
   Tag,
   type LucideIcon,
 } from "lucide-react";
@@ -62,6 +63,7 @@ export const NAV_GROUPS: NavGroup[] = [
     tone: "moss",
     items: [
       { href: "/satislar/maliyet", label: "Satış & Maliyet", icon: Receipt },
+      { href: "/siparisler", label: "Sipariş Takibi", icon: ClipboardList },
       { href: "/satislar", label: "Satışlar", icon: ShoppingBag },
       { href: "/maliyetler", label: "Maliyetler", icon: Wallet },
       { href: "/raporlar", label: "Kâr Raporu", icon: FileBarChart },
@@ -101,6 +103,7 @@ export const NAV_ITEMS: NavItem[] = NAV_GROUPS.flatMap((g) => g.items);
 const TONE_PREFIXES: Array<[string, SectionTone]> = [
   ["/panel", "olive"],
   ["/satislar", "moss"],
+  ["/siparisler", "moss"],
   ["/maliyetler", "moss"],
   ["/raporlar", "moss"],
   ["/yorumlar", "moss"],

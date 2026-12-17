@@ -10,7 +10,12 @@ import {
   variationLabel,
   type SaleItemPnlRow,
 } from "@/lib/pnl";
-import type { PnlListOptions } from "@/lib/db/queries/sale-costs";
+import {
+  INCOMPLETE_FILTER,
+  pnlSource,
+  type PnlListOptions,
+} from "@/lib/db/queries/sale-costs";
+import { isUuid } from "@/lib/db/queries/orders";
 
 function cell(v: string | number | null | undefined): string {
   let s = v == null ? "" : String(v);
@@ -32,11 +37,15 @@ export async function GET(request: Request) {
   const flag = sp.get("flag") as PnlListOptions["flag"] | null;
   const search = (sp.get("search") ?? "").replace(/[,()%*]/g, " ").trim();
   const status = sp.get("status");
+  const groupRaw = sp.get("group") ?? undefined;
+  const producerRaw = sp.get("producer") ?? undefined;
+  const groupId = isUuid(groupRaw) ? groupRaw : undefined;
+  const producerId = producerRaw === "none" || isUuid(producerRaw) ? producerRaw : undefined;
 
   const supabase = await createClient();
   const rows = await fetchAllPages<SaleItemPnlRow>((from, to) => {
     let q = supabase
-      .from("sale_item_pnl")
+      .from(pnlSource({ groupId, producerId }))
       .select("*")
       .eq("org_id", m.org_id)
       .order("order_date", { ascending: false })
@@ -48,7 +57,10 @@ export async function GET(request: Request) {
       if (period.fromIso) q = q.gte("order_date", period.fromIso);
       q = q.lte("order_date", period.toIso);
     }
-    if (flag === "eksik") q = q.or("has_gold.eq.false,has_labor.eq.false");
+    if (groupId) q = q.eq("group_id", groupId);
+    if (producerId === "none") q = q.is("producer_id", null);
+    else if (producerId) q = q.eq("producer_id", producerId);
+    if (flag === "eksik") q = q.or(INCOMPLETE_FILTER);
     if (flag === "iade") q = q.in("status", ["refunded", "partially_refunded", "cancelled"]);
     if (flag === "kar-negatif") q = q.lt("net_profit_cents", 0);
     if (search)

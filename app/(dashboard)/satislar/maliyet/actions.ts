@@ -328,3 +328,58 @@ export async function refreshRefundsAction(): Promise<RefundRefreshActionResult>
     return { error: e instanceof Error ? e.message : "Etsy bağlantısı yok." };
   }
 }
+
+// ── Aylık reklam (elle) ────────────────────────────────────────────────────
+
+/**
+ * Etsy dışı aylık reklam harcamasını (Meta, Google, Pinterest…) kaydeder.
+ * Siparişe bağlanmayan "reklam" maliyeti olarak yazılır; `ads_month_pool` onu
+ * o ayın havuzuna katar ve `sale_item_pnl` ayın satışlarına brüt gelir payıyla
+ * böler. Etsy Ads buraya GİRİLMEZ: ledger'dan kendiliğinden gelir (çift sayım).
+ */
+export async function addMonthlyAds(values: {
+  month: string;
+  amount: string;
+  channel: string;
+}): Promise<ItemCostResult> {
+  const m = await requireMembership();
+  if (!isManager(m.role)) return { error: MANAGER_ONLY_ERROR };
+
+  const month = values.month.trim();
+  if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(month)) return { error: "Ay YYYY-AA biçiminde olmalı." };
+  const channel = values.channel.trim().slice(0, 60);
+  if (!channel) return { error: "Kanal gerekli (ör. Meta, Google, Pinterest)." };
+  if (/etsy\s*ads/i.test(channel))
+    return { error: "Etsy Ads elle girilmez: Etsy hesap dökümünden kendiliğinden gelir." };
+  const cents = parseMoneyToCents(values.amount);
+  if (!Number.isFinite(cents) || cents <= 0) return { error: "Tutar sıfırdan büyük olmalı." };
+
+  const supabase = await createClient();
+  const [{ data: cat, error: catError }, { data: org, error: orgError }] = await Promise.all([
+    supabase
+      .from("cost_categories")
+      .select("id")
+      .eq("org_id", m.org_id)
+      .eq("key", "reklam")
+      .maybeSingle(),
+    supabase.from("organizations").select("default_currency").eq("id", m.org_id).maybeSingle(),
+  ]);
+  if (catError) return { error: catError.message };
+  if (orgError) return { error: orgError.message };
+  if (!cat) return { error: "Bu mağazada 'Reklam' maliyet kategorisi yok." };
+
+  const { error } = await supabase.from("costs").insert({
+    org_id: m.org_id,
+    category_id: cat.id,
+    description: `Reklam · ${channel} · ${month}`,
+    amount_cents: cents,
+    currency: ((org?.default_currency as string | null) ?? "USD").toUpperCase(),
+    cost_date: `${month}-01`,
+    vendor: channel,
+    source: "manual",
+    created_by: m.user_id,
+  });
+  if (error) return { error: error.message };
+  revalidateAll();
+  return { ok: true };
+}

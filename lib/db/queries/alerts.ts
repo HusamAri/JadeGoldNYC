@@ -126,6 +126,7 @@ export async function getAlertCenter(orgId: string): Promise<AlertCenter> {
     spotQuote,
     stoneRows,
     accountingChecks,
+    opsChecks,
   ] = await Promise.all([
       getDataGaps(orgId),
       getEtsyStatus(orgId),
@@ -260,6 +261,21 @@ export async function getAlertCenter(orgId: string): Promise<AlertCenter> {
         },
         (e) => {
           console.error("[alert-center] accounting-checks:", e);
+          return null;
+        },
+      ),
+      // SİPARİŞ TAKİBİ KONTROLLERİ (0205): reklam mutabakatı, dağıtılamayan
+      // reklam, geciken siparişler. accounting_checks ile aynı satır biçimi.
+      supabase.rpc("ops_checks", { p_org: orgId }).then(
+        (r) => {
+          if (r.error) {
+            console.error("[alert-center] ops-checks:", r.error.message);
+            return null;
+          }
+          return (r.data ?? []) as AccountingCheckRow[];
+        },
+        (e) => {
+          console.error("[alert-center] ops-checks:", e);
           return null;
         },
       ),
@@ -792,7 +808,7 @@ export async function getAlertCenter(orgId: string): Promise<AlertCenter> {
 
   // 13) Muhasebe kontrol döngüleri (0178): başarısız her kontrol bir uyarı.
   // Tutar yalnız org para birimindeyse bedel olarak taşınır (kur karışmasın).
-  for (const c of accountingChecks ?? []) {
+  for (const c of [...(accountingChecks ?? []), ...(opsChecks ?? [])]) {
     if (c.ok) continue;
     alerts.push({
       key: c.check_key,

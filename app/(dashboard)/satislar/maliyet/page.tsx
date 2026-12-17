@@ -4,12 +4,16 @@ import { Receipt } from "lucide-react";
 import { requireMembership, isManager } from "@/lib/auth";
 import {
   countRefundBacklog,
+  getAdsMonths,
   getSaleItemPnlTotals,
   listSaleItemPnl,
   type PnlListOptions,
 } from "@/lib/db/queries/sale-costs";
 import { getDashboard } from "@/lib/db/queries/dashboard";
-import { resolvePeriod, previousPeriod } from "@/lib/period";
+import { isUuid } from "@/lib/db/queries/orders";
+import { listGroups, listProducers } from "@/lib/db/queries/production";
+import { MonthlyAdsPanel } from "@/components/sales/monthly-ads-panel";
+import { resolvePeriod, previousPeriod, dayKeyNY } from "@/lib/period";
 import { strParam, numParam, type RawSearchParams } from "@/lib/searchparams";
 import { SALE_STATUSES } from "@/lib/constants";
 import { formatMoneyParts, formatPercent } from "@/lib/money";
@@ -96,6 +100,10 @@ export default async function SatisMaliyetPage({
   const status = strParam(sp.status);
   const flag = strParam(sp.flag) as PnlListOptions["flag"] | undefined;
   const periodKey = strParam(sp.period) ?? "all";
+  const groupRaw = strParam(sp.group);
+  const producerRaw = strParam(sp.producer);
+  const groupId = isUuid(groupRaw) ? groupRaw : undefined;
+  const producerId = producerRaw === "none" || isUuid(producerRaw) ? producerRaw : undefined;
   const offset = numParam(sp.offset);
   const limit = 50;
 
@@ -106,6 +114,8 @@ export default async function SatisMaliyetPage({
     search,
     status,
     flag: flag && ["eksik", "iade", "kar-negatif"].includes(flag) ? flag : undefined,
+    groupId,
+    producerId,
     from: periodKey === "all" ? undefined : (period.fromIso ?? undefined),
     to: periodKey === "all" ? undefined : period.toIso,
   };
@@ -114,8 +124,19 @@ export default async function SatisMaliyetPage({
   const chartPeriod = periodKey === "all" ? resolvePeriod("30d") : period;
   const chartPrev = previousPeriod(chartPeriod);
 
-  const [{ rows, count }, totalsByCur, backlog, etsyStatus, syncSummary, dash, dashPrev, negative] =
-    await Promise.all([
+  const [
+    { rows, count },
+    totalsByCur,
+    backlog,
+    etsyStatus,
+    syncSummary,
+    dash,
+    dashPrev,
+    negative,
+    groups,
+    producers,
+    adsMonths,
+  ] = await Promise.all([
       listSaleItemPnl(m.org_id, { ...opts, limit, offset }),
       getSaleItemPnlTotals(m.org_id, opts),
       countRefundBacklog(m.org_id),
@@ -126,17 +147,24 @@ export default async function SatisMaliyetPage({
       listSaleItemPnl(m.org_id, { ...opts, flag: "kar-negatif", limit: 1 })
         .then((r) => r.count)
         .catch(() => null),
+      listGroups(m.org_id),
+      listProducers(m.org_id),
+      getAdsMonths(m.org_id),
     ]);
   const primary = totalsByCur[0];
   const t = primary?.totals;
   const cur = primary?.currency ?? dash.currency;
-  const filtered = Boolean(search || status || opts.flag || periodKey !== "all");
+  const filtered = Boolean(
+    search || status || opts.flag || groupId || producerId || periodKey !== "all",
+  );
 
   const exportQs = new URLSearchParams();
   if (search) exportQs.set("search", search);
   if (status) exportQs.set("status", status);
   if (opts.flag) exportQs.set("flag", opts.flag);
   if (periodKey !== "all") exportQs.set("period", periodKey);
+  if (groupId) exportQs.set("group", groupId);
+  if (producerId) exportQs.set("producer", producerId);
 
   // Segment linkleri — diğer filtreleri korur, sayfayı sıfırlar.
   const segHref = (key: string) => {
@@ -144,7 +172,18 @@ export default async function SatisMaliyetPage({
     if (search) q.set("search", search);
     if (status) q.set("status", status);
     if (opts.flag) q.set("flag", opts.flag);
+    if (groupId) q.set("group", groupId);
+    if (producerId) q.set("producer", producerId);
     if (key !== "all") q.set("period", key);
+    const s = q.toString();
+    return `/satislar/maliyet${s ? `?${s}` : ""}`;
+  };
+
+  // Grup sekmesi: diğer süzgeçleri korur, yalnız grubu değiştirir.
+  const groupHref = (id?: string) => {
+    const q = new URLSearchParams(segHref(periodKey).split("?")[1] ?? "");
+    if (id) q.set("group", id);
+    else q.delete("group");
     const s = q.toString();
     return `/satislar/maliyet${s ? `?${s}` : ""}`;
   };
@@ -331,8 +370,24 @@ export default async function SatisMaliyetPage({
               {period.label.toLocaleLowerCase("tr-TR")} · {formatNumber(count)} kalem
             </span>
           </div>
+          <SegLinks
+            className="mt-4"
+            items={[
+              { label: "Hepsi", href: groupHref(), on: !groupId },
+              ...groups.map((g) => ({ label: g.name, href: groupHref(g.id), on: groupId === g.id })),
+            ]}
+          />
           <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
             <SearchInput placeholder="Sipariş no, ürün, SKU, alıcı…" />
+            <FilterSelect
+              paramKey="producer"
+              placeholder="Üretici"
+              allLabel="Tüm üreticiler"
+              options={[
+                { value: "none", label: "Atanmamış" },
+                ...producers.map((p) => ({ value: p.id, label: p.active ? p.name : `${p.name} (pasif)` })),
+              ]}
+            />
             <FilterSelect
               paramKey="status"
               placeholder="Durum"
@@ -433,7 +488,7 @@ export default async function SatisMaliyetPage({
               )}
               {t && t.incomplete_items > 0 && (
                 <Link href={flagHref("eksik")} className="inset-row jg-focus-outline">
-                  <span>{formatNumber(t.incomplete_items)} kalemde altın ya da işçilik yok; kâr olduğundan yüksek</span>
+                  <span>{formatNumber(t.incomplete_items)} kalemde metal ya da işçilik maliyeti yok; kâr olduğundan yüksek</span>
                   <span>filtrele →</span>
                 </Link>
               )}
@@ -451,6 +506,12 @@ export default async function SatisMaliyetPage({
               )}
             </div>
           </div>
+
+          <MonthlyAdsPanel
+            months={adsMonths}
+            defaultMonth={dayKeyNY(new Date().toISOString()).slice(0, 7)}
+            canEdit={canEdit}
+          />
         </div>
       </section>
     </div>

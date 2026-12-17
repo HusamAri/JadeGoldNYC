@@ -60,3 +60,20 @@ diğer 19. Her gruptan 20 ham başlık oku.
 - `/satislar/maliyet` "eksik" süzgeci hâlâ `has_gold = false or has_labor = false` okuyor; 0205
   uygulanınca `and(has_gold.eq.false,has_silver.eq.false),has_labor.eq.false` olmalı (liste ve
   export). Önce yapılırsa eski görünümde sorgu hata verir.
+
+## Paneldeki yüzeyler (2026-12-17)
+
+| Yüzey | Yol | Ne yapar |
+| --- | --- | --- |
+| Üretim ayarları | `/ayarlar/uretim` | Üreticiler (isim, görev, pasife alma), aşamalar (ad, tür, sıra), ürün grupları (içeren ve hariç kelimeler, yedek grup, gruba düşen kalem sayısı). Yazma yalnız sahip ve yönetici. |
+| Sipariş Takibi | `/siparisler` | Kalem başına aşama, üretici, termin, not. Grup sekmeleri, aşama çipleri, Açık / Geciken / Tümü görünümü, üretici ve dönem süzgeci, çoklu seçimle toplu taşıma. Yazım `set_item_production` RPC'si. |
+| Satış & Maliyet | `/satislar/maliyet` | Grup sekmeleri ve üretici süzgeci (o süzgeçlerde okuma `sale_item_ops`), aylık reklam tablosu ve Etsy dışı reklam girişi. CSV aynı süzgeçleri taşır. |
+| Uyarı Merkezi | `/panel` | `ops_checks` satırları (reklam mutabakatı, dağıtılamayan reklam, geciken sipariş) `accounting_checks` ile birlikte okunur. |
+
+Kurallar:
+
+- "Maliyeti eksik" süzgeci `isCostIncomplete` ile aynı tanımı kullanır: (altın yok ve gümüş yok) ya da işçilik yok. Tek kaynak `INCOMPLETE_FILTER` (`lib/db/queries/sale-costs.ts`).
+- Grup kelimesinde baştaki boşluk anlamlıdır (` gold` yalnız kelime başında arar). Ekranda kelimeler `, ` ile birleşir; `parseKeywords` virgülden sonraki ilk boşluğu ayraç sayar, kalanını korur.
+- Kullanılan aşama silinmez (kalemler aşamasız kalırdı); yedek grup silinmez.
+- Etsy Ads elle girilmez (ledger'dan gelir); elle giriş yalnız Etsy dışı kanallar içindir.
+- Bu sayfalar 2026-12-17'de gerçek veriyle ve tarayıcıda SINANMADI: veritabanında kullanıcı ve satış yoktu. İlk girişten sonra bakılacak.
