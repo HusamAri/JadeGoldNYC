@@ -89,7 +89,7 @@ export function SalesImportWizard() {
       toast.success(
         `İçe aktarıldı: ${res.imported} satış${
           res.skipped ? `, ${res.skipped} atlandı` : ""
-        }`,
+        }${res.kept ? `, ${res.kept} sipariş Etsy kaydı olduğu için korundu` : ""}`,
       );
       router.push("/satislar");
       router.refresh();

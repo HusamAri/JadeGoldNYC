@@ -6,12 +6,20 @@ import { createClient } from "@/lib/supabase/server";
 import { requireMembership } from "@/lib/auth";
 import { logAudit } from "@/lib/audit";
 import { createGoldCostsForSales } from "@/lib/gold-cost-entry";
-import type { MappedSale } from "@/lib/csv/types";
+import {
+  decideSale,
+  planItems,
+  type ExistingItemRef,
+  type ExistingSaleRef,
+} from "@/lib/csv/import-plan";
+import type { MappedSale, MappedSaleItem } from "@/lib/csv/types";
 
 export interface CommitImportResult {
   ok?: boolean;
   imported?: number;
   skipped?: number;
+  /** Etsy API'sinden ya da elle girildiği için dokunulmayan sipariş. */
+  kept?: number;
   error?: string;
 }
 
@@ -46,14 +54,38 @@ export async function commitSalesImport(input: {
 
   let imported = 0;
   let skipped = 0;
+  let kept = 0;
   const errors: string[] = [];
-  const importedSaleIds: string[] = [];
+  const newSaleIds: string[] = [];
+
+  // Var olan siparişler tek seferde okunur: API ya da elle girilmiş kayıt
+  // CSV ile ezilmez (lib/csv/import-plan.ts).
+  const receiptIds = [
+    ...new Set(
+      input.sales
+        .map((s) => s.etsy_receipt_id)
+        .filter((v): v is number => v != null),
+    ),
+  ];
+  const existingByReceipt = new Map<number, ExistingSaleRef>();
+  for (let i = 0; i < receiptIds.length; i += 300) {
+    const { data, error } = await supabase
+      .from("sales")
+      .select("id, source, etsy_receipt_id")
+      .eq("org_id", m.org_id)
+      .in("etsy_receipt_id", receiptIds.slice(i, i + 300));
+    if (error) return { error: error.message };
+    for (const r of (data ?? []) as {
+      id: string;
+      source: string | null;
+      etsy_receipt_id: number | string;
+    }[]) {
+      existingByReceipt.set(Number(r.etsy_receipt_id), r);
+    }
+  }
 
   for (const s of input.sales) {
-    const saleRow = {
-      org_id: m.org_id,
-      source: "csv",
-      etsy_receipt_id: s.etsy_receipt_id,
+    const fields = {
       order_no: s.order_no,
       buyer_name: s.buyer_name,
       buyer_email: s.buyer_email,
@@ -68,26 +100,41 @@ export async function commitSalesImport(input: {
       grand_total_cents: s.grand_total_cents,
       currency: s.currency,
       csv_import_id: importId,
-      created_by: m.user_id,
     };
 
-    let saleId: string | null = null;
-    if (s.etsy_receipt_id != null) {
-      const { data, error } = await supabase
+    const existing =
+      s.etsy_receipt_id != null
+        ? existingByReceipt.get(s.etsy_receipt_id)
+        : undefined;
+    const decision = decideSale(existing);
+    if (decision === "keep") {
+      kept++;
+      continue;
+    }
+
+    let saleId: string;
+    if (decision === "update" && existing) {
+      const { error } = await supabase
         .from("sales")
-        .upsert(saleRow, { onConflict: "org_id,etsy_receipt_id" })
-        .select("id")
-        .single();
+        .update(fields)
+        .eq("id", existing.id)
+        .eq("org_id", m.org_id);
       if (error) {
         errors.push(error.message);
         skipped++;
         continue;
       }
-      saleId = (data as { id: string }).id;
+      saleId = existing.id;
     } else {
       const { data, error } = await supabase
         .from("sales")
-        .insert(saleRow)
+        .insert({
+          ...fields,
+          org_id: m.org_id,
+          source: "csv",
+          etsy_receipt_id: s.etsy_receipt_id,
+          created_by: m.user_id,
+        })
         .select("id")
         .single();
       if (error) {
@@ -96,26 +143,60 @@ export async function commitSalesImport(input: {
         continue;
       }
       saleId = (data as { id: string }).id;
+      newSaleIds.push(saleId);
+      if (s.etsy_receipt_id != null) {
+        // Aynı dosyada sipariş iki kez geçerse ikincisi güncelleme olur.
+        existingByReceipt.set(s.etsy_receipt_id, { id: saleId, source: "csv" });
+      }
     }
     imported++;
-    if (saleId) importedSaleIds.push(saleId);
 
-    if (saleId && s.items.length) {
-      // Yeniden içe aktarmada çift kalem olmaması için önce mevcut kalemleri sil.
-      await supabase.from("sale_items").delete().eq("sale_id", saleId);
-      const itemRows = s.items.map((it) => ({
-        org_id: m.org_id,
-        sale_id: saleId,
-        etsy_transaction_id: it.etsy_transaction_id,
-        title: it.title,
-        sku: it.sku,
-        quantity: it.quantity,
-        unit_price_cents: it.unit_price_cents,
-        line_total_cents: it.line_total_cents,
-        currency: it.currency,
-      }));
-      const { error: ie } = await supabase.from("sale_items").insert(itemRows);
-      if (ie) errors.push(ie.message);
+    if (!s.items.length) continue;
+
+    // Kalem silinmez: maliyet, üretici ve aşama kaleme bağlıdır.
+    let existingItems: ExistingItemRef[] = [];
+    if (decision === "update") {
+      const { data, error } = await supabase
+        .from("sale_items")
+        .select("id, etsy_transaction_id")
+        .eq("sale_id", saleId);
+      if (error) {
+        errors.push(error.message);
+        continue;
+      }
+      existingItems = (data ?? []) as ExistingItemRef[];
+    }
+    const plan = planItems(existingItems, s.items);
+    const itemFields = (it: MappedSaleItem) => ({
+      title: it.title,
+      sku: it.sku,
+      quantity: it.quantity,
+      unit_price_cents: it.unit_price_cents,
+      line_total_cents: it.line_total_cents,
+      currency: it.currency,
+    });
+    for (const u of plan.update) {
+      const { error } = await supabase
+        .from("sale_items")
+        .update(itemFields(u.item))
+        .eq("id", u.id);
+      if (error) errors.push(error.message);
+    }
+    if (plan.insert.length) {
+      const { error } = await supabase.from("sale_items").insert(
+        plan.insert.map((it) => ({
+          ...itemFields(it),
+          org_id: m.org_id,
+          sale_id: saleId,
+          etsy_transaction_id: it.etsy_transaction_id,
+        })),
+      );
+      if (error) errors.push(error.message);
+    }
+    if (plan.skipped) {
+      errors.push(
+        `Sipariş ${s.order_no ?? saleId}: ${plan.skipped} kalem işlem numarası olmadığı ya da yinelendiği için yazılmadı.`,
+      );
     }
   }
 
@@ -137,18 +218,19 @@ export async function commitSalesImport(input: {
     entityId: importId,
     summary: `CSV içe aktarma: ${imported} satış eklendi/güncellendi${
       skipped ? `, ${skipped} atlandı` : ""
-    }`,
+    }${kept ? `, ${kept} korundu (API ya da elle girilmiş)` : ""}`,
     source: "csv",
-    diff: { imported, skipped, filename: input.filename, template: input.template },
+    diff: { imported, skipped, kept, filename: input.filename, template: input.template },
   });
 
-  // Altın maliyet kalemlerini otomatik oluştur (arka planda, hatayı yut)
-  if (importedSaleIds.length > 0) {
-    createGoldCostsForSales(supabase, importedSaleIds, m.org_id).catch(() => {});
+  // Altın maliyet kalemleri yalnız YENİ siparişe otomatik açılır; güncellenen
+  // siparişin maliyeti elle girilmiş olabilir.
+  if (newSaleIds.length > 0) {
+    createGoldCostsForSales(supabase, newSaleIds, m.org_id).catch(() => {});
   }
 
   revalidatePath("/satislar");
   revalidatePath("/maliyetler");
   revalidatePath("/panel");
-  return { ok: true, imported, skipped };
+  return { ok: true, imported, skipped, kept };
 }

@@ -121,3 +121,19 @@ Tam iade edilen sipariş hâlâ zarar gösterir: üretim maliyeti durur. Ürün 
 - CSV içe aktarma sağlamlaştırması: API'den gelen siparişi ezmeme, kalemleri `etsy_transaction_id` ile upsert, maliyeti olan kalemi koruma, ek kolonlar, indirim sözleşmesinin gerçek dosyayla sabitlenmesi.
 - Elle satışın kalemlerini sonradan düzenleme (`update_manual_sale`).
 - Sipariş Takibi'nde ödeme → kargo ortalama süresi; `/raporlar`'da grup başına kâr tablosu.
+
+## CSV içe aktarma kuralları (2026-12-17)
+
+`commitSalesImport` artık `lib/csv/import-plan.ts` kararlarıyla yazar:
+
+- Etsy API'sinden ya da elle girilmiş sipariş CSV ile ezilmez ("korundu" diye sayılır). Önceki
+  hali kaynağı `csv` yapıyor, durumu `completed` basıyor ve ücretleri siliyordu.
+- Kalem silinmez. Önceki hali her yeniden içe aktarmada kalemleri silip yeniden yazıyordu; bu
+  üretici ve aşama kaydını kaskadla götürüyor, maliyetin kalem bağını koparıyordu.
+- Kalem `etsy_transaction_id` ile eşlenir: var olan güncellenir (id aynı kalır), yeni olan eklenir.
+  İşlem numarası olmayan kalem yalnız boş siparişe eklenir.
+- Otomatik altın maliyeti yalnız yeni siparişe açılır.
+
+Test: `npm run test:csv-import`. Açık soru: Etsy "Sold Order Items" dosyasında `Item Total` ve
+`Discount Amount` sütunlarının satır mı sipariş düzeyinde mi olduğu gerçek bir dosyayla
+doğrulanmadı; eşleyici (`lib/csv/mappers/etsy-sold-orders.ts`) bu yüzden değiştirilmedi.
