@@ -159,6 +159,20 @@ export async function saveGroup(values: GroupValues): Promise<ProductionActionRe
   const v = parsed.data;
   const supabase = await createClient();
 
+  // Yedek grubun işareti kaldırılamaz: mağaza yedeksiz kalır ve eşleşmeyen
+  // kalemler hiçbir gruba düşmez. Önce başka bir grup yedek yapılır.
+  if (v.id && !v.is_fallback) {
+    const { data: cur, error: curError } = await supabase
+      .from("product_groups")
+      .select("is_fallback")
+      .eq("id", v.id)
+      .eq("org_id", m.org_id)
+      .maybeSingle();
+    if (curError) return { error: curError.message };
+    if (cur?.is_fallback)
+      return { error: "Bu grup yedek grup. Önce başka bir grubu yedek yapın; işaret kendiliğinden buradan kalkar." };
+  }
+
   // Mağaza başına tek yedek grup: yenisi işaretlenirse eskisinin işareti önce kalkar.
   if (v.is_fallback) {
     let q = supabase

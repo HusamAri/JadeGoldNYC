@@ -60,7 +60,7 @@ export async function GET(request: Request) {
     if (groupId) q = q.eq("group_id", groupId);
     if (producerId === "none") q = q.is("producer_id", null);
     else if (producerId) q = q.eq("producer_id", producerId);
-    if (flag === "eksik") q = q.or(INCOMPLETE_FILTER);
+    if (flag === "eksik") q = q.neq("status", "refunded").or(INCOMPLETE_FILTER);
     if (flag === "iade") q = q.in("status", ["refunded", "partially_refunded", "cancelled"]);
     if (flag === "kar-negatif") q = q.lt("net_profit_cents", 0);
     if (search)

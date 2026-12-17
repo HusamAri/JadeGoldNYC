@@ -77,7 +77,8 @@ async function loadItem(
 
 /**
  * Tek kalem × tek tür elle maliyet: upsert (var → güncelle, yok → ekle);
- * tutar boş/0 → elle giriş SİLİNİR (otomatik motor satırı varsa yeniden okunur).
+ * tutar boş → elle giriş SİLİNİR (otomatik motor satırı varsa yeniden okunur);
+ * "0" → otomatik tahmin varsa onu 0 ile ezer, yoksa boş gibi davranır.
  * Kısmi unique index PostgREST upsert'iyle eşleşmediğinden seç-sonra-yaz.
  */
 async function writeKind(
@@ -88,6 +89,7 @@ async function writeKind(
   amountCents: number,
   costDate: string,
   note: string | null,
+  explicitZero = false,
 ): Promise<string | null> {
   const { data: existing } = await supabase
     .from("costs")
@@ -98,7 +100,21 @@ async function writeKind(
     .maybeSingle();
   const existingId = (existing as { id: string } | null)?.id ?? null;
 
-  if (amountCents <= 0) {
+  // Açıkça "0" yazıldıysa ve bu kalemde otomatik tahmin varsa, 0 bir KARARDIR
+  // ("bu kalemde bu maliyet yok"): elle 0 satırı tahmini ezer. Tahmin yoksa 0
+  // da boş gibi silme sayılır; aksi hâlde maliyeti girilmemiş kalem "tamam"
+  // görünürdü.
+  let keepZero = false;
+  if (amountCents === 0 && explicitZero) {
+    const { count } = await supabase
+      .from("costs")
+      .select("id", { count: "exact", head: true })
+      .eq("sale_item_id", item.id)
+      .eq("cost_kind", kind)
+      .neq("source", "manual");
+    keepZero = (count ?? 0) > 0;
+  }
+  if (amountCents < 0 || (amountCents === 0 && !keepZero)) {
     if (existingId) {
       const { error } = await supabase.from("costs").delete().eq("id", existingId);
       if (error) return error.message;
@@ -170,6 +186,7 @@ export async function upsertSaleItemCost(
     cents,
     costDate,
     parsed.data.note || null,
+    parsed.data.amount !== "",
   );
   if (err) return { error: err };
   revalidateAll(item.sale_id, item.product_id);
@@ -203,6 +220,7 @@ export async function upsertSaleItemCosts(
       parseMoneyToCents(raw),
       costDate,
       note,
+      raw !== "",
     );
     if (err) return { error: `${COST_KIND_META[kind].label}: ${err}` };
   }

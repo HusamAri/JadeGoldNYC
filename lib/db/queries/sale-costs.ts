@@ -72,7 +72,7 @@ function applyFilters<T>(query: T, orgId: string, o: PnlListOptions): T {
   if (o.groupId) q = q.eq("group_id", o.groupId);
   if (o.producerId === "none") q = q.is("producer_id", null);
   else if (o.producerId) q = q.eq("producer_id", o.producerId);
-  if (o.flag === "eksik") q = q.or(INCOMPLETE_FILTER);
+  if (o.flag === "eksik") q = q.neq("status", "refunded").or(INCOMPLETE_FILTER);
   if (o.flag === "iade")
     q = q.in("status", ["refunded", "partially_refunded", "cancelled"]);
   if (o.flag === "kar-negatif") q = q.lt("net_profit_cents", 0);

@@ -122,7 +122,8 @@ export function isCostIncomplete(
     has_silver?: boolean;
   },
 ): boolean {
-  if (r.status === "cancelled") return false;
+  // İptal ve tam iadede ürün maliyeti beklenmez (tahmin de silinir, 0211).
+  if (r.status === "cancelled" || r.status === "refunded") return false;
   return (!r.has_gold && !r.has_silver) || !r.has_labor;
 }
 

@@ -196,3 +196,18 @@ Leander'da yanan beş uyarının ikisi gerçek okuma hatası, biri yanlış alar
 
 Kalan üç uyarı bilgi düzeyinde ve gerçek: reklam CSV'si yüklenmemiş, geliri olmayan iki ayda 242,08
 USD reklam, siparişe bağlanamayan 5 etiket (43,91 USD).
+
+## Kod hata avı (2026-12-17)
+
+Okunan: sipariş takibi, satış, kalem maliyeti ve üretim ayarı aksiyonları ile sorguları. Düzeltilen:
+
+- Tam iade edilen kalem "maliyeti eksik" sayılıyordu (0211 tahmini sildiği için her iade eksik
+  listesine düşerdi). `isCostIncomplete`, "eksik" süzgeci ve CSV dışa aktarım tam iadeyi atlar.
+- Otomatik tahmin 0 ile ezilemiyordu: 0 yazmak elle girişi siliyor, tahmin geri geliyordu. Artık
+  açıkça "0" yazılır ve kalemde tahmin varsa 0 satırı tahmini ezer; tahmin yoksa 0 boş gibi davranır.
+- Satış düzenleme formunda genel toplam boşsa indirim ikinci kez düşülüyordu (`item_total` zaten
+  indirim sonrası). Etiket "Ürün Toplamı (indirim sonrası)" oldu.
+- Yedek grubun işareti kaldırılabiliyordu; mağaza yedeksiz kalır, eşleşmeyen kalem grupsuz düşerdi.
+
+Bilinen, dokunulmayan: maliyet girişi yönetici şartı aramaz (her üye girebilir); gümüş kalemde
+işçilik girilmezse kalem "eksik" kalır.

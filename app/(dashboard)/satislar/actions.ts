@@ -39,11 +39,9 @@ function toRow(values: SaleFormValues) {
     notes: values.notes || null,
   };
   if (!row.grand_total_cents) {
+    // item_total indirim SONRASI nettir; indirim bir daha düşülmez.
     row.grand_total_cents =
-      row.item_total_cents +
-      row.shipping_cents +
-      row.tax_cents -
-      row.discount_cents;
+      row.item_total_cents + row.shipping_cents + row.tax_cents;
   }
   return row;
 }

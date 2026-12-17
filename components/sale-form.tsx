@@ -121,7 +121,7 @@ export function SaleForm({
       <Card>
         <CardContent className="grid gap-5 sm:grid-cols-3">
           <div className="space-y-2">
-            <Label htmlFor="item_total">Ürün Toplamı</Label>
+            <Label htmlFor="item_total">Ürün Toplamı (indirim sonrası)</Label>
             <Input id="item_total" inputMode="decimal" {...register("item_total")} />
           </div>
           <div className="space-y-2">
