@@ -91,6 +91,16 @@ export function SalesImportWizard() {
           res.skipped ? `, ${res.skipped} atlandı` : ""
         }${res.kept ? `, ${res.kept} sipariş Etsy kaydı olduğu için korundu` : ""}`,
       );
+      if (res.kept) {
+        if (res.mismatches?.length) {
+          toast.warning(
+            `${res.mismatches.length} sipariş dosyayla tutmuyor: ${res.mismatches.slice(0, 3).join(" · ")}`,
+            { duration: 20000 },
+          );
+        } else {
+          toast.success(`${res.matched} sipariş Etsy dosyasıyla tutuyor (toplam ve gün).`);
+        }
+      }
       router.push("/satislar");
       router.refresh();
     });

@@ -14,7 +14,7 @@ import {
 
 import { upsertSaleItemCosts } from "@/app/(dashboard)/satislar/maliyet/actions";
 import { formatMoney, formatPercent, centsToDecimal } from "@/lib/money";
-import { formatShopDate } from "@/lib/format";
+import { countsInPreviousMonth, formatShopDate } from "@/lib/format";
 import {
   isCostIncomplete,
   marginRatio,
@@ -382,6 +382,11 @@ export function SaleCostGrid({
                               className="hover:text-foreground block text-xs font-medium"
                             >
                               {formatShopDate(r.order_date)}
+                              {countsInPreviousMonth(r.order_date) && (
+                                <span className="text-muted-foreground block text-[10px] font-normal">
+                                  önceki aya sayılır
+                                </span>
+                              )}
                             </Link>
                             <span className="text-muted-foreground font-mono text-[10px]">
                               #{r.order_no ?? r.etsy_receipt_id ?? "—"}

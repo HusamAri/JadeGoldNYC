@@ -19,18 +19,31 @@ export function formatDate(
 }
 
 /**
- * Sipariş günü, MAĞAZA takvimiyle (America/New_York). Sipariş anı UTC saklanır;
- * düz `formatDate` sunucuda UTC, tarayıcıda yerel saatle biçimler ve New York
- * akşamındaki siparişi ertesi güne (ay sonunda ertesi aya) kaydırır. Dönem
- * süzgeçleri ve reklam paylaştırması zaten NY takvimini kullanır; ekran da aynı
- * günü göstermeli.
+ * Sipariş gününü Etsy'nin kendi dosyalarındaki gibi gösterir: UTC günü.
+ *
+ * Etsy "Sold Orders" CSV'sinin `Sale Date` sütunu UTC günüdür (Leander, 12
+ * sipariş, 2026-12-17: New York ve İstanbul tutmadı, yalnız UTC 12/12 tuttu).
+ * Dönem süzgeçleri ve reklam paylaştırması New York takviminde kalır; ikisi ay
+ * sınırında ayrışırsa `countsInPreviousMonth` bunu söyler.
  */
+function utcDayKey(value: string): string {
+  if (value.length <= 10) return value;
+  const d = new Date(value);
+  return Number.isNaN(d.getTime()) ? value.slice(0, 10) : d.toISOString().slice(0, 10);
+}
+
 export function formatShopDate(
   value: string | null | undefined,
   pattern = "d MMM yyyy",
 ): string {
   if (!value) return "—";
-  return formatDate(dayKeyNY(value), pattern);
+  return formatDate(utcDayKey(value), pattern);
+}
+
+/** Ekrandaki (UTC) ay ile hesabın (New York) ayı farklı mı? */
+export function countsInPreviousMonth(value: string | null | undefined): boolean {
+  if (!value || value.length <= 10) return false;
+  return utcDayKey(value).slice(0, 7) !== dayKeyNY(value).slice(0, 7);
 }
 
 /** Tarih + saat biçimi (Türkçe). */

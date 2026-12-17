@@ -134,6 +134,21 @@ Tam iade edilen sipariş hâlâ zarar gösterir: üretim maliyeti durur. Ürün 
   İşlem numarası olmayan kalem yalnız boş siparişe eklenir.
 - Otomatik altın maliyeti yalnız yeni siparişe açılır.
 
-Test: `npm run test:csv-import`. Açık soru: Etsy "Sold Order Items" dosyasında `Item Total` ve
-`Discount Amount` sütunlarının satır mı sipariş düzeyinde mi olduğu gerçek bir dosyayla
-doğrulanmadı; eşleyici (`lib/csv/mappers/etsy-sold-orders.ts`) bu yüzden değiştirilmedi.
+Test: `npm run test:csv-import`.
+
+## Etsy "Sold Orders" dosyası gerçekte ne taşıyor (Leander, 2026-12-17)
+
+Sahibin indirdiği 12 siparişlik dosya panelle karşılaştırıldı; fikstür (alıcı bilgisi silinmiş):
+`tests/fixtures/etsy-sold-orders.csv`.
+
+- Tutarlar 12/12 kuruşu kuruşuna tuttu. İptal edilen sipariş bu dosyada yer almaz.
+- `Sale Date` UTC günüdür (New York 6 siparişte, İstanbul 1 siparişte tutmadı). Bu yüzden ekranda
+  sipariş günü UTC gösterilir (`formatShopDate`); aylık toplamlar ve reklam paylaştırması New York
+  ayında kalır ve ikisi ayrışan satırda "önceki aya sayılır" notu çıkar (`countsInPreviousMonth`).
+- `Order Value` indirim öncesi ara toplamdır; `item_total_cents` = `Order Value` − `Discount Amount`.
+- `Sales Tax` Etsy vergiyi kendi tahsil ettiğinde 0 gelir; vergi = `Order Total` − mal − `Shipping`.
+- Kargo sütununun adı `Shipping`'dir. İşlem numarası yoktur; tek kalemli siparişte SKU'dan kalem açılır.
+- İçe aktarma, korunan (API) siparişi dosyayla karşılaştırır ve toplamı ya da günü tutmayanı listeler.
+
+Açık: kalem düzeyindeki "Sold Order Items" dosyası henüz görülmedi; eşleyicisinin tutar okuması
+(`lib/csv/mappers/etsy-sold-orders.ts`) doğrulanmadı.

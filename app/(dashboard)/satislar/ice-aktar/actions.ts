@@ -7,6 +7,7 @@ import { requireMembership } from "@/lib/auth";
 import { logAudit } from "@/lib/audit";
 import { createGoldCostsForSales } from "@/lib/gold-cost-entry";
 import {
+  compareKept,
   decideSale,
   planItems,
   type ExistingItemRef,
@@ -20,6 +21,9 @@ export interface CommitImportResult {
   skipped?: number;
   /** Etsy API'sinden ya da elle girildiği için dokunulmayan sipariş. */
   kept?: number;
+  /** Korunanlardan dosyayla (toplam ve gün) tutanlar. */
+  matched?: number;
+  mismatches?: string[];
   error?: string;
 }
 
@@ -55,6 +59,8 @@ export async function commitSalesImport(input: {
   let imported = 0;
   let skipped = 0;
   let kept = 0;
+  let matched = 0;
+  const mismatches: string[] = [];
   const errors: string[] = [];
   const newSaleIds: string[] = [];
 
@@ -71,7 +77,7 @@ export async function commitSalesImport(input: {
   for (let i = 0; i < receiptIds.length; i += 300) {
     const { data, error } = await supabase
       .from("sales")
-      .select("id, source, etsy_receipt_id")
+      .select("id, source, etsy_receipt_id, grand_total_cents, order_date")
       .eq("org_id", m.org_id)
       .in("etsy_receipt_id", receiptIds.slice(i, i + 300));
     if (error) return { error: error.message };
@@ -79,6 +85,8 @@ export async function commitSalesImport(input: {
       id: string;
       source: string | null;
       etsy_receipt_id: number | string;
+      grand_total_cents: number | null;
+      order_date: string | null;
     }[]) {
       existingByReceipt.set(Number(r.etsy_receipt_id), r);
     }
@@ -109,6 +117,9 @@ export async function commitSalesImport(input: {
     const decision = decideSale(existing);
     if (decision === "keep") {
       kept++;
+      const diff = existing ? compareKept(existing, s) : null;
+      if (diff) mismatches.push(diff);
+      else matched++;
       continue;
     }
 
@@ -220,7 +231,7 @@ export async function commitSalesImport(input: {
       skipped ? `, ${skipped} atlandı` : ""
     }${kept ? `, ${kept} korundu (API ya da elle girilmiş)` : ""}`,
     source: "csv",
-    diff: { imported, skipped, kept, filename: input.filename, template: input.template },
+    diff: { imported, skipped, kept, matched, mismatches: mismatches.slice(0, 50), filename: input.filename, template: input.template },
   });
 
   // Altın maliyet kalemleri yalnız YENİ siparişe otomatik açılır; güncellenen
@@ -232,5 +243,5 @@ export async function commitSalesImport(input: {
   revalidatePath("/satislar");
   revalidatePath("/maliyetler");
   revalidatePath("/panel");
-  return { ok: true, imported, skipped, kept };
+  return { ok: true, imported, skipped, kept, matched, mismatches: mismatches.slice(0, 20) };
 }

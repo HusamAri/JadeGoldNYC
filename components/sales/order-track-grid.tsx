@@ -10,7 +10,7 @@ import type { Producer, ProductionStage } from "@/lib/types";
 import type { ProductionPatchValues } from "@/lib/validations/production";
 import { setProduction } from "@/app/(dashboard)/siparisler/actions";
 import { formatMoney } from "@/lib/money";
-import { formatShopDate } from "@/lib/format";
+import { countsInPreviousMonth, formatShopDate } from "@/lib/format";
 import { netAfterAds } from "@/lib/pnl";
 import { cn } from "@/lib/utils";
 
@@ -189,6 +189,11 @@ export function OrderTrackGrid({
                   </td>
                   <td className="py-2 pr-3 whitespace-nowrap tabular-nums">
                     {formatShopDate(r.order_date, "d MMM")}
+                    {countsInPreviousMonth(r.order_date) && (
+                      <span className="text-muted-foreground block text-[10px]">
+                        önceki aya sayılır
+                      </span>
+                    )}
                   </td>
                   <td className="py-2 pr-3 whitespace-nowrap">
                     <Link className="ghost-link" href={`/satislar/${r.sale_id}`}>

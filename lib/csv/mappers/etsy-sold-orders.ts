@@ -1,5 +1,5 @@
 import { parseMoneyToCents } from "@/lib/money";
-import { pick, parseDateLoose, parseIntLoose } from "@/lib/csv/helpers";
+import { pick, parseEtsyDate, parseIntLoose } from "@/lib/csv/helpers";
 import type { MappedSale, SalesMapResult } from "@/lib/csv/types";
 
 /** Etsy "Sold Order Items" CSV imzası: kalem başına satır. */
@@ -39,7 +39,7 @@ export function mapEtsySoldOrderItems(
     let sale = byOrder.get(orderId);
     if (!sale) {
       const orderDate =
-        parseDateLoose(pick(row, ["Sale Date", "Date Paid", "Order Date"])) ??
+        parseEtsyDate(pick(row, ["Sale Date", "Date Paid", "Order Date"])) ??
         new Date().toISOString();
       sale = {
         etsy_receipt_id: parseIntLoose(orderId),

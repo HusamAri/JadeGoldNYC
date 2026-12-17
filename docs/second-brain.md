@@ -2277,6 +2277,15 @@ repodaki hedefidir.
   dış sistemin kendi dökümüne bağla, kendi iç tutarlılığına değil; (4) 15 KB'lık görünümü elle taşımak yerine canlı
   tanımı `pg_get_viewdef` + tek eşleşme şartlı `replace` ile değiştir, repo dosyası aynı sonucu sıfırdan kursun.
 
+- **Bir gösterim kuralını tek kaynağa bakarak değiştirme; dış sistemin KENDİ dökümü gelince aynı gün geri döndü
+  (2026-12-17):** Sipariş gününü Profit Desk ile tutsun diye New York takvimine çektim. Sahip Etsy'nin "Sold Orders"
+  CSV'sini yükleyince 12 siparişin 6'sı bir gün kaydı: dosya UTC gününü yazıyor (üç takvimi 12 satırda sınayınca yalnız
+  UTC tuttu). Aynı dosya, hiç gerçek veriyle sınanmamış sipariş eşleyicisinin üç sütunu yanlış okuduğunu da gösterdi
+  (kargo ve vergi sütun adı, indirim öncesi ara toplam). Kural: (1) "X ile aynı olsun" düzeltmesinden önce dış sistemin
+  ham dökümünü iste ve aday kuralları (takvim, payda) her satırda say; (2) gösterim takvimi ile hesap takvimi
+  ayrışacaksa ayrıştığı satırı ekranda söyle; (3) dışarıdan gelen her dosyayı kişisel veriden arındırıp fikstür yap,
+  beklenen değerleri panelin o günkü kaydından al.
+
 ## Ürün/UX dersleri
 
 - **Aksiyon sinyali ana sayfada flaglenir (2026-07):** Kullanıcının aksiyon alması
