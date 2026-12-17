@@ -163,3 +163,24 @@ Leander, uygulama öncesi ve sonrası (14 kalem): COGS 266539 → 215635, net k�
 #4203830541 −51474 → −570, #4252282576 −573 (değişmedi, yalnız etiket). Net gelir 589091 aynı.
 Yan etki: Ekim 2026'nın tek siparişi tam iade olduğu için o ayın 234,02 USD reklamı hiçbir siparişe
 dağılmaz, aylık reklam tablosunda "dağıtılmamış" kalır; kalemlerdeki reklam toplamı 57962 → 34560.
+
+## Matematik denetimi (2026-12-17)
+
+Canlı veri (Leander, 14 kalem), 11 kimlik, 0 ihlal: net = brüt − iade; brüt = satır − indirim payı +
+kargo payı; COGS ve toplam maliyet parçalarının toplamı; kâr = net − maliyet; reklam sonrası kâr;
+negatif değer yok; sipariş başına pay toplamı 1 ve indirim, vergi, ücret, brüt toplamları siparişe
+eşit; toplam = mal + kargo + vergi; iade ≤ toplam; durum iade tutarıyla tutarlı. Etsy ücret oranı
+net gelirin %9,5 ile %10,1'i arasında.
+
+Geri alınan sentetik test (boş Jade org'unda, 6 sipariş): üç kalemli kısmi iade (iade 3000, vergi
+payı 226 düşülür, 2774), tam iade (tahmin sayılmaz, elle maliyet sayılır), iptal, elle maliyetin
+tahmini ezmesi, bedelsiz kalem, tamamı bedelsiz sipariş (pay 0,5 + 0,5), reklam havuzu 1001'in
+kuruşu kuruşuna dağılması. Hepsi beklenen sayıyı verdi.
+
+Bulgu ve düzeltme (0211): 0210 yalnız görünümdeydi; ana panel kâr kartı `costs` tablosunu doğrudan
+topladığı için iade edilen siparişin tahmini orada sayılmaya devam ediyordu. Artık sipariş
+`refunded` ya da `cancelled` olunca `gold_auto` satırları trigger ile silinir (audit'e yazılır),
+motor bu durumlara tahmin yazmaz. Canlıda 2 satır (351,47 + 157,57 USD) silindi.
+
+Anlamlılık notu: gelir yazan 10 siparişin 6'sında hiç ürün maliyeti yok (5 gümüş, 1 SKU'suz altın);
+bu satırlar %81 ile %90 marj gösterir ve toplam kârı olduğundan yüksek gösterir.

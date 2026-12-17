@@ -74,7 +74,8 @@ export async function createGoldCostForSale(
     .select("order_date, status")
     .eq("id", saleId)
     .maybeSingle();
-  if (!sale || (sale as { status: string }).status === "cancelled") {
+  // Tam iade ve iptalde tahmin yazılmaz (0211: DB de bu durumda tahmini siler).
+  if (!sale || ["cancelled", "refunded"].includes((sale as { status: string }).status)) {
     return result;
   }
   const orderDate = (sale as { order_date: string }).order_date.slice(0, 10);
@@ -379,7 +380,7 @@ export async function processGoldCostsForRecentSales(
     .from("sales")
     .select("id")
     .eq("org_id", orgId)
-    .neq("status", "cancelled");
+    .not("status", "in", "(cancelled,refunded)");
   if (!allSales || allSales.length === 0) return emptyResult;
 
   // Zaten gold_auto maliyeti olan satış ID'lerini çek
