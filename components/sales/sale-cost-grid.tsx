@@ -14,7 +14,7 @@ import {
 
 import { upsertSaleItemCosts } from "@/app/(dashboard)/satislar/maliyet/actions";
 import { formatMoney, formatPercent, centsToDecimal } from "@/lib/money";
-import { formatDate } from "@/lib/format";
+import { formatShopDate } from "@/lib/format";
 import {
   isCostIncomplete,
   marginRatio,
@@ -381,7 +381,7 @@ export function SaleCostGrid({
                               href={`/satislar/${r.sale_id}`}
                               className="hover:text-foreground block text-xs font-medium"
                             >
-                              {formatDate(r.order_date)}
+                              {formatShopDate(r.order_date)}
                             </Link>
                             <span className="text-muted-foreground font-mono text-[10px]">
                               #{r.order_no ?? r.etsy_receipt_id ?? "—"}

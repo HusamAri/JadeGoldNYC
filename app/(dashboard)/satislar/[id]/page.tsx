@@ -15,7 +15,7 @@ import {
 import { requireMembership, isManager } from "@/lib/auth";
 import { SalePnlSection } from "@/components/sales/sale-pnl-section";
 import { formatMoney } from "@/lib/money";
-import { formatDate } from "@/lib/format";
+import { formatShopDate } from "@/lib/format";
 import { Money } from "@/components/money";
 import { PageHeader } from "@/components/page-header";
 import { Button } from "@/components/ui/button";
@@ -102,7 +102,7 @@ export default async function SatisDetayPage({
     <div className="page-stack">
       <PageHeader
         title={`Satış ${sale.order_no ?? ""}`}
-        description={formatDate(sale.order_date, "d MMMM yyyy")}
+        description={formatShopDate(sale.order_date, "d MMMM yyyy")}
         action={
           <>
             <Button asChild variant="outline">

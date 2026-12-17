@@ -20,7 +20,7 @@ import {
 import { strParam, numParam, type RawSearchParams } from "@/lib/searchparams";
 import { SALE_STATUSES } from "@/lib/constants";
 import { formatMoney } from "@/lib/money";
-import { formatDate, formatNumber } from "@/lib/format";
+import { formatNumber, formatShopDate } from "@/lib/format";
 import { OrgMark } from "@/components/brand/org-mark";
 import { PageHeader } from "@/components/page-header";
 import { EmptyState } from "@/components/empty-state";
@@ -385,7 +385,7 @@ export default async function SatislarPage({
               <TableBody>
                 {rows.map((s) => (
                   <TableRow key={s.id}>
-                    <TableCell>{formatDate(s.order_date)}</TableCell>
+                    <TableCell>{formatShopDate(s.order_date)}</TableCell>
                     <TableCell className="font-medium">
                       {s.order_no ?? "—"}
                     </TableCell>

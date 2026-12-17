@@ -2,7 +2,7 @@ import { requireMembership } from "@/lib/auth";
 import { fetchAllPages } from "@/lib/db/queries/listings";
 import { createClient } from "@/lib/supabase/server";
 import { resolvePeriod } from "@/lib/period";
-import { formatDate } from "@/lib/format";
+import { formatShopDate } from "@/lib/format";
 import { centsToDecimal } from "@/lib/money";
 import {
   isCostIncomplete,
@@ -87,7 +87,7 @@ export async function GET(request: Request) {
     const margin = marginRatio(net, r.net_revenue_cents);
     lines.push(
       [
-        cell(formatDate(r.order_date)),
+        cell(formatShopDate(r.order_date)),
         cell(r.order_no ?? r.etsy_receipt_id),
         cell(r.status),
         cell(r.title),

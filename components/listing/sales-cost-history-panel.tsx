@@ -3,7 +3,7 @@ import { TrendingDown, TrendingUp, Minus } from "lucide-react";
 
 import type { CostHistoryStats } from "@/lib/pnl";
 import { formatMoney, formatPercent } from "@/lib/money";
-import { formatDate, formatNumber } from "@/lib/format";
+import { formatNumber, formatShopDate } from "@/lib/format";
 import { CostHistoryChart } from "@/components/charts/cost-history-chart";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -152,7 +152,7 @@ export function SalesCostHistoryPanel({
               .reverse()
               .map((p) => (
                 <tr key={p.sale_item_id} className="border-border/60 border-t">
-                  <td className="px-2 py-1.5 whitespace-nowrap">{formatDate(p.order_date)}</td>
+                  <td className="px-2 py-1.5 whitespace-nowrap">{formatShopDate(p.order_date)}</td>
                   <td className="px-2 py-1.5 font-mono text-xs">
                     <Link href={`/satislar/${p.sale_id}`} className="hover:underline">
                       #{p.order_no ?? "—"}
