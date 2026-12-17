@@ -7,6 +7,7 @@ import {
   UsersRound,
   Scale,
   ScrollText,
+  Hammer,
   ArrowUpRight,
   type LucideIcon,
 } from "lucide-react";
@@ -70,6 +71,7 @@ export function SettingsHub(props: SettingsHubProps) {
 
   const operations: Tile[] = [
     { href: "/ayarlar/ekip", title: "Ekip", description: "Üyeler, roller ve davetler", icon: UsersRound },
+    { href: "/ayarlar/uretim", title: "Üretim", description: "Üreticiler, sipariş aşamaları ve ürün grupları", icon: Hammer },
     { href: "/ayarlar/altin", title: "Altın maliyet", description: "Alım fiyatı, işçilik ve fiyat kaynağı", icon: Scale },
     { href: "/ayarlar/profil", title: "Profil", description: "Ad ve fotoğraf", icon: UserRound },
     { href: "/kayitlar", title: "Şirket hafızası", description: "Her değişikliğin denetim kaydı (kim, ne zaman, neyi)", icon: ScrollText },
