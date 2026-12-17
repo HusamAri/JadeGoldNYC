@@ -68,6 +68,7 @@ diğer 19. Her gruptan 20 ham başlık oku.
 | Üretim ayarları | `/ayarlar/uretim` | Üreticiler (isim, görev, pasife alma), aşamalar (ad, tür, sıra), ürün grupları (içeren ve hariç kelimeler, yedek grup, gruba düşen kalem sayısı). Yazma yalnız sahip ve yönetici. |
 | Sipariş Takibi | `/siparisler` | Kalem başına aşama, üretici, termin, not. Grup sekmeleri, aşama çipleri, Açık / Geciken / Tümü görünümü, üretici ve dönem süzgeci, çoklu seçimle toplu taşıma. Yazım `set_item_production` RPC'si. |
 | Satış & Maliyet | `/satislar/maliyet` | Grup sekmeleri ve üretici süzgeci (o süzgeçlerde okuma `sale_item_ops`), aylık reklam tablosu ve Etsy dışı reklam girişi. CSV aynı süzgeçleri taşır. |
+| Elle satış | `/satislar/yeni` | Sipariş başlığı + kalem tablosu (ad, SKU, adet, birim fiyat, altın, gümüş, işçilik, taş, paket, diğer). Tablodan yapıştırma, canlı toplam. Yazım `create_manual_sale` RPC'si (0206), maliyetler mevcut kalem maliyeti yolundan. |
 | Uyarı Merkezi | `/panel` | `ops_checks` satırları (reklam mutabakatı, dağıtılamayan reklam, geciken sipariş) `accounting_checks` ile birlikte okunur. |
 
 Kurallar:
@@ -77,3 +78,11 @@ Kurallar:
 - Kullanılan aşama silinmez (kalemler aşamasız kalırdı); yedek grup silinmez.
 - Etsy Ads elle girilmez (ledger'dan gelir); elle giriş yalnız Etsy dışı kanallar içindir.
 - Bu sayfalar 2026-12-17'de gerçek veriyle ve tarayıcıda SINANMADI: veritabanında kullanıcı ve satış yoktu. İlk girişten sonra bakılacak.
+- Elle satış kalemsiz yazılamaz: kalemsiz sipariş `sale_item_pnl`'e girmez, yani kârda, takipte ve reklam paylaştırmasında görünmezdi (eski form böyle yazıyordu). `item_total_cents` indirim SONRASI nettir; gün New York takvimine göre öğlene sabitlenir.
+- 0206 yerel Postgres'te sınandı (2026-12-17): 2 × 40,00 + 120,00, indirim 10,00, kargo 5,00 → kalem gelirleri 78,00 + 117,00 = 195,00; `kalem toplamı = item_total + indirim` tuttu; Kasım reklam havuzu yeni satışla birlikte yine tam dağıldı (15001 / 15001); başka mağazanın ürünü ve kalem toplamını aşan indirim reddedildi.
+
+## Kalan işler
+
+- CSV içe aktarma sağlamlaştırması: API'den gelen siparişi ezmeme, kalemleri `etsy_transaction_id` ile upsert, maliyeti olan kalemi koruma, ek kolonlar, indirim sözleşmesinin gerçek dosyayla sabitlenmesi.
+- Elle satışın kalemlerini sonradan düzenleme (`update_manual_sale`).
+- Sipariş Takibi'nde ödeme → kargo ortalama süresi; `/raporlar`'da grup başına kâr tablosu.

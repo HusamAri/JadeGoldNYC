@@ -1,32 +1,35 @@
+import { requireMembership } from "@/lib/auth";
+import { createClient } from "@/lib/supabase/server";
+import { dayKeyNY } from "@/lib/period";
 import { PageHeader } from "@/components/page-header";
-import { SaleForm } from "@/components/sale-form";
-import type { SaleFormValues } from "@/lib/validations/sale";
+import { ManualSaleSheet } from "@/components/sales/manual-sale-sheet";
 
 export const metadata = { title: "Yeni Satış" };
 
-export default function YeniSatisPage() {
-  const today = new Date().toISOString().slice(0, 10);
-  const defaultValues: SaleFormValues = {
-    order_no: "",
-    buyer_name: "",
-    buyer_email: "",
-    status: "completed",
-    order_date: today,
-    ship_country: "",
-    item_total: "",
-    shipping: "",
-    tax: "",
-    discount: "",
-    etsy_fees: "",
-    grand_total: "",
-    currency: "USD",
-    notes: "",
-  };
+/**
+ * Elle satış girişi: sipariş başlığı + kalem tablosu. Kalemler olmadan satış
+ * kâr hesabına ve sipariş takibine giremez (0206), bu yüzden form kalem ister.
+ */
+export default async function YeniSatisPage() {
+  const m = await requireMembership();
+  const supabase = await createClient();
+  const { data, error } = await supabase
+    .from("organizations")
+    .select("default_currency")
+    .eq("id", m.org_id)
+    .maybeSingle();
+  if (error) console.error("[satislar/yeni] organizations:", error.message);
+  const currency = ((data?.default_currency as string | null) ?? "USD").toUpperCase();
 
   return (
     <div>
-      <PageHeader title="Yeni Satış" description="Manuel satış kaydı ekleyin" />
-      <SaleForm mode="create" defaultValues={defaultValues} />
+      <PageHeader
+        eyebrow="01 · Satış & Kâr"
+        title="Yeni satış"
+        size="md"
+        description="Etsy dışından gelen ya da senkronun getirmediği satışı elle gir. Her satır bir kalem; altın, gümüş, işçilik ve diğer maliyetleri aynı satıra yaz."
+      />
+      <ManualSaleSheet today={dayKeyNY(new Date().toISOString())} currency={currency} />
     </div>
   );
 }
